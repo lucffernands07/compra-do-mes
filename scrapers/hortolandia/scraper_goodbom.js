@@ -1,21 +1,11 @@
 const puppeteer = require("puppeteer");
 const fs = require("fs");
 const path = require("path");
+const { avaliarCandidato } = require("../filtro_produtos");
 
 const produtosTxtPath = path.resolve(__dirname, "..", "..", "products.txt");
 const outDir = path.resolve(__dirname, "..", "..", "docs", "prices");
 const HOME_URL = "https://www.goodbom.com.br/hortolandia";
-
-function normalizar(txt) {
-  if (!txt) return "";
-  return txt
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9\s]/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
 
 function extrairPeso(nome) {
   const n = nome.toLowerCase();
@@ -38,49 +28,6 @@ function parsePrecoBR(raw) {
   const numStr = match[1].replace(/\./g, "").replace(",", ".");
   const val = parseFloat(numStr);
   return Number.isFinite(val) ? val : 0;
-}
-
-function avaliarTermo(termoNorm, nomeNorm) {
-  const palavras = termoNorm
-    .split(" ")
-    .filter(w => w.length >= 3 && !["para", "com", "sem", "tipo", "de", "da", "do"].includes(w));
-
-  if (palavras.length === 0) return { ok: true, motivo: "ok" };
-
-  if (
-    termoNorm === "limao" &&
-    (nomeNorm.includes("refrigerante") ||
-      nomeNorm.includes("agua") ||
-      nomeNorm.includes("suco") ||
-      nomeNorm.includes("cha"))
-  ) {
-    return { ok: false, motivo: "desvio_limao_bebida" };
-  }
-
-  if (
-    termoNorm.includes("amido de milho") &&
-    (nomeNorm.includes("creme") ||
-      nomeNorm.includes("tratamento") ||
-      nomeNorm.includes("cabelo") ||
-      nomeNorm.includes("skala"))
-  ) {
-    return { ok: false, motivo: "desvio_amido_cosmetico" };
-  }
-
-  if (!termoNorm.includes("suina") && nomeNorm.includes("suina")) {
-    return { ok: false, motivo: "desvio_suina" };
-  }
-
-  const faltantes = palavras.filter(pal => {
-    const base = pal.length > 5 ? pal.slice(0, -1) : pal;
-    return !nomeNorm.includes(base);
-  });
-
-  if (faltantes.length > 0) {
-    return { ok: false, motivo: `sem_palavra(${faltantes.join(",")})` };
-  }
-
-  return { ok: true, motivo: "ok" };
 }
 
 async function main() {
@@ -132,7 +79,6 @@ async function main() {
     for (const [index, produto] of linhasProdutos.entries()) {
       const id = index + 1;
       const termoParaBusca = produto.replace(/\b(kg|g|ml|l)\b/gi, "").replace(/\s+/g, " ").trim();
-      const termoNorm = normalizar(termoParaBusca);
       const searchUrl = `${HOME_URL}/busca?q=${encodeURIComponent(termoParaBusca)}`;
 
       console.log(`\n🔍 [${index + 1}/${linhasProdutos.length}] [GoodBom] Buscando: "${termoParaBusca}"`);
@@ -222,11 +168,15 @@ async function main() {
         .map(item => {
           const preco = parsePrecoBR(item.precoTxt);
           const pesoKg = extrairPeso(item.nome);
+          const avaliacao = avaliarCandidato(termoParaBusca, item.nome);
           return {
             nome: item.nome,
             precoTxt: item.precoTxt,
             preco,
-            peso_kg: pesoKg
+            peso_kg: pesoKg,
+            valido: avaliacao.valido,
+            score: avaliacao.score,
+            motivo: avaliacao.motivo
           };
         })
         .filter(item => {
@@ -234,33 +184,33 @@ async function main() {
             motivosRejeicao.push(`preco_zero(nome="${item.nome}", raw="${item.precoTxt}")`);
             return false;
           }
-          const nomeNorm = normalizar(item.nome);
-          const check = avaliarTermo(termoNorm, nomeNorm);
-          if (!check.ok) {
-            motivosRejeicao.push(`${check.motivo}(nome="${item.nome}", preco=${item.preco})`);
+          if (!item.valido) {
+            motivosRejeicao.push(`${item.motivo}(nome="${item.nome}", preco=${item.preco})`);
             return false;
           }
           return true;
         });
 
       if (filtrados.length > 0) {
-        const maisBarato = filtrados
+        const escolhido = filtrados
           .map(item => ({
             ...item,
             preco_por_kg: parseFloat((item.preco / item.peso_kg).toFixed(2))
           }))
-          .sort((a, b) => a.preco_por_kg - b.preco_por_kg)[0];
+          .sort((a, b) => (b.score - a.score) || (a.preco_por_kg - b.preco_por_kg))[0];
 
         totalEncontrados++;
         resultado.push({
           id,
           supermercado: "Goodbom",
-          produto: maisBarato.nome,
-          preco: maisBarato.preco,
-          preco_por_kg: maisBarato.preco_por_kg
+          produto: escolhido.nome,
+          preco: escolhido.preco,
+          preco_por_kg: escolhido.preco_por_kg
         });
 
-        console.log(`✅ ${maisBarato.nome} - R$ ${maisBarato.preco.toFixed(2)} (kg/L: R$ ${maisBarato.preco_por_kg.toFixed(2)})`);
+        console.log(
+          `✅ ${escolhido.nome} - R$ ${escolhido.preco.toFixed(2)} (kg/L: R$ ${escolhido.preco_por_kg.toFixed(2)} | score: ${escolhido.score})`
+        );
       } else {
         const amostraRejeicao = motivosRejeicao.slice(0, 5).join(" | ");
         console.log(
@@ -286,4 +236,4 @@ async function main() {
 }
 
 main();
-    
+          
