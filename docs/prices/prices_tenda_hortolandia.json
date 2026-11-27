@@ -2,736 +2,680 @@
   {
     "id": 1,
     "supermercado": "Tenda",
+    "produto": "Carne Moída Bovina resfriada do Chef Acém 500g",
+    "preco": 19.9,
+    "preco_por_kg": 39.8
+  },
+  {
+    "id": 2,
+    "supermercado": "Tenda",
+    "produto": "Linguiça Calabresa Defumada Estrela Pacote 2,5kg",
+    "preco": 44.72,
+    "preco_por_kg": 17.89
+  },
+  {
+    "id": 3,
+    "supermercado": "Tenda",
+    "produto": "Hambúrguer de Carne Bovina Churrasco Sadia Caixa 672g 12 Unidades",
+    "preco": 21.9,
+    "preco_por_kg": 32.59
+  },
+  {
+    "id": 4,
+    "supermercado": "Tenda",
+    "produto": "Linguiça toscana Seara - 600g",
+    "preco": 13.9,
+    "preco_por_kg": 23.17
+  },
+  {
+    "id": 5,
+    "supermercado": "Tenda",
+    "produto": "Salsicha Hot Dog Aurora Pacote 3kg",
+    "preco": 17.97,
+    "preco_por_kg": 5.99
+  },
+  {
+    "id": 6,
+    "supermercado": "Tenda",
+    "produto": "Coxa e Sobrecoxa de Frango resfriada bandeja 600g",
+    "preco": 7.19,
+    "preco_por_kg": 11.98
+  },
+  {
+    "id": 8,
+    "supermercado": "Tenda",
+    "produto": "Bisteca Suína Resfriado 500g",
+    "preco": 8.45,
+    "preco_por_kg": 16.9
+  },
+  {
+    "id": 9,
+    "supermercado": "Tenda",
+    "produto": "Miolo da Alcatra Bovina Resfriado 5kg",
+    "preco": 284.95,
+    "preco_por_kg": 56.99
+  },
+  {
+    "id": 10,
+    "supermercado": "Tenda",
+    "produto": "Contrafilé Bovino Resfriado Peça 4kg",
+    "preco": 231.96,
+    "preco_por_kg": 57.99
+  },
+  {
+    "id": 11,
+    "supermercado": "Tenda",
+    "produto": "Músculo Bovino Resfriado Peça 4kg",
+    "preco": 143.96,
+    "preco_por_kg": 35.99
+  },
+  {
+    "id": 12,
+    "supermercado": "Tenda",
     "produto": "Fórmula Infantil NAN Comfor HMO de 0 a 6 meses 1,2kg",
     "preco": 113.09,
     "preco_por_kg": 94.24
   },
   {
-    "id": 3,
+    "id": 14,
     "supermercado": "Tenda",
-    "produto": "Batata Congelada Palito Mais Batata 2kg",
-    "preco": 25.8,
-    "preco_por_kg": 12.9
+    "produto": "Batata Frita Lisa Original Kari Kari 80g",
+    "preco": 6.59,
+    "preco_por_kg": 82.38
   },
   {
-    "id": 4,
+    "id": 15,
     "supermercado": "Tenda",
     "produto": "Cebola Saco 10kg",
     "preco": 87.09,
     "preco_por_kg": 8.71
   },
   {
-    "id": 5,
+    "id": 16,
     "supermercado": "Tenda",
     "produto": "Tomate Italiano 1kg",
     "preco": 21.1,
     "preco_por_kg": 21.1
   },
   {
-    "id": 6,
+    "id": 17,
     "supermercado": "Tenda",
     "produto": "Pimentão Verde Bandeja 250g",
     "preco": 2.37,
     "preco_por_kg": 9.48
   },
   {
-    "id": 7,
-    "supermercado": "Tenda",
-    "produto": "Pimentão Vermelho 350g",
-    "preco": 4.17,
-    "preco_por_kg": 11.91
-  },
-  {
-    "id": 8,
-    "supermercado": "Tenda",
-    "produto": "Pimentão Amarelo Bandeja 350g",
-    "preco": 4.17,
-    "preco_por_kg": 11.91
-  },
-  {
-    "id": 9,
-    "supermercado": "Tenda",
-    "produto": "Pimentão Verde Saco 440g",
-    "preco": 6.12,
-    "preco_por_kg": 13.91
-  },
-  {
-    "id": 10,
-    "supermercado": "Tenda",
-    "produto": "Refrigerante Limão Frutuba 2L",
-    "preco": 4.19,
-    "preco_por_kg": 2.1
-  },
-  {
-    "id": 11,
+    "id": 18,
     "supermercado": "Tenda",
     "produto": "Vagem Macarrão 300g",
     "preco": 5.97,
     "preco_por_kg": 19.9
   },
   {
-    "id": 12,
+    "id": 19,
     "supermercado": "Tenda",
     "produto": "Abobrinha Italiana Unidade",
     "preco": 1.65,
     "preco_por_kg": 1.65
   },
   {
-    "id": 13,
+    "id": 20,
     "supermercado": "Tenda",
     "produto": "Beterraba Saco 1Kg",
     "preco": 6.99,
     "preco_por_kg": 6.99
   },
   {
-    "id": 14,
-    "supermercado": "Tenda",
-    "produto": "Inhame Unidade",
-    "preco": 2.05,
-    "preco_por_kg": 2.05
-  },
-  {
-    "id": 15,
-    "supermercado": "Tenda",
-    "produto": "Gengibre Unidade",
-    "preco": 1.37,
-    "preco_por_kg": 1.37
-  },
-  {
-    "id": 16,
+    "id": 21,
     "supermercado": "Tenda",
     "produto": "Cenoura Saco 1kg",
     "preco": 3.89,
     "preco_por_kg": 3.89
   },
   {
-    "id": 17,
+    "id": 22,
     "supermercado": "Tenda",
     "produto": "Chuchu Unidade",
     "preco": 1.85,
     "preco_por_kg": 1.85
   },
   {
-    "id": 18,
+    "id": 23,
     "supermercado": "Tenda",
     "produto": "Mandioquinha Unidade",
     "preco": 1.21,
     "preco_por_kg": 1.21
   },
   {
-    "id": 19,
+    "id": 24,
     "supermercado": "Tenda",
     "produto": "Cheiro Verde Maço Unidade",
-    "preco": 3.99,
-    "preco_por_kg": 3.99
+    "preco": 1.99,
+    "preco_por_kg": 1.99
   },
   {
-    "id": 20,
+    "id": 25,
     "supermercado": "Tenda",
     "produto": "Alface Americana Unidade",
     "preco": 3.99,
     "preco_por_kg": 3.99
   },
   {
-    "id": 21,
+    "id": 26,
+    "supermercado": "Tenda",
+    "produto": "Alface Crespa Unidade",
+    "preco": 4.99,
+    "preco_por_kg": 4.99
+  },
+  {
+    "id": 27,
     "supermercado": "Tenda",
     "produto": "Repolho Verde Unidade",
     "preco": 6.79,
     "preco_por_kg": 6.79
   },
   {
-    "id": 22,
+    "id": 28,
     "supermercado": "Tenda",
-    "produto": "Alho Resfriado Descascado Fast Garlic - Pacote 1kg",
-    "preco": 19.9,
-    "preco_por_kg": 19.9
+    "produto": "Alho Descascado Piasi 1kg",
+    "preco": 25.9,
+    "preco_por_kg": 25.9
   },
   {
-    "id": 23,
+    "id": 29,
     "supermercado": "Tenda",
     "produto": "Mamão Papaya Unidade",
     "preco": 5.1,
     "preco_por_kg": 5.1
   },
   {
-    "id": 24,
+    "id": 30,
     "supermercado": "Tenda",
     "produto": "Banana Nanica Unidade",
     "preco": 1.17,
     "preco_por_kg": 1.17
   },
   {
-    "id": 25,
-    "supermercado": "Tenda",
-    "produto": "Néctar Tial de Uva 1L",
-    "preco": 4.79,
-    "preco_por_kg": 4.79
-  },
-  {
-    "id": 26,
-    "supermercado": "Tenda",
-    "produto": "Macarrão Instantâneo Lámen Carne Todeschini 85g",
-    "preco": 1.29,
-    "preco_por_kg": 15.18
-  },
-  {
-    "id": 27,
+    "id": 31,
     "supermercado": "Tenda",
     "produto": "Mexerica Murcote 130g",
     "preco": 1.3,
     "preco_por_kg": 10
   },
   {
-    "id": 28,
+    "id": 32,
     "supermercado": "Tenda",
-    "produto": "Margarina com Sal Dualis 500g",
-    "preco": 4.09,
-    "preco_por_kg": 8.18
+    "produto": "Bebida de Soja Sabor Pêssego Ades 1L",
+    "preco": 9.49,
+    "preco_por_kg": 9.49
   },
   {
-    "id": 29,
+    "id": 33,
     "supermercado": "Tenda",
-    "produto": "Leite Longa Vida Zero Lactose Tirol 1L",
-    "preco": 5.29,
-    "preco_por_kg": 5.29
+    "produto": "Refresco em Pó Sabor Goiaba Qualimax 1kg",
+    "preco": 10.9,
+    "preco_por_kg": 10.9
   },
   {
-    "id": 30,
+    "id": 34,
+    "supermercado": "Tenda",
+    "produto": "Margarina 50% Lip Zero Trans Coamo Balde 14,5KG",
+    "preco": 114.19,
+    "preco_por_kg": 7.88
+  },
+  {
+    "id": 35,
+    "supermercado": "Tenda",
+    "produto": "Leite Zero Lactose Semidesnatado Italac 1L",
+    "preco": 5.79,
+    "preco_por_kg": 5.79
+  },
+  {
+    "id": 36,
     "supermercado": "Tenda",
     "produto": "Requeijão Cremoso Tirolez Zero Lactose 370g",
     "preco": 16.99,
     "preco_por_kg": 45.92
   },
   {
-    "id": 31,
-    "supermercado": "Tenda",
-    "produto": "Queijo Mussarela Peça Lactovale 4kg",
-    "preco": 115.56,
-    "preco_por_kg": 28.89
-  },
-  {
-    "id": 32,
-    "supermercado": "Tenda",
-    "produto": "Presunto Cozido Seara sem Capa Gordura Fatiado 400g",
-    "preco": 9.96,
-    "preco_por_kg": 24.9
-  },
-  {
-    "id": 33,
-    "supermercado": "Tenda",
-    "produto": "Mortadela Estrelinha 400g",
-    "preco": 4.19,
-    "preco_por_kg": 10.47
-  },
-  {
-    "id": 34,
-    "supermercado": "Tenda",
-    "produto": "Batata Palito Congelada Ludi Mix 2kg",
-    "preco": 8.97,
-    "preco_por_kg": 4.49
-  },
-  {
-    "id": 35,
-    "supermercado": "Tenda",
-    "produto": "Mandioca 500g",
-    "preco": 2,
-    "preco_por_kg": 4
-  },
-  {
-    "id": 36,
-    "supermercado": "Tenda",
-    "produto": "Mix de Legumes não Cozidos para Sopa Congelados De Marchi1,02Kg",
-    "preco": 13.9,
-    "preco_por_kg": 13.63
-  },
-  {
-    "id": 37,
-    "supermercado": "Tenda",
-    "produto": "Água de Coco Coco Quadrado Caixa 1l",
-    "preco": 7.49,
-    "preco_por_kg": 7.49
-  },
-  {
     "id": 38,
     "supermercado": "Tenda",
-    "produto": "Leite Fermentado Jamava 800g",
-    "preco": 7.79,
-    "preco_por_kg": 9.74
+    "produto": "Presunto Fatiado Pamplona 500g",
+    "preco": 17.69,
+    "preco_por_kg": 35.38
   },
   {
     "id": 39,
     "supermercado": "Tenda",
-    "produto": "Iogurte Select Polpa de Morango 480g",
-    "preco": 5.39,
-    "preco_por_kg": 11.23
+    "produto": "Mortadela Defumada Fatiada Aurora 180g",
+    "preco": 6.19,
+    "preco_por_kg": 34.39
   },
   {
     "id": 40,
     "supermercado": "Tenda",
-    "produto": "Polpa de Fruta Acerola Select 100g",
-    "preco": 2.19,
-    "preco_por_kg": 21.9
-  },
-  {
-    "id": 41,
-    "supermercado": "Tenda",
-    "produto": "Polpa de Fruta Abacaxi com Hortelã Select 100g",
-    "preco": 2.09,
-    "preco_por_kg": 20.9
+    "produto": "Batata Congelada Batataria 2kg",
+    "preco": 24.89,
+    "preco_por_kg": 12.45
   },
   {
     "id": 42,
-    "supermercado": "Tenda",
-    "produto": "Arroz Tipo 1 Select 5Kg",
-    "preco": 16.89,
-    "preco_por_kg": 3.38
-  },
-  {
-    "id": 43,
-    "supermercado": "Tenda",
-    "produto": "Feijão Preto Tipo 1 5 Estrelas 1Kg",
-    "preco": 6.39,
-    "preco_por_kg": 6.39
-  },
-  {
-    "id": 44,
-    "supermercado": "Tenda",
-    "produto": "Macarrão de Arroz Espaguete Urbano 500g",
-    "preco": 2.99,
-    "preco_por_kg": 5.98
-  },
-  {
-    "id": 45,
-    "supermercado": "Tenda",
-    "produto": "Macarrão com Ovos Penne Camil 500g",
-    "preco": 3.29,
-    "preco_por_kg": 6.58
-  },
-  {
-    "id": 46,
-    "supermercado": "Tenda",
-    "produto": "Macarrão de Arroz Parafuso Urbano 500g",
-    "preco": 2.99,
-    "preco_por_kg": 5.98
-  },
-  {
-    "id": 47,
-    "supermercado": "Tenda",
-    "produto": "Fettuccine Ao Molho Bolonhesa Com Queijo Parmesão Ralado Perdigão Meu Menu Pacote 300G",
-    "preco": 9.5,
-    "preco_por_kg": 31.67
-  },
-  {
-    "id": 48,
-    "supermercado": "Tenda",
-    "produto": "Tomate Pelado Inteiro Sacciali 400g",
-    "preco": 4.49,
-    "preco_por_kg": 11.22
-  },
-  {
-    "id": 49,
-    "supermercado": "Tenda",
-    "produto": "Molho de Tomate Tradicional Select 1,7kg",
-    "preco": 9.9,
-    "preco_por_kg": 5.82
-  },
-  {
-    "id": 50,
-    "supermercado": "Tenda",
-    "produto": "Azeite de Oliva Extra Virgem Select 2,01L",
-    "preco": 98.9,
-    "preco_por_kg": 49.2
-  },
-  {
-    "id": 51,
-    "supermercado": "Tenda",
-    "produto": "Azeitona Verde sem Caroço Campo Belo 2kg",
-    "preco": 66.9,
-    "preco_por_kg": 33.45
-  },
-  {
-    "id": 52,
-    "supermercado": "Tenda",
-    "produto": "Molho Shoyu Portuense 5L",
-    "preco": 43.9,
-    "preco_por_kg": 8.78
-  },
-  {
-    "id": 53,
-    "supermercado": "Tenda",
-    "produto": "Tempero Receita de Casa Ajinomoto 450g",
-    "preco": 13.89,
-    "preco_por_kg": 30.87
-  },
-  {
-    "id": 54,
-    "supermercado": "Tenda",
-    "produto": "Farofa de Mandioca Temperada Pronta Kisabor 400g",
-    "preco": 6.19,
-    "preco_por_kg": 15.47
-  },
-  {
-    "id": 55,
-    "supermercado": "Tenda",
-    "produto": "Creme para Tratamento 2 em 1 Amido de Milho Skala 1Kg",
-    "preco": 10.19,
-    "preco_por_kg": 10.19
-  },
-  {
-    "id": 56,
-    "supermercado": "Tenda",
-    "produto": "Óleo de Soja Coamo 900ml",
-    "preco": 7.59,
-    "preco_por_kg": 8.43
-  },
-  {
-    "id": 57,
-    "supermercado": "Tenda",
-    "produto": "Vinagre de Álcool Neval 750ml",
-    "preco": 1.79,
-    "preco_por_kg": 2.39
-  },
-  {
-    "id": 58,
-    "supermercado": "Tenda",
-    "produto": "Milho Verde 300g",
-    "preco": 1.38,
-    "preco_por_kg": 4.6
-  },
-  {
-    "id": 59,
     "supermercado": "Tenda",
     "produto": "Seleta de Legumes Congelados De Marchi 1,02kg",
     "preco": 14.89,
     "preco_por_kg": 14.6
   },
   {
+    "id": 43,
+    "supermercado": "Tenda",
+    "produto": "Limpador Perfumado Veja Água de Coco e Melão 2L",
+    "preco": 13.39,
+    "preco_por_kg": 6.7
+  },
+  {
+    "id": 44,
+    "supermercado": "Tenda",
+    "produto": "Leite Fermentado Jamava 800g",
+    "preco": 7.79,
+    "preco_por_kg": 9.74
+  },
+  {
+    "id": 45,
+    "supermercado": "Tenda",
+    "produto": "Arroz Tipo 1 Select 5Kg",
+    "preco": 16.89,
+    "preco_por_kg": 3.38
+  },
+  {
+    "id": 46,
+    "supermercado": "Tenda",
+    "produto": "Feijão Carioca Tipo 1 Oficial 1kg",
+    "preco": 5.59,
+    "preco_por_kg": 5.59
+  },
+  {
+    "id": 47,
+    "supermercado": "Tenda",
+    "produto": "Macarrão de Arroz Espaguete Urbano 500g",
+    "preco": 2.99,
+    "preco_por_kg": 5.98
+  },
+  {
+    "id": 48,
+    "supermercado": "Tenda",
+    "produto": "Macarrão de Arroz Parafuso Urbano 500g",
+    "preco": 2.99,
+    "preco_por_kg": 5.98
+  },
+  {
+    "id": 49,
+    "supermercado": "Tenda",
+    "produto": "Macarrão de Arroz Parafuso Urbano 500g",
+    "preco": 2.99,
+    "preco_por_kg": 5.98
+  },
+  {
+    "id": 50,
+    "supermercado": "Tenda",
+    "produto": "Queijo Ralado Vigor Parmesão 100g",
+    "preco": 8.99,
+    "preco_por_kg": 89.9
+  },
+  {
+    "id": 51,
+    "supermercado": "Tenda",
+    "produto": "Tomate Pelado Inteiro Sacciali 400g",
+    "preco": 4.49,
+    "preco_por_kg": 11.22
+  },
+  {
+    "id": 52,
+    "supermercado": "Tenda",
+    "produto": "Molho de Tomate Tradicional Select 1,7kg",
+    "preco": 9.9,
+    "preco_por_kg": 5.82
+  },
+  {
+    "id": 53,
+    "supermercado": "Tenda",
+    "produto": "Extrato de Tomate Select 300g",
+    "preco": 2.59,
+    "preco_por_kg": 8.63
+  },
+  {
+    "id": 54,
+    "supermercado": "Tenda",
+    "produto": "Azeite de Oliva Extra Virgem Select 2,01L",
+    "preco": 98.9,
+    "preco_por_kg": 49.2
+  },
+  {
+    "id": 55,
+    "supermercado": "Tenda",
+    "produto": "Molho Shoyu Portuense 5L",
+    "preco": 43.9,
+    "preco_por_kg": 8.78
+  },
+  {
+    "id": 56,
+    "supermercado": "Tenda",
+    "produto": "Tempero Receita de Casa Ajinomoto 450g",
+    "preco": 13.89,
+    "preco_por_kg": 30.87
+  },
+  {
+    "id": 57,
+    "supermercado": "Tenda",
+    "produto": "Óleo de Soja Coamo 900ml",
+    "preco": 7.59,
+    "preco_por_kg": 8.43
+  },
+  {
+    "id": 58,
+    "supermercado": "Tenda",
+    "produto": "Vinagre de Álcool Neval 750ml",
+    "preco": 1.79,
+    "preco_por_kg": 2.39
+  },
+  {
+    "id": 59,
+    "supermercado": "Tenda",
+    "produto": "Milho Verde 300g",
+    "preco": 1.38,
+    "preco_por_kg": 4.6
+  },
+  {
     "id": 60,
     "supermercado": "Tenda",
-    "produto": "Sardinha Ralada em Óleo 88 110g",
-    "preco": 4.29,
-    "preco_por_kg": 39
+    "produto": "Seleta de Legumes Congelados De Marchi 1,02kg",
+    "preco": 14.89,
+    "preco_por_kg": 14.6
   },
   {
     "id": 61,
+    "supermercado": "Tenda",
+    "produto": "Sardinha em Óleo Coqueiro 125g",
+    "preco": 5.09,
+    "preco_por_kg": 40.72
+  },
+  {
+    "id": 62,
     "supermercado": "Tenda",
     "produto": "Açúcar Demerara Select 1kg",
     "preco": 3.99,
     "preco_por_kg": 3.99
   },
   {
-    "id": 62,
+    "id": 63,
     "supermercado": "Tenda",
     "produto": "Açúcar Mascavo Select 1kg",
     "preco": 6.99,
     "preco_por_kg": 6.99
   },
   {
-    "id": 63,
-    "supermercado": "Tenda",
-    "produto": "Sal Marinho Marfim 1kg",
-    "preco": 2.09,
-    "preco_por_kg": 2.09
-  },
-  {
-    "id": 64,
+    "id": 65,
     "supermercado": "Tenda",
     "produto": "Suco Concentrado de Caju Maguary 500ml",
     "preco": 3.99,
     "preco_por_kg": 7.98
   },
   {
-    "id": 65,
+    "id": 66,
     "supermercado": "Tenda",
     "produto": "Ketchup Tradicional Ekma 3,3Kg",
     "preco": 22.9,
     "preco_por_kg": 6.94
   },
   {
-    "id": 66,
+    "id": 67,
     "supermercado": "Tenda",
-    "produto": "Maionese Mariana Balde 3kg",
-    "preco": 29.9,
-    "preco_por_kg": 9.97
+    "produto": "Maionese Arisco Tradicional 500 GR",
+    "preco": 7.29,
+    "preco_por_kg": 7.29
   },
   {
-    "id": 67,
+    "id": 68,
     "supermercado": "Tenda",
     "produto": "Mostarda Campo Belo 3,05kg",
     "preco": 16.9,
     "preco_por_kg": 5.54
   },
   {
-    "id": 68,
+    "id": 69,
     "supermercado": "Tenda",
     "produto": "Iogurte Sabor Morango com Leite Condensado Frutap 1,25kg",
     "preco": 13.99,
     "preco_por_kg": 11.19
   },
   {
-    "id": 69,
-    "supermercado": "Tenda",
-    "produto": "Mistura Láctea Creme de Leite Daus 200g",
-    "preco": 1.89,
-    "preco_por_kg": 9.45
-  },
-  {
     "id": 70,
     "supermercado": "Tenda",
-    "produto": "Café em Cápsula NESCAFÉ DOLCE GUSTO Café Au Lait 10 Cápsulas",
-    "preco": 18.39,
-    "preco_por_kg": 18.39
+    "produto": "Creme de Leite Zero Lactose Italac 200g",
+    "preco": 4.19,
+    "preco_por_kg": 20.95
   },
   {
     "id": 71,
     "supermercado": "Tenda",
-    "produto": "Capsula de Café Filtrado Tradicional 3 Corações 10 unid",
-    "preco": 25.49,
-    "preco_por_kg": 25.49
+    "produto": "Café em Cápsulas Pilão Espresso Fortíssimo 52g",
+    "preco": 19.35,
+    "preco_por_kg": 372.12
   },
   {
     "id": 72,
     "supermercado": "Tenda",
-    "produto": "Chá Matte Natural Leão 450ml",
-    "preco": 3.99,
-    "preco_por_kg": 8.87
+    "produto": "Capsula de Café Cerrado Mineiro Compativel com Nespresso 3 Corações 10 unid",
+    "preco": 18.89,
+    "preco_por_kg": 18.89
   },
   {
     "id": 73,
+    "supermercado": "Tenda",
+    "produto": "Café Tradicional Canecão 500g",
+    "preco": 16.49,
+    "preco_por_kg": 32.98
+  },
+  {
+    "id": 74,
     "supermercado": "Tenda",
     "produto": "Kit de Pipoca para Micro-Ondas Yoki com Guaraná Antarctica 1,5L",
     "preco": 9.59,
     "preco_por_kg": 6.39
   },
   {
-    "id": 75,
+    "id": 76,
     "supermercado": "Tenda",
     "produto": "Flocão de Milho Dona Clara 500g",
     "preco": 2.19,
     "preco_por_kg": 4.38
   },
   {
-    "id": 76,
+    "id": 77,
     "supermercado": "Tenda",
     "produto": "Pão de Forma Tradicional Seven Boys 450g",
     "preco": 4.79,
     "preco_por_kg": 10.64
   },
   {
-    "id": 77,
+    "id": 78,
     "supermercado": "Tenda",
     "produto": "Massa de Tapioca Tradicional Select 1kg",
     "preco": 10.9,
     "preco_por_kg": 10.9
   },
   {
-    "id": 78,
-    "supermercado": "Tenda",
-    "produto": "Desinfetante Uso Geral Citrus Lysoform 2L",
-    "preco": 23.89,
-    "preco_por_kg": 11.95
-  },
-  {
     "id": 79,
-    "supermercado": "Tenda",
-    "produto": "Álcool Líquido Select Bicarbonato - 1 Litro",
-    "preco": 4.89,
-    "preco_por_kg": 4.89
-  },
-  {
-    "id": 80,
-    "supermercado": "Tenda",
-    "produto": "Limpador UAU Multiuso Lavanda 500ml",
-    "preco": 3.39,
-    "preco_por_kg": 6.78
-  },
-  {
-    "id": 81,
-    "supermercado": "Tenda",
-    "produto": "Removedor de Esmalte Seduction Zulu 90ml",
-    "preco": 4.79,
-    "preco_por_kg": 53.22
-  },
-  {
-    "id": 82,
     "supermercado": "Tenda",
     "produto": "Aromatizador Bom Ar Click Spray Refil Leve 3 Pague 2 Flor de Algodão",
     "preco": 30.592294,
     "preco_por_kg": 30.59
   },
   {
-    "id": 83,
-    "supermercado": "Tenda",
-    "produto": "Lâmpada Led 12W 6.5K Kian Bivolt",
-    "preco": 6.59,
-    "preco_por_kg": 6.59
-  },
-  {
-    "id": 84,
+    "id": 81,
     "supermercado": "Tenda",
     "produto": "Saco Lixo Reforçado Fecha Fácil Rolo Azul Embalixo 100L 15un.",
     "preco": 16.5,
     "preco_por_kg": 0.17
   },
   {
-    "id": 85,
+    "id": 82,
     "supermercado": "Tenda",
     "produto": "Saco Lixo Reciclado Rolo Preto Embalixo 50L 30un.",
     "preco": 9.59,
     "preco_por_kg": 0.19
   },
   {
-    "id": 86,
+    "id": 83,
+    "supermercado": "Tenda",
+    "produto": "Saco Lixo Econômico Rolo Preto Embalixo 100L 40un. + 10un Grátis",
+    "preco": 18.9,
+    "preco_por_kg": 0.19
+  },
+  {
+    "id": 84,
     "supermercado": "Tenda",
     "produto": "Água Sanitária Branca Triex 2L",
     "preco": 3.99,
     "preco_por_kg": 2
   },
   {
-    "id": 87,
+    "id": 85,
     "supermercado": "Tenda",
-    "produto": "Lava Roupas Líquido OMO Lavanderia Profissional Lavagem Profissional 7 L",
-    "preco": 69.89,
-    "preco_por_kg": 9.98
+    "produto": "Lava Roupa Líquido Urca Azul 5L",
+    "preco": 22.89,
+    "preco_por_kg": 4.58
   },
   {
-    "id": 88,
+    "id": 86,
     "supermercado": "Tenda",
     "produto": "Amaciante Urca Floral 5l",
     "preco": 12.89,
     "preco_por_kg": 2.58
   },
   {
-    "id": 89,
+    "id": 87,
     "supermercado": "Tenda",
     "produto": "Detergente Líquido Neutro Conde 5L",
     "preco": 12.49,
     "preco_por_kg": 2.5
   },
   {
-    "id": 90,
+    "id": 88,
     "supermercado": "Tenda",
     "produto": "Limpador Multiuso Perfumes Rosas & Sedução Uau 500ml",
     "preco": 3.09,
     "preco_por_kg": 6.18
   },
   {
+    "id": 89,
+    "supermercado": "Tenda",
+    "produto": "Limpador Cloro Gel Lavanda Vim 700ml",
+    "preco": 15.69,
+    "preco_por_kg": 22.41
+  },
+  {
+    "id": 90,
+    "supermercado": "Tenda",
+    "produto": "Desinfetante Lavanda Suprema 5L",
+    "preco": 12.09,
+    "preco_por_kg": 2.42
+  },
+  {
     "id": 91,
     "supermercado": "Tenda",
-    "produto": "Limpador Tira Limo com Cloro Ativo Azulim 500ml",
-    "preco": 3.8,
-    "preco_por_kg": 7.6
+    "produto": "Fralda Pampers Supersec M 30 Und",
+    "preco": 29.9,
+    "preco_por_kg": 29.9
   },
   {
     "id": 92,
     "supermercado": "Tenda",
-    "produto": "Desinfetante Pinho Urca 5L",
-    "preco": 13.9,
-    "preco_por_kg": 2.78
-  },
-  {
-    "id": 93,
-    "supermercado": "Tenda",
-    "produto": "Esponja Multiuso Esfrebom 1 Unidade",
-    "preco": 2.19,
-    "preco_por_kg": 2.19
-  },
-  {
-    "id": 94,
-    "supermercado": "Tenda",
-    "produto": "Esponja de Aço Eco Bombril 45g 6 Unidades",
-    "preco": 2.69,
-    "preco_por_kg": 59.78
-  },
-  {
-    "id": 95,
-    "supermercado": "Tenda",
-    "produto": "Fralda Geriátrica XG 18 Unidades",
-    "preco": 34.99,
-    "preco_por_kg": 34.99
-  },
-  {
-    "id": 96,
-    "supermercado": "Tenda",
-    "produto": "Papel Higiênico Folha Simples Select 30m 4un",
-    "preco": 4.99,
-    "preco_por_kg": 4.99
-  },
-  {
-    "id": 97,
-    "supermercado": "Tenda",
-    "produto": "Desodorizador Sanitário Pato Pastilha Adesiva Floral 3UN 20% Desconto",
+    "produto": "Papel Higiênico Folha Simples Sublime 30m Leve 12 Pague 11",
     "preco": 12.19,
     "preco_por_kg": 12.19
   },
   {
-    "id": 98,
+    "id": 93,
     "supermercado": "Tenda",
-    "produto": "Escova Dental Oral B 123 Limpeza Brilhante",
-    "preco": 5.59,
-    "preco_por_kg": 0.05
+    "produto": "Gel Adesivo Sanitário Pato Lavanda Refil 38g",
+    "preco": 20.99,
+    "preco_por_kg": 552.37
   },
   {
-    "id": 99,
+    "id": 94,
     "supermercado": "Tenda",
     "produto": "Creme Dental Red Hot Close Up 130g",
     "preco": 5.89,
     "preco_por_kg": 45.31
   },
   {
-    "id": 100,
+    "id": 96,
     "supermercado": "Tenda",
-    "produto": "Sabonete Líquido Dex Softfix Neutro - 1,9L",
-    "preco": 15.19,
-    "preco_por_kg": 7.99
+    "produto": "Sabonete em Barra Rexona Antibacterial Fresh 84g",
+    "preco": 2.49,
+    "preco_por_kg": 29.64
   },
   {
-    "id": 101,
-    "supermercado": "Tenda",
-    "produto": "Sabonete Líquido Dex Softfix Neutro - 1,9L",
-    "preco": 15.19,
-    "preco_por_kg": 7.99
-  },
-  {
-    "id": 102,
+    "id": 97,
     "supermercado": "Tenda",
     "produto": "Sabonete Líquido Perfuminho para Bebê 1,9L- Dex",
     "preco": 15.19,
     "preco_por_kg": 7.99
   },
   {
-    "id": 103,
+    "id": 98,
     "supermercado": "Tenda",
     "produto": "Gel Fixador Incolor Soft Fix 250g",
     "preco": 6.49,
     "preco_por_kg": 25.96
   },
   {
-    "id": 105,
+    "id": 99,
     "supermercado": "Tenda",
     "produto": "Lenço Umedecido Toque da Seda Neve 48 unidades",
     "preco": 3.27,
     "preco_por_kg": 3.27
   },
   {
-    "id": 106,
+    "id": 100,
     "supermercado": "Tenda",
     "produto": "Algodão Disco Select 50Un",
     "preco": 6.49,
     "preco_por_kg": 6.49
   },
   {
-    "id": 109,
+    "id": 101,
+    "supermercado": "Tenda",
+    "produto": "Enxaguante Bucal Hortelã Cool Mint Listerine 1,5L",
+    "preco": 47.59,
+    "preco_por_kg": 31.73
+  },
+  {
+    "id": 102,
+    "supermercado": "Tenda",
+    "produto": "Bisnaguinha Kim 300g",
+    "preco": 5.79,
+    "preco_por_kg": 19.3
+  },
+  {
+    "id": 103,
     "supermercado": "Tenda",
     "produto": "Areia para Gatos Putz 4kg",
     "preco": 11.9,
     "preco_por_kg": 2.98
   },
   {
-    "id": 111,
+    "id": 104,
     "supermercado": "Tenda",
-    "produto": "Alimento para Gatos Castrados Buddy Sabor Frango 900g",
-    "preco": 14.65,
-    "preco_por_kg": 16.28
+    "produto": "Fubá Mimoso PQ 5kg",
+    "preco": 18.9,
+    "preco_por_kg": 3.78
+  },
+  {
+    "id": 105,
+    "supermercado": "Tenda",
+    "produto": "Alimento Para Gatos Castrados Sachê Sabor Carne ao Molho Whiskas 85g",
+    "preco": 2.29,
+    "preco_por_kg": 26.94
   }
 ]

@@ -2,729 +2,652 @@
   {
     "id": 1,
     "supermercado": "Arena",
+    "produto": "Carne Moída Bovina Friboi Congelada Pacote 500g",
+    "preco": 16.9,
+    "preco_por_kg": 33.8
+  },
+  {
+    "id": 2,
+    "supermercado": "Arena",
+    "produto": "Linguiça Calabresa Sadia Pacote 5kg",
+    "preco": 114.5,
+    "preco_por_kg": 22.9
+  },
+  {
+    "id": 3,
+    "supermercado": "Arena",
+    "produto": "Hambúrguer De Carne Bovina Air Fryer Seara 150g",
+    "preco": 6.29,
+    "preco_por_kg": 41.93
+  },
+  {
+    "id": 4,
+    "supermercado": "Arena",
+    "produto": "Linguiça Toscana Pamplona Bandeja Kg",
+    "preco": 16.99,
+    "preco_por_kg": 16.99
+  },
+  {
+    "id": 5,
+    "supermercado": "Arena",
+    "produto": "Salsicha Hot Dog Nobre Pacote 3kg",
+    "preco": 23.49,
+    "preco_por_kg": 7.83
+  },
+  {
+    "id": 6,
+    "supermercado": "Arena",
+    "produto": "Coxa Com Sobrecoxa Frango Familiar Bandeja Kg",
+    "preco": 12.49,
+    "preco_por_kg": 12.49
+  },
+  {
+    "id": 7,
+    "supermercado": "Arena",
+    "produto": "Filé De Coxa De Frango Com Pele Resfriado À Granel Kg",
+    "preco": 18.9,
+    "preco_por_kg": 18.9
+  },
+  {
+    "id": 8,
+    "supermercado": "Arena",
+    "produto": "Bisteca Suína Bandeja Kg",
+    "preco": 22.9,
+    "preco_por_kg": 22.9
+  },
+  {
+    "id": 9,
+    "supermercado": "Arena",
+    "produto": "Miolo Alcatra Bovino Porcionado Kg",
+    "preco": 54.9,
+    "preco_por_kg": 54.9
+  },
+  {
+    "id": 10,
+    "supermercado": "Arena",
+    "produto": "Contra Filé Bovino Porcionado Bandeja Granel",
+    "preco": 59.9,
+    "preco_por_kg": 59.9
+  },
+  {
+    "id": 11,
+    "supermercado": "Arena",
+    "produto": "Músculo Bovino Bandeja Kg",
+    "preco": 42.9,
+    "preco_por_kg": 42.9
+  },
+  {
+    "id": 12,
+    "supermercado": "Arena",
     "produto": "Fórmula Infantil Nanlac Comfor 800g",
     "preco": 74.9,
     "preco_por_kg": 93.63
   },
   {
-    "id": 2,
+    "id": 13,
     "supermercado": "Arena",
     "produto": "Ovos Iana Grande Branco Graciana Queens Eggs Com 10 Unidades",
     "preco": 8.99,
     "preco_por_kg": 8.99
   },
   {
-    "id": 3,
+    "id": 14,
     "supermercado": "Arena",
     "produto": "Batata-Doce Rosada Kg",
     "preco": 5.79,
     "preco_por_kg": 5.79
   },
   {
-    "id": 4,
+    "id": 15,
     "supermercado": "Arena",
     "produto": "Cebola Kg",
     "preco": 8.99,
     "preco_por_kg": 8.99
   },
   {
-    "id": 5,
+    "id": 16,
     "supermercado": "Arena",
     "produto": "Tomate Italiano Kg",
     "preco": 19.85,
     "preco_por_kg": 19.85
   },
   {
-    "id": 6,
+    "id": 17,
     "supermercado": "Arena",
     "produto": "Pimentão Verde Bandeja",
     "preco": 13.89,
     "preco_por_kg": 13.89
   },
   {
-    "id": 7,
+    "id": 18,
     "supermercado": "Arena",
-    "produto": "Pimentão Vermelho Kg",
-    "preco": 21.9,
-    "preco_por_kg": 21.9
+    "produto": "Vagem Kg",
+    "preco": 23.89,
+    "preco_por_kg": 23.89
   },
   {
-    "id": 8,
-    "supermercado": "Arena",
-    "produto": "Pimentão Amarelo Kg",
-    "preco": 21.9,
-    "preco_por_kg": 21.9
-  },
-  {
-    "id": 9,
-    "supermercado": "Arena",
-    "produto": "Pimentão Verde Bandeja",
-    "preco": 13.89,
-    "preco_por_kg": 13.89
-  },
-  {
-    "id": 10,
-    "supermercado": "Arena",
-    "produto": "Refrigerante Limão Bioleve Zero Pet 1,5l",
-    "preco": 6.49,
-    "preco_por_kg": 4.33
-  },
-  {
-    "id": 11,
-    "supermercado": "Arena",
-    "produto": "Vagem Congelado Fina 1kg",
-    "preco": 19.89,
-    "preco_por_kg": 19.89
-  },
-  {
-    "id": 13,
+    "id": 20,
     "supermercado": "Arena",
     "produto": "Beterraba Kg",
     "preco": 4.99,
     "preco_por_kg": 4.99
   },
   {
-    "id": 14,
-    "supermercado": "Arena",
-    "produto": "Inhame Kg",
-    "preco": 9.89,
-    "preco_por_kg": 9.89
-  },
-  {
-    "id": 15,
-    "supermercado": "Arena",
-    "produto": "Chá Verde Natural Tea Laranja E Gengibre 1l",
-    "preco": 6.59,
-    "preco_por_kg": 6.59
-  },
-  {
-    "id": 16,
+    "id": 21,
     "supermercado": "Arena",
     "produto": "Cenoura Kg",
     "preco": 5.99,
     "preco_por_kg": 5.99
   },
   {
-    "id": 17,
+    "id": 22,
     "supermercado": "Arena",
     "produto": "Chuchu Kg",
     "preco": 3.99,
     "preco_por_kg": 3.99
   },
   {
-    "id": 18,
+    "id": 23,
     "supermercado": "Arena",
     "produto": "Mandioquinha Kg",
     "preco": 14.85,
     "preco_por_kg": 14.85
   },
   {
-    "id": 19,
+    "id": 24,
     "supermercado": "Arena",
     "produto": "Cheiro Verde Kisabor Folha 8g",
     "preco": 2.99,
     "preco_por_kg": 373.75
   },
   {
-    "id": 20,
-    "supermercado": "Arena",
-    "produto": "Alface Crespa Hidropônica Jw Unid.",
-    "preco": 4.9,
-    "preco_por_kg": 4.9
-  },
-  {
-    "id": 21,
+    "id": 27,
     "supermercado": "Arena",
     "produto": "Repolho Verde Kg",
     "preco": 5.99,
     "preco_por_kg": 5.99
   },
   {
-    "id": 22,
+    "id": 28,
     "supermercado": "Arena",
     "produto": "Alho Descascado Hortmix 600g",
     "preco": 29.9,
     "preco_por_kg": 49.83
   },
   {
-    "id": 23,
+    "id": 29,
     "supermercado": "Arena",
     "produto": "Mamão Papaya Kg",
     "preco": 7.98,
     "preco_por_kg": 7.98
   },
   {
-    "id": 24,
+    "id": 30,
     "supermercado": "Arena",
     "produto": "Banana Nanica Kg",
     "preco": 6.79,
     "preco_por_kg": 6.79
   },
   {
-    "id": 25,
+    "id": 32,
     "supermercado": "Arena",
-    "produto": "Bebida De Soja Mupy Uva 1l",
-    "preco": 9.89,
-    "preco_por_kg": 9.89
+    "produto": "Energético Bally Morango E Pessêgo Zero Áçucar Lt",
+    "preco": 6.99,
+    "preco_por_kg": 6.99
   },
   {
-    "id": 26,
+    "id": 33,
     "supermercado": "Arena",
-    "produto": "Refrigerante Xereta Maçã - 2l",
-    "preco": 4.99,
-    "preco_por_kg": 2.5
+    "produto": "Goiaba Vermelha Kg",
+    "preco": 13.9,
+    "preco_por_kg": 13.9
   },
   {
-    "id": 27,
-    "supermercado": "Arena",
-    "produto": "Refrigerante Bioleve Mexerica E Limão Zero Pet 1,5l",
-    "preco": 6.49,
-    "preco_por_kg": 4.33
-  },
-  {
-    "id": 28,
-    "supermercado": "Arena",
-    "produto": "Margarina Dualis Com Sal 500g",
-    "preco": 3.99,
-    "preco_por_kg": 7.98
-  },
-  {
-    "id": 29,
+    "id": 35,
     "supermercado": "Arena",
     "produto": "Leite Longa Vida Italac Semidesnatado Zero Lactose 1l",
     "preco": 6.49,
     "preco_por_kg": 6.49
   },
   {
-    "id": 30,
+    "id": 36,
     "supermercado": "Arena",
     "produto": "Requeijão Catupiry Zero Lactose Copo 150g",
     "preco": 8.99,
     "preco_por_kg": 59.93
   },
   {
-    "id": 31,
+    "id": 37,
     "supermercado": "Arena",
-    "produto": "Canelone Ki Massas Presunto E Mussarela 500g",
-    "preco": 22.39,
-    "preco_por_kg": 44.78
+    "produto": "Queijo Mussarela De Bufala Bom Destino Barra Fatiada 150g",
+    "preco": 12.99,
+    "preco_por_kg": 86.6
   },
   {
-    "id": 32,
+    "id": 38,
     "supermercado": "Arena",
-    "produto": "Presunto Cozido Pamplona Sem Capa De Gordura Peça Kg",
-    "preco": 24.99,
-    "preco_por_kg": 24.99
+    "produto": "Presunto Cozido Pamplona Sem Capa De Gordura Fatiado Bandeja Kg",
+    "preco": 28.9,
+    "preco_por_kg": 28.9
   },
   {
-    "id": 33,
+    "id": 39,
     "supermercado": "Arena",
-    "produto": "Mortadela Confiança 1 Kg",
-    "preco": 8.69,
-    "preco_por_kg": 8.69
+    "produto": "Mortadela Seara Gourmet Defumada Fatiada 180g",
+    "preco": 7.49,
+    "preco_por_kg": 41.61
   },
   {
-    "id": 34,
+    "id": 40,
     "supermercado": "Arena",
     "produto": "Batata Congeladal Uai 2kg",
     "preco": 21.39,
     "preco_por_kg": 10.7
   },
   {
-    "id": 35,
-    "supermercado": "Arena",
-    "produto": "Mandioca Kg",
-    "preco": 3.99,
-    "preco_por_kg": 3.99
-  },
-  {
-    "id": 36,
+    "id": 42,
     "supermercado": "Arena",
     "produto": "Legumes Congelado Grano Mix Tradicional 1kg",
     "preco": 17.99,
     "preco_por_kg": 17.99
   },
   {
-    "id": 37,
+    "id": 43,
     "supermercado": "Arena",
     "produto": "Água Coco Quadrado 1l",
     "preco": 7.89,
     "preco_por_kg": 7.89
   },
   {
-    "id": 38,
+    "id": 44,
     "supermercado": "Arena",
     "produto": "Leite Fermentado Desnatado Frutap 1,15kg",
     "preco": 16.49,
     "preco_por_kg": 14.34
   },
   {
-    "id": 39,
-    "supermercado": "Arena",
-    "produto": "Bebida Láctea Batavo Polpa Morango 540g",
-    "preco": 7.99,
-    "preco_por_kg": 14.8
-  },
-  {
-    "id": 40,
-    "supermercado": "Arena",
-    "produto": "Polpa Polpanorte Acerola E Laranja",
-    "preco": 2.79,
-    "preco_por_kg": 2.79
-  },
-  {
-    "id": 41,
-    "supermercado": "Arena",
-    "produto": "Polpa Polpanorte Abacaxi Com Hortelã 100g",
-    "preco": 2.79,
-    "preco_por_kg": 27.9
-  },
-  {
-    "id": 42,
+    "id": 45,
     "supermercado": "Arena",
     "produto": "Arroz Tipo 1 Dona Milú Agulhinha Pacote 5kg",
     "preco": 18.99,
     "preco_por_kg": 3.8
   },
   {
-    "id": 43,
+    "id": 46,
     "supermercado": "Arena",
-    "produto": "Feijão Preto Serrazul 1kg",
-    "preco": 5.99,
-    "preco_por_kg": 5.99
+    "produto": "Feijão Carioca Du Divino 1kg",
+    "preco": 6.95,
+    "preco_por_kg": 6.95
   },
   {
-    "id": 45,
+    "id": 48,
     "supermercado": "Arena",
     "produto": "Macarrão Urbano Arroz Pena Sem Glúten - 500g",
     "preco": 4.69,
     "preco_por_kg": 9.38
   },
   {
-    "id": 47,
+    "id": 50,
     "supermercado": "Arena",
     "produto": "Queijo Ralado Pamfis Mussarela 250g",
     "preco": 16.99,
     "preco_por_kg": 67.96
   },
   {
-    "id": 48,
+    "id": 51,
     "supermercado": "Arena",
     "produto": "Tomate Pelado Olé Inteiro Lata 240g",
     "preco": 5.69,
     "preco_por_kg": 23.71
   },
   {
-    "id": 49,
+    "id": 52,
     "supermercado": "Arena",
     "produto": "Molho De Tomate Pomodoro Tradicional Sachê",
     "preco": 1.69,
     "preco_por_kg": 1.69
   },
   {
-    "id": 50,
+    "id": 53,
+    "supermercado": "Arena",
+    "produto": "Extrato De Tomate Val Sachê 1,7kg",
+    "preco": 13.99,
+    "preco_por_kg": 8.23
+  },
+  {
+    "id": 54,
     "supermercado": "Arena",
     "produto": "Azeite Alma Lusa Extra Virgem 500ml",
     "preco": 24.9,
     "preco_por_kg": 49.8
   },
   {
-    "id": 51,
-    "supermercado": "Arena",
-    "produto": "Azeitona Verde Vale Fertil Sem Caroco Bag 1,01 Kg",
-    "preco": 45.9,
-    "preco_por_kg": 45.45
-  },
-  {
-    "id": 52,
+    "id": 55,
     "supermercado": "Arena",
     "produto": "Molho Shoyu Kisabor Pet 1,01l",
     "preco": 12.79,
     "preco_por_kg": 12.66
   },
   {
-    "id": 53,
+    "id": 56,
     "supermercado": "Arena",
     "produto": "Tempero Em Pó Ajino-Moto Saco 500g",
     "preco": 32.45,
     "preco_por_kg": 64.9
   },
   {
-    "id": 54,
-    "supermercado": "Arena",
-    "produto": "Farofa Temperada Kisabor Mandioca 400g",
-    "preco": 6.59,
-    "preco_por_kg": 16.47
-  },
-  {
-    "id": 55,
-    "supermercado": "Arena",
-    "produto": "Amido De Milho Pq - 1kg",
-    "preco": 8.39,
-    "preco_por_kg": 8.39
-  },
-  {
-    "id": 56,
+    "id": 57,
     "supermercado": "Arena",
     "produto": "Óleo De Soja Cocomar Pet 900ml",
     "preco": 7.49,
     "preco_por_kg": 8.32
   },
   {
-    "id": 57,
+    "id": 58,
     "supermercado": "Arena",
     "produto": "Vinagre Palladio Álcool Pet 750ml",
     "preco": 2.19,
     "preco_por_kg": 2.92
   },
   {
-    "id": 58,
+    "id": 59,
     "supermercado": "Arena",
     "produto": "Milho Verde Jw - Bandeja 700g",
     "preco": 6.99,
     "preco_por_kg": 9.99
   },
   {
-    "id": 59,
+    "id": 60,
     "supermercado": "Arena",
     "produto": "Seleta De Legumes Predilecta Lata 170g",
     "preco": 4.39,
     "preco_por_kg": 25.82
   },
   {
-    "id": 60,
+    "id": 61,
     "supermercado": "Arena",
     "produto": "Sardinha Robinson Crusoé Em Óleo 84g",
     "preco": 5.99,
     "preco_por_kg": 71.31
   },
   {
-    "id": 61,
+    "id": 62,
     "supermercado": "Arena",
     "produto": "Açúcar Demerara Caravelas 1kg",
     "preco": 5.69,
     "preco_por_kg": 5.69
   },
   {
-    "id": 62,
+    "id": 63,
     "supermercado": "Arena",
     "produto": "Açúcar Mascavo União Pacote - 1kg",
     "preco": 20.9,
     "preco_por_kg": 20.9
   },
   {
-    "id": 63,
-    "supermercado": "Arena",
-    "produto": "Sal Grosso Lebre Para Churrasco 1kg",
-    "preco": 2.95,
-    "preco_por_kg": 2.95
-  },
-  {
     "id": 64,
     "supermercado": "Arena",
-    "produto": "Suco Maguary Concentrado Cajú Pet 1l",
-    "preco": 8.95,
-    "preco_por_kg": 8.95
+    "produto": "Sal Integral Fino Br Spices Pouch 500g",
+    "preco": 5.99,
+    "preco_por_kg": 11.98
   },
   {
     "id": 65,
+    "supermercado": "Arena",
+    "produto": "Suco Maguary Concentrado Caju Pet 500ml",
+    "preco": 5.15,
+    "preco_por_kg": 10.3
+  },
+  {
+    "id": 66,
     "supermercado": "Arena",
     "produto": "Ketchup Lanchero Garrafa - 1,01kg",
     "preco": 6.99,
     "preco_por_kg": 6.92
   },
   {
-    "id": 66,
+    "id": 67,
     "supermercado": "Arena",
-    "produto": "Maionese Saúde Balde 3kg",
-    "preco": 21.49,
-    "preco_por_kg": 7.16
+    "produto": "Maionese Saúde Sachê 1kg",
+    "preco": 7.89,
+    "preco_por_kg": 7.89
   },
   {
-    "id": 67,
+    "id": 68,
     "supermercado": "Arena",
     "produto": "Mostarda Lanchero Amarela Pet 3kg",
     "preco": 15.29,
     "preco_por_kg": 5.1
   },
   {
-    "id": 68,
+    "id": 69,
     "supermercado": "Arena",
     "produto": "Iogurte Semi Desnatado Frutap Morango Com Leite Condensado 1,15kg",
     "preco": 13.99,
     "preco_por_kg": 12.17
   },
   {
-    "id": 69,
-    "supermercado": "Arena",
-    "produto": "Mistura Creme De Leite Mococa Tp 200g",
-    "preco": 2.05,
-    "preco_por_kg": 10.25
-  },
-  {
     "id": 70,
     "supermercado": "Arena",
-    "produto": "Café Em Cápsula Nescafé Dolce Gusto Cappuccino 10 Cápsulas",
-    "preco": 20.79,
-    "preco_por_kg": 20.79
+    "produto": "Creme De Leite Italac Zero Lactose Tp 200g",
+    "preco": 4.29,
+    "preco_por_kg": 21.45
   },
   {
     "id": 71,
+    "supermercado": "Arena",
+    "produto": "Cápsulas De Alumínio Pilão Espresso 12 C/20 Unid. 104g",
+    "preco": 41.99,
+    "preco_por_kg": 403.75
+  },
+  {
+    "id": 72,
+    "supermercado": "Arena",
+    "produto": "Bebida Em Cápsulas Três Corações Café Com Leite Com 10 Unidades 90g",
+    "preco": 24.69,
+    "preco_por_kg": 274.33
+  },
+  {
+    "id": 73,
     "supermercado": "Arena",
     "produto": "Café Canecão Tradicional Vácuo 500g",
     "preco": 17.89,
     "preco_por_kg": 35.78
   },
   {
-    "id": 72,
+    "id": 74,
     "supermercado": "Arena",
-    "produto": "Chá Branco Natural Tea Lichia 1l",
-    "preco": 6.59,
-    "preco_por_kg": 6.59
+    "produto": "Pipoca Microondas Yoki Natural - 100g",
+    "preco": 4.25,
+    "preco_por_kg": 42.5
   },
   {
-    "id": 75,
+    "id": 76,
     "supermercado": "Arena",
     "produto": "Farinha De Milho Kisabor Flocão 500g",
     "preco": 3.19,
     "preco_por_kg": 6.38
   },
   {
-    "id": 76,
+    "id": 77,
     "supermercado": "Arena",
     "produto": "Pão De Forma Tradicional De Panes - 400g",
     "preco": 4.29,
     "preco_por_kg": 10.72
   },
   {
-    "id": 77,
+    "id": 78,
     "supermercado": "Arena",
     "produto": "Tapioca Da Terrinha 1kg",
     "preco": 12.99,
     "preco_por_kg": 12.99
   },
   {
-    "id": 78,
-    "supermercado": "Arena",
-    "produto": "Desinfetante Líquido Lysoform Original 5l",
-    "preco": 51.9,
-    "preco_por_kg": 10.38
-  },
-  {
-    "id": 80,
-    "supermercado": "Arena",
-    "produto": "Limpador Multi Uso Barbarex Tradicional 500ml",
-    "preco": 2.79,
-    "preco_por_kg": 5.58
-  },
-  {
-    "id": 81,
-    "supermercado": "Arena",
-    "produto": "Removedor De Esmalte Zulu Seduction 500ml",
-    "preco": 19.69,
-    "preco_por_kg": 39.38
-  },
-  {
-    "id": 82,
+    "id": 79,
     "supermercado": "Arena",
     "produto": "Aromatizador Bom Ar Click Spray Refil Leve 3 Pague 2 Flor De Algodão",
     "preco": 20.98,
     "preco_por_kg": 20.98
   },
   {
-    "id": 83,
-    "supermercado": "Arena",
-    "produto": "Lampada Ourolux Led 9w Biv 6500k Unid.",
-    "preco": 4.19,
-    "preco_por_kg": 4.19
-  },
-  {
-    "id": 84,
+    "id": 81,
     "supermercado": "Arena",
     "produto": "Saco De Lixo Saron 100l Com 5 Unidades",
     "preco": 6.99,
     "preco_por_kg": 0.07
   },
   {
-    "id": 85,
+    "id": 82,
     "supermercado": "Arena",
     "produto": "Saco De Lixo Saron 50l Rolo Com 30 Unidades",
     "preco": 12.99,
     "preco_por_kg": 0.26
   },
   {
+    "id": 83,
+    "supermercado": "Arena",
+    "produto": "Saco De Lixo Embalixo Mg 100l C/ 40 + 10 Unid.",
+    "preco": 25.99,
+    "preco_por_kg": 0.26
+  },
+  {
+    "id": 84,
+    "supermercado": "Arena",
+    "produto": "Água Sanitária Barbarex - 1l",
+    "preco": 3.29,
+    "preco_por_kg": 3.29
+  },
+  {
+    "id": 85,
+    "supermercado": "Arena",
+    "produto": "Lava-Roupas Líquido Barbarex 5l",
+    "preco": 28.99,
+    "preco_por_kg": 5.8
+  },
+  {
     "id": 86,
-    "supermercado": "Arena",
-    "produto": "Água Sanitária Bio-Kriss 5l",
-    "preco": 9.99,
-    "preco_por_kg": 2
-  },
-  {
-    "id": 87,
-    "supermercado": "Arena",
-    "produto": "Lava-Roupas Líquido Omo Lavagem Perfeita Profissional 7l",
-    "preco": 73.9,
-    "preco_por_kg": 10.56
-  },
-  {
-    "id": 88,
     "supermercado": "Arena",
     "produto": "Amaciante De Roupa Barbarex Max 5l",
     "preco": 15.99,
     "preco_por_kg": 3.2
   },
   {
-    "id": 89,
+    "id": 87,
     "supermercado": "Arena",
     "produto": "Detergente Ypê Neutro 5l",
     "preco": 23.89,
     "preco_por_kg": 4.78
   },
   {
-    "id": 90,
+    "id": 88,
     "supermercado": "Arena",
     "produto": "Limpador Multiuso Ype Árabe 500ml",
     "preco": 3.75,
     "preco_por_kg": 7.5
   },
   {
-    "id": 91,
+    "id": 89,
     "supermercado": "Arena",
     "produto": "Limpador Multiuso Uau Cloro Ativo 5+ Squeeze 20% Grátis 500ml",
     "preco": 6.07,
     "preco_por_kg": 12.14
   },
   {
-    "id": 92,
+    "id": 90,
     "supermercado": "Arena",
     "produto": "Desinfetante Barbarex Sensações 5l",
     "preco": 11.99,
     "preco_por_kg": 2.4
   },
   {
-    "id": 93,
+    "id": 91,
     "supermercado": "Arena",
-    "produto": "Esponja Multiuso Assolan Pertuto 1 Unid.",
-    "preco": 1.19,
-    "preco_por_kg": 1.19
+    "produto": "Fralda Descartavel Pampers Pants P C/ 26 Unid.",
+    "preco": 37.99,
+    "preco_por_kg": 37.99
   },
   {
-    "id": 94,
-    "supermercado": "Arena",
-    "produto": "Esponja Bombril Multi Uso Leve 4 Pague 3 Unid.",
-    "preco": 5.59,
-    "preco_por_kg": 5.59
-  },
-  {
-    "id": 95,
-    "supermercado": "Arena",
-    "produto": "Fralda Descartável Little Baby Mega Xg C/ 34 Unid.",
-    "preco": 29.99,
-    "preco_por_kg": 29.99
-  },
-  {
-    "id": 96,
+    "id": 92,
     "supermercado": "Arena",
     "produto": "Papel Higiênico Folha Dupla Vip Personal Neutro 30m X 10cm",
     "preco": 7.59,
     "preco_por_kg": 7.59
   },
   {
-    "id": 98,
-    "supermercado": "Arena",
-    "produto": "Escova Dental Sorriso Original Unid.",
-    "preco": 3.99,
-    "preco_por_kg": 3.99
-  },
-  {
-    "id": 99,
+    "id": 94,
     "supermercado": "Arena",
     "produto": "Creme Dental Sorriso Tripla Proteção Limpeza Completa Leve 12 Pague 10",
     "preco": 31.9,
     "preco_por_kg": 31.9
   },
   {
-    "id": 100,
-    "supermercado": "Arena",
-    "produto": "Sabonete Líquido Deoline Erva Doce Suave Refil1l",
-    "preco": 9.99,
-    "preco_por_kg": 9.99
-  },
-  {
-    "id": 101,
+    "id": 96,
     "supermercado": "Arena",
     "produto": "Sabonete Barra Siene 80g Lavanda",
     "preco": 1.25,
     "preco_por_kg": 15.63
   },
   {
-    "id": 102,
+    "id": 97,
     "supermercado": "Arena",
     "produto": "Sabonete Granado Bebe Glicerina 90g",
     "preco": 6.99,
     "preco_por_kg": 77.67
   },
   {
-    "id": 103,
+    "id": 98,
     "supermercado": "Arena",
     "produto": "Gel Fixador Try Fix Media Brilho Molhado Incolor 01",
     "preco": 8.89,
     "preco_por_kg": 8.89
   },
   {
-    "id": 104,
+    "id": 99,
     "supermercado": "Arena",
-    "produto": "Hastes Flexíveis Topz C/ 75 Unid.",
-    "preco": 3.59,
-    "preco_por_kg": 3.59
+    "produto": "Lenço Umedecido Lysoform Original C/ 36 Unid.",
+    "preco": 24.79,
+    "preco_por_kg": 24.79
   },
   {
-    "id": 105,
-    "supermercado": "Arena",
-    "produto": "Lenços Umedecidos Huggies Disney Baby Tripla Proteção Com 88 Unid.",
-    "preco": 12.99,
-    "preco_por_kg": 12.99
-  },
-  {
-    "id": 106,
+    "id": 100,
     "supermercado": "Arena",
     "produto": "Algodão Disco Bellacotton C/ 50 Unid.",
     "preco": 11.59,
     "preco_por_kg": 11.59
   },
   {
-    "id": 107,
+    "id": 101,
     "supermercado": "Arena",
     "produto": "Antisséptico Listerine Cool Mint - 1,5l",
     "preco": 47.9,
     "preco_por_kg": 31.93
   },
   {
-    "id": 108,
+    "id": 102,
     "supermercado": "Arena",
     "produto": "Pão Bisnaguinha De Panes 300g",
     "preco": 5.99,
     "preco_por_kg": 19.97
   },
   {
-    "id": 109,
+    "id": 103,
     "supermercado": "Arena",
     "produto": "Areia Higiênica Catzone Para Gato 4kg",
     "preco": 11.9,
     "preco_por_kg": 2.98
   },
   {
-    "id": 110,
+    "id": 104,
     "supermercado": "Arena",
     "produto": "Fubá Pq Mimoso 1kg",
     "preco": 4.29,
     "preco_por_kg": 4.29
   },
   {
-    "id": 111,
+    "id": 105,
     "supermercado": "Arena",
-    "produto": "Alimento Para Gatos Whiskas Adulto Mix Carne 2,7kg",
-    "preco": 49.9,
-    "preco_por_kg": 18.48
+    "produto": "Alimento Para Gatos Whiskas Carne Sachê 85g",
+    "preco": 2.69,
+    "preco_por_kg": 31.65
   }
 ]
