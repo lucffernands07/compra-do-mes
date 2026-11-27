@@ -32,7 +32,6 @@ function extrairPeso(nome) {
 
 function parsePrecoBR(raw) {
   if (!raw) return 0;
-  // Remove sufixos como "/kg", "/un", "de:", "por:"
   const semUnidade = raw.replace(/\/(kg|g|ml|l|un|und)\b/gi, " ");
   const match = semUnidade.match(/(\d{1,4}(?:\.\d{3})*,\d{2}|\d+[.,]\d{2})/);
   if (!match) return 0;
@@ -146,10 +145,11 @@ async function main() {
         });
         statusHttp = resp ? resp.status() : "sem_resposta";
 
-        await page.waitForFunction(
-          () => /R\$\s*\d/.test(document.body?.innerText || ""),
-          { timeout: 15000 }
-        ).catch(() => {});
+        await page.waitForSelector('a[href*="/produto/"], span[class*="sc-aaf59d57-5"]', {
+          timeout: 15000
+        }).catch(() => {
+          console.log(`⏳ [LOG] Card de produto não apareceu em 15s para "${termoParaBusca}"`);
+        });
 
         await page.mouse.wheel({ deltaY: 600 });
         await new Promise(r => setTimeout(r, 1200));
@@ -159,35 +159,34 @@ async function main() {
       }
 
       const diagnostico = await page.evaluate(() => {
-        // 1. Tenta estrutura styled-components vista no HTML do produto
-        const nomesStyled = Array.from(
-          document.querySelectorAll('[class*="sc-e4e983dc-1"], span.product-name, [class*="product-name"], [class*="productName"]')
-        );
-
+        const linksProdutos = Array.from(document.querySelectorAll('a[href*="/produto/"]'));
         const vistos = new Set();
         const extraidos = [];
 
-        for (const elNome of nomesStyled) {
-          const nome = (elNome.innerText || elNome.textContent || "").trim();
-          if (!nome || nome.length < 3 || vistos.has(nome)) continue;
+        for (const card of linksProdutos) {
+          const nomeEl =
+            card.querySelector('span[class*="sc-aaf59d57-5"]') ||
+            card.querySelector("span[title]");
 
-          const card =
-            elNome.closest('[class*="sc-8c2b9d10-4"]') ||
-            elNome.closest("li") ||
-            elNome.closest('[class*="product-item"]') ||
-            elNome.closest('[class*="product-card"]') ||
-            elNome.closest('[class*="product"]') ||
-            elNome.parentElement?.parentElement?.parentElement ||
-            elNome.parentElement?.parentElement ||
-            document.body;
+          const imgProduto = Array.from(card.querySelectorAll("img[alt]")).find(
+            img => img.alt && !/oferta do clube/i.test(img.alt)
+          );
+
+          const nome = (
+            nomeEl?.getAttribute("title") ||
+            nomeEl?.innerText ||
+            nomeEl?.textContent ||
+            imgProduto?.alt ||
+            ""
+          ).trim();
+
+          if (!nome || nome.length < 2 || vistos.has(nome)) continue;
 
           const precoAtualEl =
-            card.querySelector('[class*="sc-e6ae8c7a-1"]') ||
+            card.querySelector('span[class*="sc-e6ae8c7a-1"]') ||
+            card.querySelector('[class*="sc-e6ae8c7a-0"] > span:first-child') ||
             card.querySelector("span.price") ||
-            card.querySelector(".sale-price") ||
-            card.querySelector('[class*="best-price"]') ||
-            card.querySelector('[class*="selling-price"]') ||
-            card.querySelector('[class*="price"]');
+            card.querySelector(".sale-price");
 
           let precoTxt = "";
           if (precoAtualEl) {
@@ -202,53 +201,20 @@ async function main() {
             if (linhaPreco) precoTxt = linhaPreco;
           }
 
-          if (precoTxt) {
-            vistos.add(nome);
-            extraidos.push({ nome, precoTxt, origem: "seletor_estruturado" });
-          }
+          vistos.add(nome);
+          extraidos.push({ nome, precoTxt });
           if (extraidos.length >= 15) break;
-        }
-
-        // 2. Fallback caso o site use outra estrutura de card na busca
-        if (extraidos.length === 0) {
-          const todos = Array.from(document.querySelectorAll("div, li, article, a, section"));
-          const candidatosCards = todos.filter(el => {
-            const txt = (el.innerText || "").trim();
-            if (!txt || txt.length < 10 || txt.length > 350) return false;
-            if (!/R\$\s*\d{1,4}[.,]\d{2}/.test(txt)) return false;
-            if (txt.includes("Gerenciar suas preferências de cookies")) return false;
-            const rect = el.getBoundingClientRect();
-            return rect.width > 80 && rect.height > 80 && rect.width < 600 && rect.height < 650;
-          });
-
-          for (const card of candidatosCards) {
-            const linhas = (card.innerText || "").split("\n").map(s => s.trim()).filter(Boolean);
-            const matchPreco = (card.innerText || "").match(/R\$\s*\d{1,4}[.,]\d{2}/);
-            if (!matchPreco) continue;
-
-            const nomeCandidato = linhas
-              .filter(l => !l.includes("R$") && !/^\+$/.test(l) && l.length >= 4 && !/cookies/i.test(l))
-              .sort((a, b) => b.length - a.length)[0];
-
-            if (!nomeCandidato) continue;
-            const chave = `${nomeCandidato}__${matchPreco[0]}`;
-            if (vistos.has(chave)) continue;
-
-            vistos.add(chave);
-            extraidos.push({ nome: nomeCandidato, precoTxt: matchPreco[0], origem: "fallback_card" });
-            if (extraidos.length >= 15) break;
-          }
         }
 
         return {
           urlAtual: window.location.href,
-          nomesStyledCount: nomesStyled.length,
+          totalCards: linksProdutos.length,
           extraidos
         };
       });
 
       console.log(
-        `📊 [LOG] HTTP: ${statusHttp} | NomesEncontrados: ${diagnostico.nomesStyledCount} | Extraídos: ${diagnostico.extraidos.length}`
+        `📊 [LOG] HTTP: ${statusHttp} | Cards: ${diagnostico.totalCards} | Extraídos: ${diagnostico.extraidos.length}`
       );
 
       const motivosRejeicao = [];
@@ -259,14 +225,13 @@ async function main() {
           return {
             nome: item.nome,
             precoTxt: item.precoTxt,
-            origem: item.origem,
             preco,
             peso_kg: pesoKg
           };
         })
         .filter(item => {
           if (item.preco <= 0) {
-            motivosRejeicao.push(`preco_zero(nome="${item.nome}", raw="${item.precoTxt}", orig=${item.origem})`);
+            motivosRejeicao.push(`preco_zero(nome="${item.nome}", raw="${item.precoTxt}")`);
             return false;
           }
           const nomeNorm = normalizar(item.nome);
@@ -321,4 +286,4 @@ async function main() {
 }
 
 main();
-          
+    
