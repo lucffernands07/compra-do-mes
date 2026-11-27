@@ -1,12 +1,35 @@
+const NOMES_LOJAS = {
+  goodbom: "Goodbom",
+  tenda: "Tenda",
+  arena: "Arena",
+  savegnago: "Savegnago",
+  atacadao: "Atacadão",
+  carrefour: "Carrefour",
+  covabra: "Covabra",
+  enxuto: "Enxuto",
+  giga: "Giga",
+  paguemenos: "Pague Menos"
+};
+
+function formatarNomeLoja(chave) {
+  const k = String(chave || "").toLowerCase();
+  if (NOMES_LOJAS[k]) return NOMES_LOJAS[k];
+  return k.charAt(0).toUpperCase() + k.slice(1);
+}
+
 async function carregarDados() {
   const resultadoDiv = document.getElementById("resultado");
   const selectCidade = document.getElementById("selectCidade");
   const subtitulo = document.getElementById("subtitulo-cidade");
 
-  const cidade = selectCidade.value;
+  if (!resultadoDiv) return;
+
+  const cidade = selectCidade?.value === "campinas" ? "campinas" : "hortolandia";
   resultadoDiv.innerHTML = '<div style="text-align:center; padding:50px;">Carregando preços...</div>';
 
-  subtitulo.innerText = cidade === "campinas" ? "Campinas - SP" : "Hortolândia - SP";
+  if (subtitulo) {
+    subtitulo.innerText = cidade === "campinas" ? "Campinas - SP" : "Hortolândia - SP";
+  }
 
   const jsonFile = cidade === "campinas" ? "compare_campinas.json" : "compare_hortolandia.json";
   const filePath = `./prices/${jsonFile}`;
@@ -31,8 +54,8 @@ async function carregarDados() {
 
     // Identifica as chaves das lojas e ignora lojas sem dados válidos
     const lojasChaves = Object.keys(produtosBase[0] || {}).filter(k => {
-      if (['id', 'mais_barato', 'produto', 'preco', 'preco_por_kg'].includes(k)) return false;
-      if (k === 'giga') return false; // Para ativar Giga, apague essa linha
+      if (["id", "mais_barato", "produto", "preco", "preco_por_kg"].includes(k)) return false;
+      if (k === "giga") return false; // Para ativar Giga, apague essa linha
 
       const labelBusca = ("encontrados" + k).toLowerCase();
       const chaveRealNoJson = Object.keys(data).find(prop => prop.toLowerCase() === labelBusca);
@@ -60,7 +83,6 @@ async function carregarDados() {
 
     // --- CÁLCULO DO RANKING POR KG/L ---
     const ranking = lojasChaves.map(chave => {
-      // 1. Soma da cesta usando PRECO_POR_KG nos itens disponíveis na loja
       const somaCestaComum = produtosComuns.reduce((acc, p) => {
         const valorKg = toNumber(p[chave]?.preco_por_kg);
         return acc + (valorKg > 0 ? valorKg : 0);
@@ -68,17 +90,13 @@ async function carregarDados() {
 
       const itensNaLoja = produtosComuns.filter(p => toNumber(p[chave]?.preco_por_kg) > 0).length;
 
-      // 2. Localização inteligente da contagem (Resolve Pague Menos e nomes compostos)
       const labelBusca = ("encontrados" + chave).toLowerCase();
       const chaveRealNoJson = Object.keys(data).find(k => k.toLowerCase() === labelBusca);
-      const totalIndividual = chaveRealNoJson ? data[chaveRealNoJson] : 0;
-
-      // 3. Formata o nome para exibição (ex: paguemenos -> Paguemenos)
-      const nomeExibicao = chave.charAt(0).toUpperCase() + chave.slice(1);
+      const totalIndividual = chaveRealNoJson ? toNumber(data[chaveRealNoJson]) : 0;
 
       return {
         id: chave,
-        nomeExibicao: nomeExibicao,
+        nomeExibicao: formatarNomeLoja(chave),
         total: somaCestaComum,
         comprados: itensNaLoja,
         encontrados: totalIndividual
@@ -108,13 +126,13 @@ async function carregarDados() {
         </thead>
         <tbody>
           ${ranking.map((loja, index) => `
-            <tr class="${index === 0 ? 'mais-barato' : ''}">
+            <tr class="${index === 0 ? "mais-barato" : ""}">
               <td>${index + 1}º</td>
               <td style="text-align:left;"><strong>${loja.nomeExibicao}</strong></td>
-              <td>R$ ${loja.total.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</td>
+              <td>R$ ${loja.total.toLocaleString("pt-BR", { minimumFractionDigits: 2 })}</td>
               <td style="font-size: 0.9em; color: #666;">${loja.comprados} / ${loja.encontrados}</td>
             </tr>
-          `).join('')}
+          `).join("")}
         </tbody>
       </table>
     `;
@@ -141,8 +159,8 @@ async function carregarDados() {
               <li class="item">
                 <strong>${item.nome}</strong>
                 <div class="preco-container">
-                  <span class="preco">R$ ${toNumber(item.preco).toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</span>
-                  <span class="valor-emb" style="color: #2e7d32; font-weight: bold;">Kg/L: R$ ${toNumber(item.preco_por_kg).toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</span>
+                  <span class="preco">R$ ${toNumber(item.preco).toLocaleString("pt-BR", { minimumFractionDigits: 2 })}</span>
+                  <span class="valor-emb" style="color: #2e7d32; font-weight: bold;">Kg/L: R$ ${toNumber(item.preco_por_kg).toLocaleString("pt-BR", { minimumFractionDigits: 2 })}</span>
                 </div>
               </li>`;
           }).join("")}
@@ -150,7 +168,6 @@ async function carregarDados() {
     `;
 
     resultadoDiv.innerHTML = tabelaTotais + cardDestaque + listaProdutos;
-
   } catch (err) {
     console.error("Erro ao carregar dados:", err);
     resultadoDiv.innerHTML = `
@@ -161,12 +178,13 @@ async function carregarDados() {
   }
 }
 
-document.getElementById("selectCidade").addEventListener("change", carregarDados);
+document.getElementById("selectCidade")?.addEventListener("change", carregarDados);
 
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(err => console.log('Erro SW:', err));
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(err => console.log("Erro SW:", err));
   });
 }
 
 carregarDados();
+                 
