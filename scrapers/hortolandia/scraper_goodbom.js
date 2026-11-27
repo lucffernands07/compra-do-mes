@@ -2,7 +2,6 @@ const puppeteer = require("puppeteer");
 const fs = require("fs");
 const path = require("path");
 
-// ✅ CORREÇÃO DE CAMINHO: Sobe dois níveis para achar a raiz
 const produtosTxtPath = path.resolve(__dirname, "..", "..", "products.txt");
 const outDir = path.resolve(__dirname, "..", "..", "docs", "prices");
 const HOME_URL = "https://www.goodbom.com.br/hortolandia";
@@ -20,15 +19,26 @@ function normalizar(txt) {
 
 function extrairPeso(nome) {
   const n = nome.toLowerCase();
-  const matchG = n.match(/(\d+[.,]?\d*)\s*g\b/);
-  if (matchG) return (parseFloat(matchG[1].replace(",", ".")) || 1000) / 1000;
   const matchKg = n.match(/(\d+[.,]?\d*)\s*kg\b/);
   if (matchKg) return parseFloat(matchKg[1].replace(",", ".")) || 1;
-  const matchMl = n.match(/(\d+[.,]?\d*)\s*ml\b/);
-  if (matchMl) return (parseFloat(matchMl[1].replace(",", ".")) || 1000) / 1000;
+  const matchG = n.match(/(\d+[.,]?\d*)\s*g\b/);
+  if (matchG) return (parseFloat(matchG[1].replace(",", ".")) || 1000) / 1000;
   const matchL = n.match(/(\d+[.,]?\d*)\s*l\b/);
   if (matchL) return parseFloat(matchL[1].replace(",", ".")) || 1;
+  const matchMl = n.match(/(\d+[.,]?\d*)\s*ml\b/);
+  if (matchMl) return (parseFloat(matchMl[1].replace(",", ".")) || 1000) / 1000;
   return 1;
+}
+
+function parsePrecoBR(raw) {
+  if (!raw) return 0;
+  // Remove sufixos como "/kg", "/un", "de:", "por:"
+  const semUnidade = raw.replace(/\/(kg|g|ml|l|un|und)\b/gi, " ");
+  const match = semUnidade.match(/(\d{1,4}(?:\.\d{3})*,\d{2}|\d+[.,]\d{2})/);
+  if (!match) return 0;
+  const numStr = match[1].replace(/\./g, "").replace(",", ".");
+  const val = parseFloat(numStr);
+  return Number.isFinite(val) ? val : 0;
 }
 
 function avaliarTermo(termoNorm, nomeNorm) {
@@ -83,17 +93,12 @@ async function main() {
     headless: "new",
     args: ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"]
   });
+
   const page = await browser.newPage();
   await page.setViewport({ width: 1366, height: 768 });
   await page.setUserAgent(
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
   );
-
-  page.on("console", msg => {
-    if (msg.type() === "error") {
-      console.log(`🖥️ [Browser Console Error]: ${msg.text()}`);
-    }
-  });
 
   if (!fs.existsSync(produtosTxtPath)) {
     console.error(`❌ products.txt não encontrado em: ${produtosTxtPath}`);
@@ -101,7 +106,6 @@ async function main() {
     return;
   }
 
-  // ✅ CORREÇÃO: Lendo as linhas corretamente
   const linhasProdutos = fs
     .readFileSync(produtosTxtPath, "utf-8")
     .split("\n")
@@ -113,13 +117,11 @@ async function main() {
   try {
     console.log(`🌐 Acessando página base: ${HOME_URL}`);
     const homeResp = await page.goto(HOME_URL, {
-      waitUntil: "networkidle2",
+      waitUntil: "domcontentloaded",
       timeout: 45000
     });
     const homeStatus = homeResp ? homeResp.status() : "sem_resposta";
-    const homeUrlFinal = page.url();
-    const homeTitle = await page.title();
-    console.log(`🏠 Home carregada | Status: ${homeStatus} | URL: ${homeUrlFinal} | Título: "${homeTitle}"`);
+    console.log(`🏠 Home carregada | Status: ${homeStatus} | URL: ${page.url()} | Título: "${await page.title()}"`);
   } catch (errHome) {
     console.log(`⚠️ Falha ao carregar página base ${HOME_URL}: ${errHome.message}`);
   }
@@ -134,7 +136,7 @@ async function main() {
       const termoNorm = normalizar(termoParaBusca);
       const searchUrl = `${HOME_URL}/busca?q=${encodeURIComponent(termoParaBusca)}`;
 
-      console.log(`\n🔍 [${index + 1}/${linhasProdutos.length}] [GoodBom] Buscando: "${termoParaBusca}" -> ${searchUrl}`);
+      console.log(`\n🔍 [${index + 1}/${linhasProdutos.length}] [GoodBom] Buscando: "${termoParaBusca}"`);
 
       let statusHttp = "sem_resposta";
       try {
@@ -144,111 +146,127 @@ async function main() {
         });
         statusHttp = resp ? resp.status() : "sem_resposta";
 
-        await page.waitForSelector('span.product-name, [class*="product-name"], [class*="productName"]', {
-          timeout: 15000
-        }).catch(() => {
-          console.log(`⏳ [LOG] Seletor de nome não apareceu em 15s para "${termoParaBusca}"`);
-        });
+        await page.waitForFunction(
+          () => /R\$\s*\d/.test(document.body?.innerText || ""),
+          { timeout: 15000 }
+        ).catch(() => {});
 
-        await page.mouse.wheel({ deltaY: 500 });
+        await page.mouse.wheel({ deltaY: 600 });
         await new Promise(r => setTimeout(r, 1200));
       } catch (e) {
-        console.log(`⚠️ [LOG] Erro/timeout na navegação de "${termoParaBusca}" (HTTP ${statusHttp}): ${e.message}`);
+        console.log(`⚠️ [LOG] Erro/timeout em "${termoParaBusca}" (HTTP ${statusHttp}): ${e.message}`);
         continue;
       }
 
       const diagnostico = await page.evaluate(() => {
-        const spans = Array.from(
-          document.querySelectorAll('span.product-name, [class*="product-name"], [class*="productName"]')
+        // 1. Tenta estrutura styled-components vista no HTML do produto
+        const nomesStyled = Array.from(
+          document.querySelectorAll('[class*="sc-e4e983dc-1"], span.product-name, [class*="product-name"], [class*="productName"]')
         );
-        const bodyLen = document.body ? document.body.innerText.length : 0;
-        const temRS = document.body ? document.body.innerText.includes("R$") : false;
-        const trechoBody = document.body
-          ? document.body.innerText.replace(/\s+/g, " ").trim().slice(0, 180)
-          : "";
 
         const vistos = new Set();
         const extraidos = [];
 
-        for (const span of spans) {
-          const nome = (span.innerText || span.textContent || "").trim();
+        for (const elNome of nomesStyled) {
+          const nome = (elNome.innerText || elNome.textContent || "").trim();
           if (!nome || nome.length < 3 || vistos.has(nome)) continue;
 
           const card =
-            span.closest("li") ||
-            span.closest('[class*="product-item"]') ||
-            span.closest('[class*="product-card"]') ||
-            span.closest('[class*="product"]') ||
-            span.parentElement?.parentElement ||
-            span.closest("a") ||
-            span.parentElement;
+            elNome.closest('[class*="sc-8c2b9d10-4"]') ||
+            elNome.closest("li") ||
+            elNome.closest('[class*="product-item"]') ||
+            elNome.closest('[class*="product-card"]') ||
+            elNome.closest('[class*="product"]') ||
+            elNome.parentElement?.parentElement?.parentElement ||
+            elNome.parentElement?.parentElement ||
+            document.body;
 
-          const precoEl =
-            card?.querySelector("span.price") ||
-            card?.querySelector(".sale-price") ||
-            card?.querySelector('[class*="best-price"]') ||
-            card?.querySelector('[class*="selling-price"]') ||
-            card?.querySelector('[class*="price"]');
+          const precoAtualEl =
+            card.querySelector('[class*="sc-e6ae8c7a-1"]') ||
+            card.querySelector("span.price") ||
+            card.querySelector(".sale-price") ||
+            card.querySelector('[class*="best-price"]') ||
+            card.querySelector('[class*="selling-price"]') ||
+            card.querySelector('[class*="price"]');
 
-          let precoTxt = (precoEl?.innerText || precoEl?.textContent || "").trim();
-          let origemPreco = precoEl ? "seletor" : "nenhum";
-
-          if (!precoTxt || !/\d/.test(precoTxt)) {
-            const textoCard = card?.innerText || "";
-            const matchRS = textoCard.match(/R\$\s*\d{1,4}[.,]\d{2}/);
-            if (matchRS) {
-              precoTxt = matchRS[0];
-              origemPreco = "regex_card";
-            } else {
-              precoTxt = "0";
-            }
+          let precoTxt = "";
+          if (precoAtualEl) {
+            const clone = precoAtualEl.cloneNode(true);
+            clone.querySelectorAll(".unit").forEach(u => u.remove());
+            precoTxt = (clone.innerText || clone.textContent || "").trim();
           }
 
-          vistos.add(nome);
-          extraidos.push({ nome, precoTxt, origemPreco });
+          if (!precoTxt || !/\d/.test(precoTxt)) {
+            const linhas = (card.innerText || "").split("\n").map(s => s.trim()).filter(Boolean);
+            const linhaPreco = linhas.find(l => /R\$\s*\d/.test(l) && !/subtotal/i.test(l));
+            if (linhaPreco) precoTxt = linhaPreco;
+          }
 
+          if (precoTxt) {
+            vistos.add(nome);
+            extraidos.push({ nome, precoTxt, origem: "seletor_estruturado" });
+          }
           if (extraidos.length >= 15) break;
+        }
+
+        // 2. Fallback caso o site use outra estrutura de card na busca
+        if (extraidos.length === 0) {
+          const todos = Array.from(document.querySelectorAll("div, li, article, a, section"));
+          const candidatosCards = todos.filter(el => {
+            const txt = (el.innerText || "").trim();
+            if (!txt || txt.length < 10 || txt.length > 350) return false;
+            if (!/R\$\s*\d{1,4}[.,]\d{2}/.test(txt)) return false;
+            if (txt.includes("Gerenciar suas preferências de cookies")) return false;
+            const rect = el.getBoundingClientRect();
+            return rect.width > 80 && rect.height > 80 && rect.width < 600 && rect.height < 650;
+          });
+
+          for (const card of candidatosCards) {
+            const linhas = (card.innerText || "").split("\n").map(s => s.trim()).filter(Boolean);
+            const matchPreco = (card.innerText || "").match(/R\$\s*\d{1,4}[.,]\d{2}/);
+            if (!matchPreco) continue;
+
+            const nomeCandidato = linhas
+              .filter(l => !l.includes("R$") && !/^\+$/.test(l) && l.length >= 4 && !/cookies/i.test(l))
+              .sort((a, b) => b.length - a.length)[0];
+
+            if (!nomeCandidato) continue;
+            const chave = `${nomeCandidato}__${matchPreco[0]}`;
+            if (vistos.has(chave)) continue;
+
+            vistos.add(chave);
+            extraidos.push({ nome: nomeCandidato, precoTxt: matchPreco[0], origem: "fallback_card" });
+            if (extraidos.length >= 15) break;
+          }
         }
 
         return {
           urlAtual: window.location.href,
-          titulo: document.title,
-          totalCandidatos: spans.length,
-          bodyLen,
-          temRS,
-          trechoBody,
+          nomesStyledCount: nomesStyled.length,
           extraidos
         };
       });
 
       console.log(
-        `📊 [LOG] HTTP: ${statusHttp} | URL: ${diagnostico.urlAtual} | Candidatos: ${diagnostico.totalCandidatos} | Extraídos: ${diagnostico.extraidos.length} | temR$: ${diagnostico.temRS}`
+        `📊 [LOG] HTTP: ${statusHttp} | NomesEncontrados: ${diagnostico.nomesStyledCount} | Extraídos: ${diagnostico.extraidos.length}`
       );
-
-      if (diagnostico.extraidos.length === 0) {
-        console.log(`🧾 [LOG] Trecho body (${diagnostico.bodyLen} chars): "${diagnostico.trechoBody}"`);
-      }
 
       const motivosRejeicao = [];
       const filtrados = diagnostico.extraidos
         .map(item => {
-          const pTxt = item.precoTxt
-            .replace(/R\$/gi, "")
-            .replace(/\s+/g, "")
-            .replace(/\.(?=\d{3}(?:,|$))/g, "")
-            .replace(",", ".")
-            .replace(/[^\d.]/g, "");
+          const preco = parsePrecoBR(item.precoTxt);
+          const pesoKg = extrairPeso(item.nome);
           return {
             nome: item.nome,
             precoTxt: item.precoTxt,
-            origemPreco: item.origemPreco,
-            preco: parseFloat(pTxt) || 0,
-            peso_kg: extrairPeso(item.nome)
+            origem: item.origem,
+            preco,
+            peso_kg: pesoKg
           };
         })
         .filter(item => {
           if (item.preco <= 0) {
-            motivosRejeicao.push(`preco_zero(nome="${item.nome}", raw="${item.precoTxt}", orig=${item.origemPreco})`);
+            motivosRejeicao.push(`preco_zero(nome="${item.nome}", raw="${item.precoTxt}", orig=${item.origem})`);
             return false;
           }
           const nomeNorm = normalizar(item.nome);
@@ -303,4 +321,4 @@ async function main() {
 }
 
 main();
-      
+          
