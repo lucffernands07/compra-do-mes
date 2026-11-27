@@ -1,0 +1,65 @@
+name: Scraper Preços (Hortolândia & Campinas)
+
+on:
+  schedule:
+    - cron: '0 0 * * *'     # Roda automaticamente todo dia à meia-noite
+  workflow_dispatch:        # Permite rodar manualmente clicando no botão
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v3
+        with:
+          persist-credentials: false
+          fetch-depth: 0 # Permite o rebase correto
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 18
+
+      - name: Install dependencies
+        run: npm install
+
+      # --- BLOCO 1: HORTOLÂNDIA (APENAS GOODBOM ATIVO PARA TESTE) ---
+      - name: 🏠 Executar Scrapers Hortolândia
+        run: |
+          echo "Iniciando captura de Hortolândia (Teste Goodbom)..."
+          # node scrapers/hortolandia/scraper_tenda.js
+          node scrapers/hortolandia/scraper_goodbom.js
+          # node scrapers/hortolandia/scraper_arena.js
+          # node scrapers/hortolandia/scraper_savegnago.js
+          node scrapers/hortolandia/hortolandia_compare.js
+
+      # --- BLOCO 2: CAMPINAS (COMENTADO PARA TESTE) ---
+      # - name: 🏢 Executar Scrapers Campinas
+      #   run: |
+      #     echo "Iniciando captura de Campinas..."
+      #     node scrapers/campinas/scraper_carrefour.js
+      #     node scrapers/campinas/scraper_giga.js
+      #     node scrapers/campinas/scraper_covabra.js
+      #     node scrapers/campinas/scraper_paguemenos.js
+      #     node scrapers/campinas/scraper_atacadao.js
+      #     node scrapers/campinas/scraper_enxuto.js
+      #     node scrapers/campinas/scraper_tenda.js
+      #     node scrapers/campinas/campinas_compare.js
+
+      # --- SALVAR RESULTADOS ---
+      - name: 💾 Commit and push updated prices
+        run: |
+          git config --global user.name "github-actions"
+          git config --global user.email "github-actions@users.noreply.github.com"
+          git add docs/prices/*.json
+          
+          # Tenta o commit; se não houver mudanças, segue adiante
+          git commit -m "Preços atualizados: Teste Goodbom [skip ci]" || true
+          
+          # ✅ Resolve o erro de 'rejected' baixando mudanças remotas antes do push
+          git pull --rebase origin main
+          
+          git push https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} HEAD:main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
