@@ -15,7 +15,18 @@ function load(file) {
     console.log(`⚠️ Arquivo não encontrado: ${path.basename(file)}`);
     return [];
   }
-  return JSON.parse(fs.readFileSync(file, "utf-8"));
+  try {
+    const parsed = JSON.parse(fs.readFileSync(file, "utf-8"));
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (err) {
+    console.log(`⚠️ Erro ao ler JSON ${path.basename(file)}: ${err.message}`);
+    return [];
+  }
+}
+
+function toNum(val) {
+  const n = Number(val);
+  return Number.isFinite(n) ? n : 0;
 }
 
 const rawGoodbom   = load(goodbomFile);
@@ -26,8 +37,10 @@ const rawSavegnago = load(savegnagoFile);
 function groupById(data) {
   const map = {};
   for (const item of data) {
-    if (!map[item.id]) map[item.id] = [];
-    map[item.id].push(item);
+    if (!item || item.id === undefined || item.id === null) continue;
+    const key = String(item.id);
+    if (!map[key]) map[key] = [];
+    map[key].push(item);
   }
   return map;
 }
@@ -49,10 +62,31 @@ let totalGoodbom = 0, totalTenda = 0, totalArena = 0, totalSavegnago = 0;
 let escolhidos = [];
 
 for (const id of allIds) {
-  const g = goodbomById[id]?.[0]   || { produto: "N/A", preco: 0, preco_por_kg: 0 };
-  const t = tendaById[id]?.[0]     || { produto: "N/A", preco: 0, preco_por_kg: 0 };
-  const a = arenaById[id]?.[0]     || { produto: "N/A", preco: 0, preco_por_kg: 0 };
-  const s = savegnagoById[id]?.[0] || { produto: "N/A", preco: 0, preco_por_kg: 0 };
+  const gRaw = goodbomById[id]?.[0];
+  const tRaw = tendaById[id]?.[0];
+  const aRaw = arenaById[id]?.[0];
+  const sRaw = savegnagoById[id]?.[0];
+
+  const g = {
+    produto: gRaw?.produto || "N/A",
+    preco: toNum(gRaw?.preco),
+    preco_por_kg: toNum(gRaw?.preco_por_kg)
+  };
+  const t = {
+    produto: tRaw?.produto || "N/A",
+    preco: toNum(tRaw?.preco),
+    preco_por_kg: toNum(tRaw?.preco_por_kg)
+  };
+  const a = {
+    produto: aRaw?.produto || "N/A",
+    preco: toNum(aRaw?.preco),
+    preco_por_kg: toNum(aRaw?.preco_por_kg)
+  };
+  const s = {
+    produto: sRaw?.produto || "N/A",
+    preco: toNum(sRaw?.preco),
+    preco_por_kg: toNum(sRaw?.preco_por_kg)
+  };
 
   const precosValidos = [
     { loja: "Goodbom", valor: g.preco_por_kg },
@@ -63,21 +97,19 @@ for (const id of allIds) {
 
   if (precosValidos.length === 0) continue;
 
-  // Soma totais
   totalGoodbom   += g.preco_por_kg;
   totalTenda     += t.preco_por_kg;
   totalArena     += a.preco_por_kg;
   totalSavegnago += s.preco_por_kg;
 
-  // Acha o campeão de preço deste item
-  const mais_barato = precosValidos.reduce((min, p) => p.valor < min.valor ? p : min).loja;
+  const mais_barato = precosValidos.reduce((min, p) => (p.valor < min.valor ? p : min)).loja;
 
   escolhidos.push({
-    id: parseInt(id),
-    goodbom:   { nome: g.produto, preco: g.preco, preco_por_kg: g.preco_por_kg },
-    tenda:     { nome: t.produto, preco: t.preco, preco_por_kg: t.preco_por_kg },
-    arena:     { nome: a.produto, preco: a.preco, preco_por_kg: a.preco_por_kg },
-    savegnago: { nome: s.produto, preco: s.preco, preco_por_kg: s.preco_por_kg },
+    id: parseInt(id, 10),
+    goodbom: g,
+    tenda: t,
+    arena: a,
+    savegnago: s,
     mais_barato
   });
 }
@@ -95,5 +127,6 @@ const jsonFinal = {
   produtos: escolhidos.sort((a, b) => a.id - b.id)
 };
 
+if (!fs.existsSync(baseDir)) fs.mkdirSync(baseDir, { recursive: true });
 fs.writeFileSync(outputFile, JSON.stringify(jsonFinal, null, 2), "utf-8");
 console.log(`✅ Sucesso! Comparação de Hortolândia gerada com ${escolhidos.length} itens.`);
