@@ -1,241 +1,269 @@
 [
   {
+    "id": 1,
+    "supermercado": "Atacadão",
+    "produto": "Fórmula Infantil Nanlac Comfor 800g",
+    "preco": 89.9,
+    "preco_por_kg": 112.38
+  },
+  {
     "id": 2,
     "supermercado": "Atacadão",
-    "produto": "Ovo Branco Grande Polpa 12 un",
-    "preco": 9.9,
-    "preco_por_kg": 9.9
+    "produto": "Ovo Branco Mantiqueira Jumbo Polpa 10 un",
+    "preco": 5.99,
+    "preco_por_kg": 5.99
   },
   {
     "id": 3,
     "supermercado": "Atacadão",
-    "produto": "Batata Bolinha Quilo",
-    "preco": 3.95,
-    "preco_por_kg": 3.95
+    "produto": "Batata Lavada Quilo",
+    "preco": 0.24,
+    "preco_por_kg": 0.24
+  },
+  {
+    "id": 4,
+    "supermercado": "Atacadão",
+    "produto": "Cebola Palito Quilo",
+    "preco": 0.09,
+    "preco_por_kg": 0.09
   },
   {
     "id": 5,
     "supermercado": "Atacadão",
-    "produto": "Tomate Italiano 700g",
-    "preco": 9.39,
-    "preco_por_kg": 13.41
+    "produto": "Tomate Italiano Quilo",
+    "preco": 0.51,
+    "preco_por_kg": 0.51
   },
   {
     "id": 6,
     "supermercado": "Atacadão",
-    "produto": "Pimentão Verde 400g",
-    "preco": 7.79,
-    "preco_por_kg": 19.47
+    "produto": "Pimentão Verde Quilo",
+    "preco": 0.59,
+    "preco_por_kg": 0.59
   },
   {
     "id": 7,
     "supermercado": "Atacadão",
-    "produto": "Molho de Pimenta Arrifana Vermelha 150ml",
-    "preco": 2.29,
-    "preco_por_kg": 15.27
+    "produto": "Pimentão Verde Quilo",
+    "preco": 0.59,
+    "preco_por_kg": 0.59
   },
   {
     "id": 8,
     "supermercado": "Atacadão",
-    "produto": "Pimentão Amarelo 400g",
-    "preco": 22.1,
-    "preco_por_kg": 55.25
+    "produto": "Pimentão Amarelo Quilo",
+    "preco": 0.99,
+    "preco_por_kg": 0.99
   },
   {
     "id": 9,
     "supermercado": "Atacadão",
-    "produto": "Pimenta Ornamental P14 un",
-    "preco": 16.9,
-    "preco_por_kg": 16.9
+    "produto": "Pimentão Verde Quilo",
+    "preco": 0.59,
+    "preco_por_kg": 0.59
   },
   {
     "id": 10,
     "supermercado": "Atacadão",
-    "produto": "Refrigerante Sukita Limão 2L",
-    "preco": 4.75,
-    "preco_por_kg": 2.38
+    "produto": "Limão-taiti Quilo",
+    "preco": 0.07,
+    "preco_por_kg": 0.07
   },
   {
     "id": 11,
     "supermercado": "Atacadão",
-    "produto": "Vagem Macarrão 400g",
-    "preco": 12.19,
-    "preco_por_kg": 30.47
+    "produto": "Vagem Quilo",
+    "preco": 0.24,
+    "preco_por_kg": 0.24
   },
   {
     "id": 12,
     "supermercado": "Atacadão",
-    "produto": "Abóbora Italiana 500g",
-    "preco": 5.99,
-    "preco_por_kg": 11.98
+    "produto": "Abóbora Italiana Quilo",
+    "preco": 0.78,
+    "preco_por_kg": 0.78
   },
   {
     "id": 13,
     "supermercado": "Atacadão",
-    "produto": "Beterraba 600g",
-    "preco": 5.5,
-    "preco_por_kg": 9.17
+    "produto": "Beterraba Quilo",
+    "preco": 0.32,
+    "preco_por_kg": 0.32
+  },
+  {
+    "id": 14,
+    "supermercado": "Atacadão",
+    "produto": "Inhame da Costa Quilo",
+    "preco": 0.97,
+    "preco_por_kg": 0.97
   },
   {
     "id": 15,
     "supermercado": "Atacadão",
-    "produto": "Chá Verde Natural Tea Laranja e Gengibre 1L",
-    "preco": 5.6,
-    "preco_por_kg": 5.6
+    "produto": "Gengibre Quilo",
+    "preco": 0.14,
+    "preco_por_kg": 0.14
   },
   {
     "id": 16,
     "supermercado": "Atacadão",
-    "produto": "Mistura para Bolo Itaiquara Cenoura 390g",
-    "preco": 2.78,
-    "preco_por_kg": 7.13
+    "produto": "Cenoura Quilo",
+    "preco": 0.1,
+    "preco_por_kg": 0.1
   },
   {
     "id": 17,
     "supermercado": "Atacadão",
-    "produto": "Ketchup Cepêra 1,010kg",
-    "preco": 9.79,
-    "preco_por_kg": 9.69
+    "produto": "Chuchu Quilo",
+    "preco": 0.12,
+    "preco_por_kg": 0.12
   },
   {
     "id": 18,
     "supermercado": "Atacadão",
-    "produto": "Farinha de Mandioca Glúten Free Fina 500g",
-    "preco": 2.39,
-    "preco_por_kg": 4.78
+    "produto": "Mandioca-aipim Quilo",
+    "preco": 1.73,
+    "preco_por_kg": 1.73
   },
   {
     "id": 19,
     "supermercado": "Atacadão",
     "produto": "Cheiro-Verde un",
-    "preco": 3.99,
-    "preco_por_kg": 3.99
+    "preco": 4.29,
+    "preco_por_kg": 4.29
   },
   {
     "id": 20,
     "supermercado": "Atacadão",
     "produto": "Alface Crespa un",
-    "preco": 3.89,
-    "preco_por_kg": 3.89
+    "preco": 1.45,
+    "preco_por_kg": 1.45
+  },
+  {
+    "id": 21,
+    "supermercado": "Atacadão",
+    "produto": "Repolho Branco Quilo",
+    "preco": 4.19,
+    "preco_por_kg": 4.19
   },
   {
     "id": 22,
     "supermercado": "Atacadão",
     "produto": "Alho Descascado 1kg",
-    "preco": 29.9,
-    "preco_por_kg": 29.9
+    "preco": 23.9,
+    "preco_por_kg": 23.9
   },
   {
     "id": 23,
     "supermercado": "Atacadão",
-    "produto": "Iogurte Pense Zero Batavo Mamão 170g",
-    "preco": 1.61,
-    "preco_por_kg": 9.47
+    "produto": "Mamão Hawai/Papaya Quilo",
+    "preco": 1.58,
+    "preco_por_kg": 1.58
   },
   {
     "id": 24,
     "supermercado": "Atacadão",
-    "produto": "Iogurte Batavo Banana, Maçã e Cereal 1,15kg",
-    "preco": 13.9,
-    "preco_por_kg": 12.09
+    "produto": "Banana Nanica Quilo",
+    "preco": 0.07,
+    "preco_por_kg": 0.07
   },
   {
     "id": 25,
     "supermercado": "Atacadão",
-    "produto": "Suco Néctar Del Valle Uva 1L",
-    "preco": 8.79,
-    "preco_por_kg": 8.79
+    "produto": "Suco de Uva Campo Largo Integral 1,35L",
+    "preco": 13.9,
+    "preco_por_kg": 10.3
   },
   {
     "id": 26,
     "supermercado": "Atacadão",
-    "produto": "Detergente Líquido Limpol Maçã 500ml",
-    "preco": 1.99,
-    "preco_por_kg": 3.98
+    "produto": "Maçã Nacional Fuji Quilo",
+    "preco": 0.11,
+    "preco_por_kg": 0.11
+  },
+  {
+    "id": 27,
+    "supermercado": "Atacadão",
+    "produto": "Mexerica Morgot Quilo",
+    "preco": 0.11,
+    "preco_por_kg": 0.11
   },
   {
     "id": 28,
     "supermercado": "Atacadão",
-    "produto": "Margarina Cremosy Com sal 1kg",
-    "preco": 9.9,
-    "preco_por_kg": 9.9
+    "produto": "Margarina Dualís Com sal 500g",
+    "preco": 3.25,
+    "preco_por_kg": 6.5
   },
   {
     "id": 29,
     "supermercado": "Atacadão",
     "produto": "Leite Longa Vida Parmalat Zero Lactose Semidesnatado 1L",
-    "preco": 5.49,
-    "preco_por_kg": 5.49
-  },
-  {
-    "id": 30,
-    "supermercado": "Atacadão",
-    "produto": "Requeijão Cremoso Batavo Light Pense Zero 400g",
-    "preco": 16.3,
-    "preco_por_kg": 40.75
+    "preco": 3.97,
+    "preco_por_kg": 3.97
   },
   {
     "id": 32,
     "supermercado": "Atacadão",
-    "produto": "Patê de Presunto Seara 100g",
-    "preco": 1.66,
-    "preco_por_kg": 16.6
+    "produto": "Presunto Cozido Fatiado Aurora quilo",
+    "preco": 2.24,
+    "preco_por_kg": 2.24
   },
   {
     "id": 33,
     "supermercado": "Atacadão",
-    "produto": "Mortadela Marba Marbinha Peça com 400g",
-    "preco": 2.97,
-    "preco_por_kg": 7.42
+    "produto": "Mortadela Tubular Perdigão Preço por quilo na peça",
+    "preco": 5.35,
+    "preco_por_kg": 5.35
   },
   {
     "id": 34,
     "supermercado": "Atacadão",
-    "produto": "Batata Pré-Frita Uai Congelada 2kg",
-    "preco": 19.9,
-    "preco_por_kg": 9.95
+    "produto": "Batata Pré-Frita Mais Batata Congelada 2kg",
+    "preco": 19.5,
+    "preco_por_kg": 9.75
   },
   {
     "id": 35,
     "supermercado": "Atacadão",
-    "produto": "Farinha de Mandioca Glúten Free Fina 500g",
-    "preco": 2.39,
-    "preco_por_kg": 4.78
+    "produto": "Mandioquinha Quilo",
+    "preco": 0.56,
+    "preco_por_kg": 0.56
   },
   {
     "id": 36,
     "supermercado": "Atacadão",
-    "produto": "Mix 4 Legumes Daucy Congelado 1kg",
-    "preco": 17.9,
-    "preco_por_kg": 4.47
+    "produto": "Dueto de Legumes Nutriz Congelado 1kg",
+    "preco": 14.5,
+    "preco_por_kg": 14.5
   },
   {
     "id": 37,
     "supermercado": "Atacadão",
     "produto": "Água de Coco Puro Coco 1L",
-    "preco": 5.89,
-    "preco_por_kg": 5.89
+    "preco": 5.9,
+    "preco_por_kg": 5.9
   },
   {
     "id": 38,
     "supermercado": "Atacadão",
-    "produto": "Leite Fermentado Serramar 900ml",
-    "preco": 7.49,
-    "preco_por_kg": 8.32
+    "produto": "Leite Fermentado Yakult 40 Light 6x80g",
+    "preco": 13.9,
+    "preco_por_kg": 0.35
   },
   {
     "id": 39,
     "supermercado": "Atacadão",
-    "produto": "Bebida Láctea Polpa Elegê Morango 510g",
-    "preco": 5.99,
-    "preco_por_kg": 11.75
+    "produto": "Bebida Láctea Frutilac Polpa Morango 480g",
+    "preco": 2.99,
+    "preco_por_kg": 6.23
   },
   {
     "id": 40,
     "supermercado": "Atacadão",
-    "produto": "Polpa de Fruta Polpanorte Congelada Acerola 100g",
-    "preco": 1.79,
-    "preco_por_kg": 17.9
+    "produto": "Polpa de Fruta Brasfrut Congelada Acerola 100g",
+    "preco": 2.09,
+    "preco_por_kg": 20.9
   },
   {
     "id": 41,
@@ -247,142 +275,142 @@
   {
     "id": 42,
     "supermercado": "Atacadão",
-    "produto": "Arroz Extremo Sul Agulhinha - Tipo 1 5kg",
-    "preco": 15.89,
-    "preco_por_kg": 3.18
+    "produto": "Arroz Biguá Longo Fino - Tipo 1 5kg",
+    "preco": 18.39,
+    "preco_por_kg": 3.68
   },
   {
     "id": 43,
     "supermercado": "Atacadão",
-    "produto": "Feijão Preto Sabor Máximo Tipo 1 1kg",
+    "produto": "Feijão Carioca 5 Estrelas Tipo 1 1kg",
     "preco": 5.99,
     "preco_por_kg": 5.99
   },
   {
     "id": 44,
     "supermercado": "Atacadão",
-    "produto": "Macarrão de Arroz Urbano Espaguete 500g",
-    "preco": 3.99,
-    "preco_por_kg": 7.98
+    "produto": "Macarrão com Ovos Floriani Espaguete 500g",
+    "preco": 1.99,
+    "preco_por_kg": 3.98
   },
   {
     "id": 45,
     "supermercado": "Atacadão",
     "produto": "Macarrão com Ovos Floriani Penne 500g",
-    "preco": 2.39,
-    "preco_por_kg": 4.78
+    "preco": 1.99,
+    "preco_por_kg": 3.98
   },
   {
     "id": 46,
     "supermercado": "Atacadão",
     "produto": "Macarrão com Ovos Floriani Parafuso 500g",
-    "preco": 2.39,
-    "preco_por_kg": 4.78
+    "preco": 1.99,
+    "preco_por_kg": 3.98
   },
   {
     "id": 47,
     "supermercado": "Atacadão",
-    "produto": "Queijo Parmesão Ralado Gran Romano 40g",
-    "preco": 2.49,
-    "preco_por_kg": 62.25
+    "produto": "Queijo Mussarela Ralada Soberano quilo",
+    "preco": 4.31,
+    "preco_por_kg": 4.31
   },
   {
     "id": 48,
     "supermercado": "Atacadão",
-    "produto": "Tomate Pelado Arcobello 2,5kg",
-    "preco": 45.8,
-    "preco_por_kg": 18.32
+    "produto": "Tomate sem Pele La Campagnola Inteiro 400g",
+    "preco": 5.99,
+    "preco_por_kg": 14.97
   },
   {
     "id": 49,
     "supermercado": "Atacadão",
-    "produto": "Molho de Tomate Tomadoro 300g",
-    "preco": 1.25,
-    "preco_por_kg": 4.17
+    "produto": "Molho de Tomate Predilecta Tradicional 300g",
+    "preco": 1.15,
+    "preco_por_kg": 3.83
   },
   {
     "id": 50,
     "supermercado": "Atacadão",
-    "produto": "Azeite de Oliva Oliveira da Serra Extra Virgem 500ml",
-    "preco": 21.9,
-    "preco_por_kg": 43.8
+    "produto": "Azeite de Oliva Gallo 500ml",
+    "preco": 20.9,
+    "preco_por_kg": 41.8
   },
   {
     "id": 51,
     "supermercado": "Atacadão",
-    "produto": "Azeitona Verde Rivoli Sem Caroço 1,010kg",
-    "preco": 33,
-    "preco_por_kg": 32.67
+    "produto": "Azeitona Verde Campo Belo Sem caroço 150g",
+    "preco": 3.99,
+    "preco_por_kg": 26.6
   },
   {
     "id": 52,
     "supermercado": "Atacadão",
-    "produto": "Molho Shoyu Arrifana 1,01L",
-    "preco": 8.49,
-    "preco_por_kg": 8.41
+    "produto": "Molho Shoyu Campo Belo 1,01L",
+    "preco": 6.99,
+    "preco_por_kg": 6.92
   },
   {
     "id": 53,
     "supermercado": "Atacadão",
     "produto": "Extrato de Tomate Ajinomoto 2kg",
-    "preco": 22.9,
-    "preco_por_kg": 11.45
+    "preco": 27.9,
+    "preco_por_kg": 13.95
   },
   {
     "id": 54,
     "supermercado": "Atacadão",
-    "produto": "Farinha de Mandioca Campo Belo Temperada 250g",
-    "preco": 3.29,
-    "preco_por_kg": 13.16
+    "produto": "Farinha de Mandioca Yoki Temperada 800g",
+    "preco": 6.98,
+    "preco_por_kg": 8.72
   },
   {
     "id": 55,
     "supermercado": "Atacadão",
-    "produto": "Amido de Milho Apti 1kg",
-    "preco": 9.38,
-    "preco_por_kg": 9.38
+    "produto": "Flocão de Milho Vitamilho 500g",
+    "preco": 2.29,
+    "preco_por_kg": 4.58
   },
   {
     "id": 56,
     "supermercado": "Atacadão",
-    "produto": "Óleo de Soja Soya 900ml",
-    "preco": 6.65,
-    "preco_por_kg": 7.39
+    "produto": "Óleo de Soja Liza 900ml",
+    "preco": 6.89,
+    "preco_por_kg": 7.66
   },
   {
     "id": 57,
     "supermercado": "Atacadão",
     "produto": "Vinagre de Álcool Vitalia 750ml",
-    "preco": 1.79,
-    "preco_por_kg": 2.39
+    "preco": 1.35,
+    "preco_por_kg": 1.8
   },
   {
     "id": 58,
     "supermercado": "Atacadão",
     "produto": "Milho Verde Bandeja",
-    "preco": 6.49,
-    "preco_por_kg": 6.49
+    "preco": 3.33,
+    "preco_por_kg": 3.33
   },
   {
     "id": 59,
     "supermercado": "Atacadão",
-    "produto": "Seleta de Legumes Bulnez 170g",
-    "preco": 3.19,
-    "preco_por_kg": 18.76
+    "produto": "Seleta de Legumes Predilecta 1,5kg",
+    "preco": 25.9,
+    "preco_por_kg": 17.27
   },
   {
     "id": 60,
     "supermercado": "Atacadão",
     "produto": "Sardinha Coqueiro Óleo 125g",
-    "preco": 5.59,
-    "preco_por_kg": 44.72
+    "preco": 5.19,
+    "preco_por_kg": 41.52
   },
   {
     "id": 61,
     "supermercado": "Atacadão",
-    "produto": "Açúcar Demerara Santa Isabel 1kg",
-    "preco": 3.49,
-    "preco_por_kg": 3.49
+    "produto": "Açúcar Orgânico Native Demerara 1kg",
+    "preco": 4.99,
+    "preco_por_kg": 4.99
   },
   {
     "id": 62,
@@ -401,128 +429,135 @@
   {
     "id": 64,
     "supermercado": "Atacadão",
-    "produto": "Suco Concentrado Dafruta Caju 500ml",
-    "preco": 3.15,
-    "preco_por_kg": 6.3
+    "produto": "Suco Concentrado Maguary Caju 1L",
+    "preco": 7.89,
+    "preco_por_kg": 7.89
   },
   {
     "id": 65,
     "supermercado": "Atacadão",
-    "produto": "Ketchup Ekma 3,3kg",
-    "preco": 21.9,
-    "preco_por_kg": 6.64
+    "produto": "Ketchup Campo Belo 3,05kg",
+    "preco": 9.9,
+    "preco_por_kg": 3.25
   },
   {
     "id": 66,
     "supermercado": "Atacadão",
     "produto": "Maionese Vigor 500g",
-    "preco": 5.89,
-    "preco_por_kg": 11.78
+    "preco": 3.99,
+    "preco_por_kg": 7.98
   },
   {
     "id": 67,
     "supermercado": "Atacadão",
-    "produto": "Molho Mostarda Ekma 950g",
-    "preco": 6.99,
-    "preco_por_kg": 7.36
+    "produto": "Mostarda Campo Belo 3,05kg",
+    "preco": 9.9,
+    "preco_por_kg": 3.25
   },
   {
     "id": 68,
     "supermercado": "Atacadão",
     "produto": "Leite Condensado Marajoara Semidesnatado 395g",
-    "preco": 4.79,
-    "preco_por_kg": 12.13
+    "preco": 4.99,
+    "preco_por_kg": 12.63
   },
   {
     "id": 69,
     "supermercado": "Atacadão",
-    "produto": "Creme de Leite Casaberta 200g",
-    "preco": 1.99,
-    "preco_por_kg": 9.95
+    "produto": "Creme de Leite Damare Leve 200g",
+    "preco": 2.99,
+    "preco_por_kg": 14.95
   },
   {
     "id": 70,
     "supermercado": "Atacadão",
-    "produto": "Café em Cápsula Dolce Gusto Pingado 140g",
-    "preco": 17.79,
-    "preco_por_kg": 127.07
+    "produto": "Café em Cápsulas Dolce Gusto Mochaccino Canela 172g",
+    "preco": 15.99,
+    "preco_por_kg": 92.97
   },
   {
     "id": 71,
     "supermercado": "Atacadão",
     "produto": "Café Bulnez Tradicional 500g",
-    "preco": 18.9,
-    "preco_por_kg": 37.8
+    "preco": 14.9,
+    "preco_por_kg": 29.8
   },
   {
     "id": 72,
     "supermercado": "Atacadão",
     "produto": "Chá Lipton Ice Tea Pêssego 1,5L",
-    "preco": 7.59,
-    "preco_por_kg": 5.06
+    "preco": 6.49,
+    "preco_por_kg": 4.33
   },
   {
     "id": 73,
     "supermercado": "Atacadão",
     "produto": "Milho de Pipoca para Micro-ondas Yoki Manteiga Cinema 100g",
-    "preco": 4.29,
-    "preco_por_kg": 42.9
+    "preco": 2.99,
+    "preco_por_kg": 29.9
   },
   {
     "id": 75,
     "supermercado": "Atacadão",
-    "produto": "Flocão de Milho Kisabor 500g",
-    "preco": 2.19,
-    "preco_por_kg": 4.38
+    "produto": "Flocão de Milho Dona Clara 500g",
+    "preco": 1.69,
+    "preco_por_kg": 3.38
   },
   {
     "id": 76,
     "supermercado": "Atacadão",
-    "produto": "Pão de Forma Seven Boys 450g",
-    "preco": 4.89,
-    "preco_por_kg": 10.87
+    "produto": "Pão de Forma Visconti Tradicional 400g",
+    "preco": 3.59,
+    "preco_por_kg": 8.97
   },
   {
     "id": 77,
     "supermercado": "Atacadão",
     "produto": "Tapioca Oruam Hidratada 1kg",
-    "preco": 9.79,
-    "preco_por_kg": 9.79
+    "preco": 8.48,
+    "preco_por_kg": 8.48
+  },
+  {
+    "id": 78,
+    "supermercado": "Atacadão",
+    "produto": "Lysoclin Bruto 1L",
+    "preco": 8.9,
+    "preco_por_kg": 8.9
   },
   {
     "id": 79,
     "supermercado": "Atacadão",
-    "produto": "Desinfetante Álcool Líquido Tupi Zerobac 46°INPM 1L",
-    "preco": 7.9,
-    "preco_por_kg": 7.9
+    "produto": "Desinfetante Álcool Líquido Coperalcool 46°INPM 1L",
+    "preco": 10.9,
+    "preco_por_kg": 10.9
   },
   {
     "id": 80,
     "supermercado": "Atacadão",
     "produto": "Limpador Multiuso Zulu Álcool+Bicarbonato 1L",
-    "preco": 5.99,
-    "preco_por_kg": 5.99
+    "preco": 3.99,
+    "preco_por_kg": 3.99
   },
   {
     "id": 81,
     "supermercado": "Atacadão",
-    "produto": "Removedor de Esmalte Beira Alta 450ml",
-    "preco": 11.9,
-    "preco_por_kg": 26.44
+    "produto": "Removedor de Esmalte Beira Alta 90ml",
+    "preco": 2.19,
+    "preco_por_kg": 24.33
   },
   {
     "id": 82,
     "supermercado": "Atacadão",
-    "produto": "Kit Click Spray Bom Ar Refil Lavanda 3 un",
-    "preco": 19.4,
-    "preco_por_kg": 19.4
+    "produto": "Desodorizador Aerossol Bom Ar Lavanda 432ml",
+    "preco": 17.9,
+    "preco_por_kg": 41.44
   },
   {
     "id": 83,
     "supermercado": "Atacadão",
-    "produto": "Lâmpada Led Bellalux 20W Bivolt un",
-    "preco": 7.99,
-    "preco_por_kg": 7.99
+    "produto": "Lâmpada Ledvance 9W Bivolt un",
+    "preco": 1.79,
+    "preco_por_kg": 1.79
   },
   {
     "id": 84,
@@ -541,170 +576,163 @@
   {
     "id": 86,
     "supermercado": "Atacadão",
-    "produto": "Água Sanitária Suprema 5L",
-    "preco": 9.95,
-    "preco_por_kg": 1.99
+    "produto": "Água Sanitária Tay 5L",
+    "preco": 7.89,
+    "preco_por_kg": 1.58
   },
   {
     "id": 87,
     "supermercado": "Atacadão",
-    "produto": "Lava Roupas Líquido Omo Lavagem Perfeita 7L",
-    "preco": 73.9,
-    "preco_por_kg": 10.56
+    "produto": "Lava Roupas Líquido Omo Perfect White PRO 7L",
+    "preco": 74.6,
+    "preco_por_kg": 10.66
   },
   {
     "id": 88,
     "supermercado": "Atacadão",
     "produto": "Amaciante para Roupas Urca Brisa 5L",
-    "preco": 15.5,
-    "preco_por_kg": 3.1
+    "preco": 15.9,
+    "preco_por_kg": 3.18
   },
   {
     "id": 89,
     "supermercado": "Atacadão",
-    "produto": "Detergente Líquido Ypê PRO Neutro 7L",
-    "preco": 25.9,
-    "preco_por_kg": 3.7
+    "produto": "Detergente Líquido Minuano Neutro 500ml",
+    "preco": 1.79,
+    "preco_por_kg": 3.58
   },
   {
     "id": 90,
     "supermercado": "Atacadão",
-    "produto": "Limpador Multiuso Ypê Desengordurante 500ml",
-    "preco": 3.08,
-    "preco_por_kg": 6.16
+    "produto": "Limpador Multiuso Zulu Álcool+Bicarbonato 1L",
+    "preco": 3.99,
+    "preco_por_kg": 3.99
   },
   {
     "id": 91,
     "supermercado": "Atacadão",
     "produto": "Limpador Desinfetante Qboa Cloro Gel 1L",
-    "preco": 9.9,
-    "preco_por_kg": 9.9
+    "preco": 8.9,
+    "preco_por_kg": 8.9
   },
   {
     "id": 92,
     "supermercado": "Atacadão",
     "produto": "Desinfetante Urca Lavanda 5L",
-    "preco": 12.4,
-    "preco_por_kg": 2.48
+    "preco": 9.5,
+    "preco_por_kg": 1.9
   },
   {
     "id": 93,
     "supermercado": "Atacadão",
     "produto": "Esponja Multiuso Vip un",
-    "preco": 0.65,
-    "preco_por_kg": 0.65
+    "preco": 0.7,
+    "preco_por_kg": 0.7
   },
   {
     "id": 94,
     "supermercado": "Atacadão",
     "produto": "Esponja Multiuso Bombril un",
-    "preco": 1.65,
-    "preco_por_kg": 1.65
+    "preco": 1.59,
+    "preco_por_kg": 1.59
   },
   {
     "id": 95,
     "supermercado": "Atacadão",
     "produto": "Fralda Descartável Bulnez XG 24 un",
-    "preco": 18.9,
-    "preco_por_kg": 18.9
+    "preco": 18.5,
+    "preco_por_kg": 18.5
   },
   {
     "id": 96,
     "supermercado": "Atacadão",
     "produto": "Papel Higiênico Personal Vip Folha Dupla - 30m 4 rolos",
-    "preco": 7.23,
-    "preco_por_kg": 7.23
+    "preco": 5,
+    "preco_por_kg": 5
   },
   {
     "id": 97,
     "supermercado": "Atacadão",
-    "produto": "Detergente Sanitário Pastilha Adesiva Fresh Pato 3 Un Oferta Especial",
-    "preco": 8.9,
-    "preco_por_kg": 8.9
+    "produto": "Desodorizador Sanitário Pato Gel Adesivo Marine Refil 6 Discos",
+    "preco": 16,
+    "preco_por_kg": 16
   },
   {
     "id": 98,
     "supermercado": "Atacadão",
-    "produto": "Escova Dental Dentrat Dual Action un",
-    "preco": 2.38,
-    "preco_por_kg": 2.38
+    "produto": "Escova Dental Condor Plus D. Ação Ref. 33734 1 un",
+    "preco": 2.48,
+    "preco_por_kg": 2.48
   },
   {
     "id": 99,
     "supermercado": "Atacadão",
-    "produto": "Creme Dental Oral-B 1-2-3 70g",
-    "preco": 2.69,
-    "preco_por_kg": 38.43
+    "produto": "Creme Dental Even Juá e Hortelã 70g",
+    "preco": 1.35,
+    "preco_por_kg": 19.29
   },
   {
     "id": 100,
     "supermercado": "Atacadão",
     "produto": "Sabonete Líquido Tacto Erva Doce 5L",
-    "preco": 30.3,
-    "preco_por_kg": 6.06
+    "preco": 31.9,
+    "preco_por_kg": 6.38
   },
   {
     "id": 101,
     "supermercado": "Atacadão",
     "produto": "Sabonete Líquido Tacto Erva Doce 5L",
-    "preco": 30.3,
-    "preco_por_kg": 6.06
+    "preco": 31.9,
+    "preco_por_kg": 6.38
   },
   {
     "id": 102,
     "supermercado": "Atacadão",
-    "produto": "Sabonete Em Barra Para Bebê Protex Baby Glicerina Natural 85g",
-    "preco": 3.3,
-    "preco_por_kg": 38.82
+    "produto": "Sabonete Líquido Bebê Natureza Suave 400ml",
+    "preco": 12.9,
+    "preco_por_kg": 32.25
   },
   {
     "id": 103,
     "supermercado": "Atacadão",
-    "produto": "Gel Fixador Beira Alta Cristal 240g",
-    "preco": 6.5,
-    "preco_por_kg": 27.08
+    "produto": "Gel Fixador White Bull Azul Extra Forte 240g",
+    "preco": 5.9,
+    "preco_por_kg": 24.58
   },
   {
     "id": 104,
     "supermercado": "Atacadão",
-    "produto": "Hastes Flexíveis Piquitucho 68 un",
-    "preco": 1.39,
-    "preco_por_kg": 1.39
-  },
-  {
-    "id": 105,
-    "supermercado": "Atacadão",
-    "produto": "Lenço Umedecido Cotondela Baby Refil 450 un",
-    "preco": 10.9,
-    "preco_por_kg": 10.9
+    "produto": "Hastes Flexíveis Cotonela 75 un",
+    "preco": 1.29,
+    "preco_por_kg": 1.29
   },
   {
     "id": 106,
     "supermercado": "Atacadão",
     "produto": "Disco de Algodão Facial Cotondela 70un",
-    "preco": 6.25,
-    "preco_por_kg": 6.25
+    "preco": 6.8,
+    "preco_por_kg": 6.8
   },
   {
     "id": 107,
     "supermercado": "Atacadão",
     "produto": "Listerine Cool Mint Enxaguante Bucal 1,5L",
-    "preco": 45.9,
-    "preco_por_kg": 30.6
+    "preco": 29.9,
+    "preco_por_kg": 19.93
   },
   {
     "id": 108,
     "supermercado": "Atacadão",
-    "produto": "Bisnaguinha De Panes 300g",
-    "preco": 4.29,
-    "preco_por_kg": 14.3
+    "produto": "Bisnaguinha Kim 300g",
+    "preco": 3.89,
+    "preco_por_kg": 12.97
   },
   {
     "id": 109,
     "supermercado": "Atacadão",
     "produto": "Areia Higiênica para Gatos Gattino 4kg",
-    "preco": 4.99,
-    "preco_por_kg": 1.25
+    "preco": 5.99,
+    "preco_por_kg": 1.5
   },
   {
     "id": 110,
@@ -712,5 +740,12 @@
     "produto": "Fubá Mimoso Campo Belo 5kg",
     "preco": 18.79,
     "preco_por_kg": 3.76
+  },
+  {
+    "id": 111,
+    "supermercado": "Atacadão",
+    "produto": "Alimento para Gatos Bast Cat Carne 1kg",
+    "preco": 9.98,
+    "preco_por_kg": 9.98
   }
 ]

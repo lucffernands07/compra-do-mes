@@ -1,32 +1,32 @@
 {
-  "ultimaAtualizacao": "11/08/2026, 01:57:35",
+  "ultimaAtualizacao": "27/11/2026, 14:06:21",
   "cidade": "Campinas",
-  "totalCarrefour": "87.44",
-  "totalGiga": "746.95",
-  "totalCovabra": "2099.07",
+  "totalCarrefour": "2377.12",
+  "totalGiga": "854.16",
+  "totalCovabra": "2007.55",
   "totalPagueMenos": "0.00",
-  "totalAtacadao": "1407.80",
-  "totalTenda": "1494.35",
-  "totalEnxuto": "2106.17",
-  "encontradosCarrefour": 1,
-  "encontradosGiga": 54,
+  "totalAtacadao": "1056.16",
+  "totalTenda": "1433.40",
+  "totalEnxuto": "1925.13",
+  "encontradosCarrefour": 105,
+  "encontradosGiga": 107,
   "encontradosCovabra": 105,
   "encontradosPagueMenos": 0,
-  "encontradosAtacadao": 102,
-  "encontradosTenda": 110,
-  "encontradosEnxuto": 102,
+  "encontradosAtacadao": 107,
+  "encontradosTenda": 107,
+  "encontradosEnxuto": 104,
   "produtos": [
     {
       "id": "1",
       "carrefour": {
-        "nome": "Pack Fórmula Infantil Nanlac Comfor 1,6Kg 2 Unidades Grátis 20% de Desconto na Segunda Lata",
-        "preco": 139.9,
-        "preco_por_kg": 87.44
+        "nome": "Fórmula Infantil NAN Comfor HMO de 0 a 6 meses 800g",
+        "preco": 74.2,
+        "preco_por_kg": 92.75
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Fórmula Infantil Para Lactentes Nanlac Comfor Lata 800g",
+        "preco": 89.69,
+        "preco_por_kg": 89.69
       },
       "covabra": {
         "nome": "Fórmula Infantil Nanlac Comfor 800g",
@@ -39,38 +39,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Fórmula Infantil Nanlac Comfor 800g",
+        "preco": 89.9,
+        "preco_por_kg": 112.38
       },
       "tenda": {
-        "nome": "Fórmula Infantil Nanlac Comfor 800g",
-        "preco": 73.9,
-        "preco_por_kg": 92.38
+        "nome": "Fórmula Infantil NAN Comfor HMO de 0 a 6 meses 1,2kg",
+        "preco": 113.09,
+        "preco_por_kg": 94.24
       },
       "enxuto": {
         "nome": "Formula Infantil Nan Comfor 3 Lata 800g",
-        "preco": 68.99,
-        "preco_por_kg": 23
+        "preco": 78.9,
+        "preco_por_kg": 26.3
       },
       "mais_barato": "Enxuto"
     },
     {
-      "id": "3",
+      "id": "2",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Ovo Branco Extra P.C. Iana Com 20 Unidades",
+        "preco": 9.99,
+        "preco_por_kg": 9.99
       },
       "giga": {
-        "nome": "Batata Doce Rosada",
-        "preco": 4.49,
-        "preco_por_kg": 4.49
+        "nome": "Ovo Branco Extra 30 Dúzias",
+        "preco": 199.9,
+        "preco_por_kg": 199.9
       },
       "covabra": {
-        "nome": "Batata 1 Unidade 280g",
-        "preco": 0.97,
-        "preco_por_kg": 3.46
+        "nome": "Ovos Jovanil Brancos Grandes Pvc com 20Unidades",
+        "preco": 13.99,
+        "preco_por_kg": 13.99
       },
       "paguemenos": {
         "nome": "N/A",
@@ -78,194 +78,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Batata Bolinha Quilo",
-        "preco": 3.95,
-        "preco_por_kg": 3.95
-      },
-      "tenda": {
-        "nome": "Batata Palito Congelada Uai - 2kg",
-        "preco": 20.9,
-        "preco_por_kg": 10.45
-      },
-      "enxuto": {
-        "nome": "Batata Granel 700g (aprox. 2 A 5 Unidades)",
-        "preco": 2.79,
-        "preco_por_kg": 3.99
-      },
-      "mais_barato": "Covabra"
-    },
-    {
-      "id": "4",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Cebola Nacional",
-        "preco": 6.9,
-        "preco_por_kg": 6.9
-      },
-      "covabra": {
-        "nome": "Cebola Compra+Facil 1kg",
+        "nome": "Ovo Branco Mantiqueira Jumbo Polpa 10 un",
         "preco": 5.99,
         "preco_por_kg": 5.99
       },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
       "tenda": {
-        "nome": "Cebola Saco 1Kg",
-        "preco": 4.29,
-        "preco_por_kg": 4.29
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
       },
       "enxuto": {
-        "nome": "Cebola 500g (aprox. 3 A 4 Unidades)",
-        "preco": 2.99,
-        "preco_por_kg": 5.98
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "5",
-      "carrefour": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Tomate Extra Seleção Giga",
-        "preco": 1,
-        "preco_por_kg": 1
-      },
-      "covabra": {
-        "nome": "Tomate Italiano 1 Unidade 181g",
-        "preco": 1.08,
-        "preco_por_kg": 5.97
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Tomate Italiano 700g",
-        "preco": 9.39,
-        "preco_por_kg": 13.41
-      },
-      "tenda": {
-        "nome": "Tomate Italiano 1kg",
-        "preco": 7.06,
-        "preco_por_kg": 7.06
-      },
-      "enxuto": {
-        "nome": "Tomate Italiano 700g (aprox. 5 Unidades)",
-        "preco": 5.59,
-        "preco_por_kg": 7.99
-      },
-      "mais_barato": "Giga"
-    },
-    {
-      "id": "6",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Pimentão Verde",
-        "preco": 10.9,
-        "preco_por_kg": 10.9
-      },
-      "covabra": {
-        "nome": "Pimentão Verde 1 Unidade 368g",
-        "preco": 7.32,
-        "preco_por_kg": 19.89
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Pimentão Verde 400g",
-        "preco": 7.79,
-        "preco_por_kg": 19.47
-      },
-      "tenda": {
-        "nome": "Pimentão Verde Bandeja 250g",
-        "preco": 3.17,
-        "preco_por_kg": 12.68
-      },
-      "enxuto": {
-        "nome": "Pimentão Verde Enxuto Origem Bandeja 350g",
-        "preco": 6.99,
-        "preco_por_kg": 19.97
-      },
-      "mais_barato": "Giga"
-    },
-    {
-      "id": "7",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Pimentão Vermelho Seleção Giga",
-        "preco": 25.89,
-        "preco_por_kg": 25.89
-      },
-      "covabra": {
-        "nome": "Pimentão Vermelho 1 Unidade 352g",
-        "preco": 12.98,
-        "preco_por_kg": 36.88
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Molho de Pimenta Arrifana Vermelha 150ml",
-        "preco": 2.29,
-        "preco_por_kg": 15.27
-      },
-      "tenda": {
-        "nome": "Pimentão Vermelho 350g",
-        "preco": 5.97,
-        "preco_por_kg": 17.06
-      },
-      "enxuto": {
-        "nome": "Pimentão Vermelho Fatiado Enxuto Origem - Peso Aprox.250g",
-        "preco": 6.22,
-        "preco_por_kg": 24.88
       },
       "mais_barato": "Atacadão"
     },
     {
-      "id": "8",
+      "id": "3",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Batata Doce Roxa Carrefour Aprox. 600g",
+        "preco": 3.59,
+        "preco_por_kg": 5.98
       },
       "giga": {
-        "nome": "Pimentão Amarelo",
-        "preco": 31.69,
-        "preco_por_kg": 31.69
+        "nome": "Batata Bolinha",
+        "preco": 0.48,
+        "preco_por_kg": 0.48
       },
       "covabra": {
-        "nome": "Pimentão Amarelo 1 Unidade 396g",
-        "preco": 14.61,
-        "preco_por_kg": 36.89
+        "nome": "Batata Compra+Facil 2kg",
+        "preco": 13.9,
+        "preco_por_kg": 6.95
       },
       "paguemenos": {
         "nome": "N/A",
@@ -273,37 +117,76 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Pimentão Amarelo 400g",
-        "preco": 22.1,
-        "preco_por_kg": 55.25
+        "nome": "Batata Lavada Quilo",
+        "preco": 0.24,
+        "preco_por_kg": 0.24
       },
       "tenda": {
-        "nome": "Pimentão Amarelo Bandeja 350g",
-        "preco": 5.97,
-        "preco_por_kg": 17.06
+        "nome": "Batata Congelada Palito Mais Batata 2kg",
+        "preco": 25.8,
+        "preco_por_kg": 12.9
       },
       "enxuto": {
-        "nome": "Pimentão Amarelo 300g (1 Unidade)",
-        "preco": 8.97,
-        "preco_por_kg": 29.9
+        "nome": "Batata Pirulito Pacote 1kg",
+        "preco": 9.99,
+        "preco_por_kg": 9.99
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Atacadão"
     },
     {
-      "id": "9",
+      "id": "4",
       "carrefour": {
+        "nome": "Cebola Único Carrefour 1Kg",
+        "preco": 8,
+        "preco_por_kg": 8
+      },
+      "giga": {
+        "nome": "Cebola Nacional",
+        "preco": 2.15,
+        "preco_por_kg": 2.15
+      },
+      "covabra": {
+        "nome": "Cebola Compra+Facil 1kg",
+        "preco": 11.9,
+        "preco_por_kg": 11.9
+      },
+      "paguemenos": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
       },
+      "atacadao": {
+        "nome": "Cebola Palito Quilo",
+        "preco": 0.09,
+        "preco_por_kg": 0.09
+      },
+      "tenda": {
+        "nome": "Cebola Saco 10kg",
+        "preco": 87.09,
+        "preco_por_kg": 8.71
+      },
+      "enxuto": {
+        "nome": "Cebola Fugita Turma Da Monica Colossal Pacote 400g",
+        "preco": 1.39,
+        "preco_por_kg": 3.47
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "5",
+      "carrefour": {
+        "nome": "Tomate Italiano Carrefour Aprox. 200g",
+        "preco": 4.39,
+        "preco_por_kg": 21.95
+      },
       "giga": {
-        "nome": "Pimentão Verde",
-        "preco": 10.9,
-        "preco_por_kg": 10.9
+        "nome": "Molho Tomate Pomodoro 300G",
+        "preco": 1.46,
+        "preco_por_kg": 1.46
       },
       "covabra": {
-        "nome": "Pimentão Verde 1 Unidade 368g",
-        "preco": 7.32,
+        "nome": "Tomate Italiano 1 Unidade 181g",
+        "preco": 3.6,
         "preco_por_kg": 19.89
       },
       "paguemenos": {
@@ -312,38 +195,155 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Pimenta Ornamental P14 un",
-        "preco": 16.9,
-        "preco_por_kg": 16.9
+        "nome": "Tomate Italiano Quilo",
+        "preco": 0.51,
+        "preco_por_kg": 0.51
+      },
+      "tenda": {
+        "nome": "Tomate Italiano 1kg",
+        "preco": 21.1,
+        "preco_por_kg": 21.1
+      },
+      "enxuto": {
+        "nome": "Tomate Italiano Enxuto Origem Bandeja 500g",
+        "preco": 11.99,
+        "preco_por_kg": 23.98
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "6",
+      "carrefour": {
+        "nome": "Pimentão Verde Carrefour Aprox. 250g",
+        "preco": 4.42,
+        "preco_por_kg": 17.68
+      },
+      "giga": {
+        "nome": "Pimentão Verde",
+        "preco": 1.79,
+        "preco_por_kg": 1.79
+      },
+      "covabra": {
+        "nome": "Pimentão Verde + Fit 400g",
+        "preco": 5.99,
+        "preco_por_kg": 14.97
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Pimentão Verde Quilo",
+        "preco": 0.59,
+        "preco_por_kg": 0.59
+      },
+      "tenda": {
+        "nome": "Pimentão Verde Bandeja 250g",
+        "preco": 2.37,
+        "preco_por_kg": 9.48
+      },
+      "enxuto": {
+        "nome": "Pimentão Verde 420g (aprox. 2 Unidades)",
+        "preco": 8.35,
+        "preco_por_kg": 19.88
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "7",
+      "carrefour": {
+        "nome": "Pimentão Verde Carrefour Aprox. 250g",
+        "preco": 4.42,
+        "preco_por_kg": 17.68
+      },
+      "giga": {
+        "nome": "Pimentão Verde",
+        "preco": 1.79,
+        "preco_por_kg": 1.79
+      },
+      "covabra": {
+        "nome": "Pimentão Vermelho 1 Unidade 352g",
+        "preco": 10.52,
+        "preco_por_kg": 29.89
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Pimentão Verde Quilo",
+        "preco": 0.59,
+        "preco_por_kg": 0.59
+      },
+      "tenda": {
+        "nome": "Pimentão Vermelho 350g",
+        "preco": 4.17,
+        "preco_por_kg": 11.91
+      },
+      "enxuto": {
+        "nome": "Pimentão Vermelho Enxuto Origem Bandeja 400g",
+        "preco": 10.99,
+        "preco_por_kg": 27.47
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "9",
+      "carrefour": {
+        "nome": "Pimentão Verde Carrefour Aprox. 250g",
+        "preco": 4.42,
+        "preco_por_kg": 17.68
+      },
+      "giga": {
+        "nome": "Pimentão Verde",
+        "preco": 1.79,
+        "preco_por_kg": 1.79
+      },
+      "covabra": {
+        "nome": "Pimentão Verde + Fit 400g",
+        "preco": 5.99,
+        "preco_por_kg": 14.97
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Pimentão Verde Quilo",
+        "preco": 0.59,
+        "preco_por_kg": 0.59
       },
       "tenda": {
         "nome": "Pimentão Verde Saco 440g",
-        "preco": 6.56,
-        "preco_por_kg": 14.91
+        "preco": 6.12,
+        "preco_por_kg": 13.91
       },
       "enxuto": {
-        "nome": "Pimentão Verde Enxuto Origem Bandeja 350g",
-        "preco": 6.99,
-        "preco_por_kg": 19.97
+        "nome": "Pimentão Verde 420g (aprox. 2 Unidades)",
+        "preco": 8.35,
+        "preco_por_kg": 19.88
       },
-      "mais_barato": "Giga"
+      "mais_barato": "Atacadão"
     },
     {
       "id": "10",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Limão Tahiti Carrefour Aprox. 170g",
+        "preco": 2.36,
+        "preco_por_kg": 13.88
       },
       "giga": {
-        "nome": "Limão Tahiti",
-        "preco": 7.89,
-        "preco_por_kg": 7.89
+        "nome": "Refresco Em Pó Limão Mid 20g",
+        "preco": 0.79,
+        "preco_por_kg": 0.79
       },
       "covabra": {
         "nome": "Refrigerante Bioleve Zero Limão 1,5l",
-        "preco": 5.99,
-        "preco_por_kg": 3.99
+        "preco": 4.99,
+        "preco_por_kg": 3.33
       },
       "paguemenos": {
         "nome": "N/A",
@@ -351,38 +351,77 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Refrigerante Sukita Limão 2L",
-        "preco": 4.75,
-        "preco_por_kg": 2.38
+        "nome": "Limão-taiti Quilo",
+        "preco": 0.07,
+        "preco_por_kg": 0.07
       },
       "tenda": {
         "nome": "Refrigerante Limão Frutuba 2L",
-        "preco": 3.89,
-        "preco_por_kg": 1.95
+        "preco": 4.19,
+        "preco_por_kg": 2.1
       },
       "enxuto": {
-        "nome": "Refrigerante Limão Sukita Garrafa 2l",
-        "preco": 6.69,
-        "preco_por_kg": 3.35
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "11",
+      "carrefour": {
+        "nome": "Vagem sem Semente Daucy 300g",
+        "preco": 11.59,
+        "preco_por_kg": 38.63
+      },
+      "giga": {
+        "nome": "Vagem Congelada Daucy 1Kg",
+        "preco": 19.39,
+        "preco_por_kg": 19.39
+      },
+      "covabra": {
+        "nome": "Vagem + Fit 250g",
+        "preco": 5.99,
+        "preco_por_kg": 23.96
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Vagem Quilo",
+        "preco": 0.24,
+        "preco_por_kg": 0.24
+      },
+      "tenda": {
+        "nome": "Vagem Macarrão 300g",
+        "preco": 5.97,
+        "preco_por_kg": 19.9
+      },
+      "enxuto": {
+        "nome": "Vagem Macarrão Enxuto Origem Bandeja 350g",
+        "preco": 8.99,
+        "preco_por_kg": 25.69
+      },
+      "mais_barato": "Atacadão"
     },
     {
       "id": "12",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Abobrinha Italiana Carrefour Aprox. 400g",
+        "preco": 3.31,
+        "preco_por_kg": 8.28
       },
       "giga": {
         "nome": "Abóbrinha Italiana Kg",
-        "preco": 3.99,
-        "preco_por_kg": 3.99
+        "preco": 3.19,
+        "preco_por_kg": 3.19
       },
       "covabra": {
         "nome": "Abobrinha Itália 1 Unidade 470g",
-        "preco": 1.87,
-        "preco_por_kg": 3.98
+        "preco": 2.81,
+        "preco_por_kg": 5.98
       },
       "paguemenos": {
         "nome": "N/A",
@@ -390,9 +429,9 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Abóbora Italiana 500g",
-        "preco": 5.99,
-        "preco_por_kg": 11.98
+        "nome": "Abóbora Italiana Quilo",
+        "preco": 0.78,
+        "preco_por_kg": 0.78
       },
       "tenda": {
         "nome": "Abobrinha Italiana Unidade",
@@ -400,28 +439,28 @@
         "preco_por_kg": 1.65
       },
       "enxuto": {
-        "nome": "Abobrinha Italia Kg",
-        "preco": 5.99,
-        "preco_por_kg": 5.99
+        "nome": "Abobrinha Brasileira 1kg (aprox. 2 Unidades)",
+        "preco": 9.99,
+        "preco_por_kg": 9.99
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Atacadão"
     },
     {
       "id": "13",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Beterraba Carrefour Aprox. 300g",
+        "preco": 2.18,
+        "preco_por_kg": 7.27
       },
       "giga": {
         "nome": "Beterraba",
-        "preco": 4.99,
-        "preco_por_kg": 4.99
+        "preco": 2.37,
+        "preco_por_kg": 2.37
       },
       "covabra": {
         "nome": "Beterraba 1 Unidade 333g",
-        "preco": 1.32,
-        "preco_por_kg": 3.96
+        "preco": 3.29,
+        "preco_por_kg": 9.88
       },
       "paguemenos": {
         "nome": "N/A",
@@ -429,38 +468,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Beterraba 600g",
-        "preco": 5.5,
-        "preco_por_kg": 9.17
+        "nome": "Beterraba Quilo",
+        "preco": 0.32,
+        "preco_por_kg": 0.32
       },
       "tenda": {
         "nome": "Beterraba Saco 1Kg",
-        "preco": 3.49,
-        "preco_por_kg": 3.49
+        "preco": 6.99,
+        "preco_por_kg": 6.99
       },
       "enxuto": {
-        "nome": "Beterraba 520g (aprox. 2 Unidades)",
-        "preco": 2.07,
-        "preco_por_kg": 3.98
+        "nome": "Beterraba Enxuto Origem Bandeja 500g",
+        "preco": 3.99,
+        "preco_por_kg": 7.98
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Atacadão"
     },
     {
       "id": "14",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Mandioquinha Carrefour Aprox. 300g",
+        "preco": 5,
+        "preco_por_kg": 16.67
       },
       "giga": {
         "nome": "Inhame",
-        "preco": 10.9,
-        "preco_por_kg": 10.9
+        "preco": 1.79,
+        "preco_por_kg": 1.79
       },
       "covabra": {
-        "nome": "Inhame 1 Unidade 414g",
-        "preco": 4.13,
-        "preco_por_kg": 9.98
+        "nome": "Inhame + Fit 450g",
+        "preco": 5.99,
+        "preco_por_kg": 13.31
       },
       "paguemenos": {
         "nome": "N/A",
@@ -468,36 +507,153 @@
         "preco_por_kg": 0
       },
       "atacadao": {
+        "nome": "Inhame da Costa Quilo",
+        "preco": 0.97,
+        "preco_por_kg": 0.97
+      },
+      "tenda": {
+        "nome": "Inhame Unidade",
+        "preco": 2.05,
+        "preco_por_kg": 2.05
+      },
+      "enxuto": {
+        "nome": "Inhame 300g",
+        "preco": 4.19,
+        "preco_por_kg": 13.97
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "16",
+      "carrefour": {
+        "nome": "Cenoura Carrefour Aprox. 250g",
+        "preco": 1.49,
+        "preco_por_kg": 5.96
+      },
+      "giga": {
+        "nome": "Cenoura",
+        "preco": 0.49,
+        "preco_por_kg": 0.49
+      },
+      "covabra": {
+        "nome": "Cenoura + Fit 600g",
+        "preco": 3.99,
+        "preco_por_kg": 6.65
+      },
+      "paguemenos": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
       },
+      "atacadao": {
+        "nome": "Cenoura Quilo",
+        "preco": 0.1,
+        "preco_por_kg": 0.1
+      },
       "tenda": {
-        "nome": "Inhame Unidade",
-        "preco": 1.53,
-        "preco_por_kg": 1.53
+        "nome": "Cenoura Saco 1kg",
+        "preco": 3.89,
+        "preco_por_kg": 3.89
       },
       "enxuto": {
-        "nome": "Inhame 300g",
-        "preco": 3.56,
-        "preco_por_kg": 11.87
+        "nome": "Iogurte Danone Integral Laranja Cenoura E Mel",
+        "preco": 3.99,
+        "preco_por_kg": 3.99
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "17",
+      "carrefour": {
+        "nome": "Chuchu Carrefour Aprox. 400g",
+        "preco": 2.39,
+        "preco_por_kg": 5.97
+      },
+      "giga": {
+        "nome": "Chuchu Comum",
+        "preco": 2.52,
+        "preco_por_kg": 2.52
+      },
+      "covabra": {
+        "nome": "Chuchu 1 Unidade 445g",
+        "preco": 1.77,
+        "preco_por_kg": 3.98
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Chuchu Quilo",
+        "preco": 0.12,
+        "preco_por_kg": 0.12
+      },
+      "tenda": {
+        "nome": "Chuchu Unidade",
+        "preco": 1.85,
+        "preco_por_kg": 1.85
+      },
+      "enxuto": {
+        "nome": "Chuchu Enxuto Origem Bandeja 500g",
+        "preco": 3.99,
+        "preco_por_kg": 7.98
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "18",
+      "carrefour": {
+        "nome": "Mandioquinha Carrefour Aprox. 300g",
+        "preco": 5,
+        "preco_por_kg": 16.67
+      },
+      "giga": {
+        "nome": "Mandioquinha",
+        "preco": 1.75,
+        "preco_por_kg": 1.75
+      },
+      "covabra": {
+        "nome": "Mandioquinha 1 Unidade 191g",
+        "preco": 3.03,
+        "preco_por_kg": 15.86
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Mandioca-aipim Quilo",
+        "preco": 1.73,
+        "preco_por_kg": 1.73
+      },
+      "tenda": {
+        "nome": "Mandioquinha Unidade",
+        "preco": 1.21,
+        "preco_por_kg": 1.21
+      },
+      "enxuto": {
+        "nome": "Mandioquinha Enxuto Origem Bandeja 400g",
+        "preco": 6.99,
+        "preco_por_kg": 17.47
       },
       "mais_barato": "Tenda"
     },
     {
-      "id": "15",
+      "id": "19",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Cheiro Verde Maço Carrefour",
+        "preco": 4.99,
+        "preco_por_kg": 4.99
       },
       "giga": {
-        "nome": "Gengibre",
-        "preco": 8.9,
-        "preco_por_kg": 8.9
+        "nome": "Especiarias Terra Rica Cheiro Verde Embalagem 15g",
+        "preco": 6.75,
+        "preco_por_kg": 6.75
       },
       "covabra": {
-        "nome": "Chá Natural Tea Verde, Laranja e Gengibre 1lt",
+        "nome": "Cheiro Verde Mais Verde Hidropônico",
         "preco": 5.99,
         "preco_por_kg": 5.99
       },
@@ -507,76 +663,37 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Chá Verde Natural Tea Laranja e Gengibre 1L",
-        "preco": 5.6,
-        "preco_por_kg": 5.6
+        "nome": "Cheiro-Verde un",
+        "preco": 4.29,
+        "preco_por_kg": 4.29
       },
       "tenda": {
-        "nome": "Gengibre Unidade",
-        "preco": 1.15,
-        "preco_por_kg": 1.15
+        "nome": "Cheiro Verde Maço Unidade",
+        "preco": 1.99,
+        "preco_por_kg": 1.99
       },
       "enxuto": {
-        "nome": "Gengibre 250g",
-        "preco": 4.49,
-        "preco_por_kg": 17.96
+        "nome": "Cheiro Verde Enxuto Origem Maço",
+        "preco": 5.99,
+        "preco_por_kg": 5.99
       },
       "mais_barato": "Tenda"
     },
     {
-      "id": "16",
+      "id": "20",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Alface Crespa Carrefour Mercado Em Unidade",
+        "preco": 4.99,
+        "preco_por_kg": 4.99
       },
       "giga": {
-        "nome": "Cenoura",
-        "preco": 6.9,
-        "preco_por_kg": 6.9
+        "nome": "Alface Crespa Watanabe",
+        "preco": 4.6,
+        "preco_por_kg": 4.6
       },
       "covabra": {
-        "nome": "Cenoura 1 Unidade 323g",
-        "preco": 1.61,
-        "preco_por_kg": 4.98
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Mistura para Bolo Itaiquara Cenoura 390g",
-        "preco": 2.78,
-        "preco_por_kg": 7.13
-      },
-      "tenda": {
-        "nome": "Cenoura Saco 1kg",
-        "preco": 5.29,
-        "preco_por_kg": 5.29
-      },
-      "enxuto": {
-        "nome": "Iogurte Danone Integral Laranja Cenoura E Mel",
-        "preco": 4.39,
-        "preco_por_kg": 4.39
-      },
-      "mais_barato": "Enxuto"
-    },
-    {
-      "id": "17",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Chuchu Comum",
-        "preco": 3.99,
-        "preco_por_kg": 3.99
-      },
-      "covabra": {
-        "nome": "Chuchu 1 Unidade 445g",
-        "preco": 1.33,
+        "nome": "Alface Mais Verdes Crespa Hidropônico un",
+        "preco": 2.99,
         "preco_por_kg": 2.99
       },
       "paguemenos": {
@@ -585,77 +702,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Ketchup Cepêra 1,010kg",
-        "preco": 9.79,
-        "preco_por_kg": 9.69
+        "nome": "Alface Crespa un",
+        "preco": 1.45,
+        "preco_por_kg": 1.45
       },
       "tenda": {
-        "nome": "Chuchu Unidade",
-        "preco": 1.48,
-        "preco_por_kg": 1.48
+        "nome": "Alface Americana Unidade",
+        "preco": 3.99,
+        "preco_por_kg": 3.99
       },
       "enxuto": {
-        "nome": "Chuchu Em Cubos Enxuto Origem - Peso Aprox. 350g",
-        "preco": 3.46,
-        "preco_por_kg": 9.89
+        "nome": "Alface Mista Bicolor Enxuto Origem Maço",
+        "preco": 4.95,
+        "preco_por_kg": 4.95
       },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "18",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Mandioquinha",
-        "preco": 10.9,
-        "preco_por_kg": 10.9
-      },
-      "covabra": {
-        "nome": "Mandioquinha 1 Unidade 191g",
-        "preco": 4.18,
-        "preco_por_kg": 21.88
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Farinha de Mandioca Glúten Free Fina 500g",
-        "preco": 2.39,
-        "preco_por_kg": 4.78
-      },
-      "tenda": {
-        "nome": "Mandioquinha Unidade",
-        "preco": 1.21,
-        "preco_por_kg": 1.21
-      },
-      "enxuto": {
-        "nome": "Mandioquinha 350g",
-        "preco": 2.79,
-        "preco_por_kg": 7.97
-      },
-      "mais_barato": "Tenda"
+      "mais_barato": "Atacadão"
     },
     {
       "id": "21",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Repolho Carrefour Aprox. 1kg",
+        "preco": 6.29,
+        "preco_por_kg": 6.29
       },
       "giga": {
         "nome": "Repolho Branco",
-        "preco": 4.15,
-        "preco_por_kg": 4.15
+        "preco": 7.48,
+        "preco_por_kg": 7.48
       },
       "covabra": {
         "nome": "Repolho Verde 1 Unidade 1,691kg",
-        "preco": 6.74,
-        "preco_por_kg": 3.99
+        "preco": 11.82,
+        "preco_por_kg": 6.99
       },
       "paguemenos": {
         "nome": "N/A",
@@ -663,77 +741,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Repolho Branco Quilo",
+        "preco": 4.19,
+        "preco_por_kg": 4.19
       },
       "tenda": {
         "nome": "Repolho Verde Unidade",
-        "preco": 5.43,
-        "preco_por_kg": 5.43
+        "preco": 6.79,
+        "preco_por_kg": 6.79
       },
       "enxuto": {
         "nome": "Repolho Verde Fatiado Enxuto Origem - Peso Aprox.250g",
         "preco": 6.22,
         "preco_por_kg": 24.88
       },
-      "mais_barato": "Covabra"
-    },
-    {
-      "id": "22",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Alho",
-        "preco": 24.9,
-        "preco_por_kg": 24.9
-      },
-      "covabra": {
-        "nome": "Alho Roxo Gran Naturallis Descascado 500g",
-        "preco": 24.9,
-        "preco_por_kg": 49.8
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Alho Descascado 1kg",
-        "preco": 29.9,
-        "preco_por_kg": 29.9
-      },
-      "tenda": {
-        "nome": "Alho Resfriado Descascado Fast Garlic - Pacote 1kg",
-        "preco": 23.9,
-        "preco_por_kg": 23.9
-      },
-      "enxuto": {
-        "nome": "Alho Nacional Granel 250g (aprox. 4 Unidades)",
-        "preco": 7.47,
-        "preco_por_kg": 29.88
-      },
-      "mais_barato": "Tenda"
+      "mais_barato": "Atacadão"
     },
     {
       "id": "23",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Mamão Papaya Garantia de Origem Aprox. 500g",
+        "preco": 6.44,
+        "preco_por_kg": 12.88
       },
       "giga": {
-        "nome": "Mamão Formosa",
-        "preco": 10.5,
-        "preco_por_kg": 10.5
+        "nome": "Complemento Alimentar Em Pó Vitamina De Maçã, Banana & Mamão Neston Pacote 210g",
+        "preco": 8.29,
+        "preco_por_kg": 8.29
       },
       "covabra": {
         "nome": "Mamão Papaya 1 Unidade 750g",
-        "preco": 5.99,
-        "preco_por_kg": 7.99
+        "preco": 6.74,
+        "preco_por_kg": 8.99
       },
       "paguemenos": {
         "nome": "N/A",
@@ -741,33 +780,33 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Iogurte Pense Zero Batavo Mamão 170g",
-        "preco": 1.61,
-        "preco_por_kg": 9.47
+        "nome": "Mamão Hawai/Papaya Quilo",
+        "preco": 1.58,
+        "preco_por_kg": 1.58
       },
       "tenda": {
         "nome": "Mamão Papaya Unidade",
-        "preco": 3.35,
-        "preco_por_kg": 3.35
+        "preco": 5.1,
+        "preco_por_kg": 5.1
       },
       "enxuto": {
-        "nome": "Mamão Papaya 700g (1 Unidade)",
-        "preco": 4.89,
-        "preco_por_kg": 6.99
+        "nome": "Iogurte Liquido Itambé Nolac Zero Lactose Mamao 1,15kg",
+        "preco": 19.69,
+        "preco_por_kg": 17.12
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Atacadão"
     },
     {
       "id": "24",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Banana Nanica Carrefour Aprox. 600g",
+        "preco": 4.49,
+        "preco_por_kg": 7.48
       },
       "giga": {
         "nome": "Banana Nanica",
-        "preco": 6.89,
-        "preco_por_kg": 6.89
+        "preco": 1.02,
+        "preco_por_kg": 1.02
       },
       "covabra": {
         "nome": "Banana Nanica 1 Unidade 228g",
@@ -780,38 +819,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Iogurte Batavo Banana, Maçã e Cereal 1,15kg",
-        "preco": 13.9,
-        "preco_por_kg": 12.09
+        "nome": "Banana Nanica Quilo",
+        "preco": 0.07,
+        "preco_por_kg": 0.07
       },
       "tenda": {
         "nome": "Banana Nanica Unidade",
-        "preco": 1.04,
-        "preco_por_kg": 1.04
+        "preco": 1.17,
+        "preco_por_kg": 1.17
       },
       "enxuto": {
         "nome": "Banana Nanica 1,1kg (aprox. 6 Unidades)",
-        "preco": 5.48,
-        "preco_por_kg": 4.98
+        "preco": 7.68,
+        "preco_por_kg": 6.98
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Atacadão"
     },
     {
-      "id": "26",
+      "id": "25",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Mini Tomate Mônica Uva Trebeschi",
+        "preco": 10.88,
+        "preco_por_kg": 10.88
       },
       "giga": {
-        "nome": "Maçã Fuji Nacional",
-        "preco": 7.9,
-        "preco_por_kg": 7.9
+        "nome": "Refresco Em Po Mid 20g Uva",
+        "preco": 0.79,
+        "preco_por_kg": 0.79
       },
       "covabra": {
-        "nome": "Maçã Gala 1 Unidade 306g",
-        "preco": 3.33,
-        "preco_por_kg": 10.88
+        "nome": "Uva Sweet Jubille Doce Uva com Semente 500g",
+        "preco": 9.99,
+        "preco_por_kg": 19.98
       },
       "paguemenos": {
         "nome": "N/A",
@@ -819,9 +858,48 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Detergente Líquido Limpol Maçã 500ml",
-        "preco": 1.99,
-        "preco_por_kg": 3.98
+        "nome": "Suco de Uva Campo Largo Integral 1,35L",
+        "preco": 13.9,
+        "preco_por_kg": 10.3
+      },
+      "tenda": {
+        "nome": "Néctar Tial de Uva 1L",
+        "preco": 4.79,
+        "preco_por_kg": 4.79
+      },
+      "enxuto": {
+        "nome": "Refrigerante Sukita Uva 2l",
+        "preco": 6.19,
+        "preco_por_kg": 3.1
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "26",
+      "carrefour": {
+        "nome": "Maçã Gala Carrefour Aprox. 200g",
+        "preco": 1.79,
+        "preco_por_kg": 8.95
+      },
+      "giga": {
+        "nome": "Banana Maçã",
+        "preco": 1.95,
+        "preco_por_kg": 1.95
+      },
+      "covabra": {
+        "nome": "Maçã Garden Fruit 850g",
+        "preco": 4.99,
+        "preco_por_kg": 5.87
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Maçã Nacional Fuji Quilo",
+        "preco": 0.11,
+        "preco_por_kg": 0.11
       },
       "tenda": {
         "nome": "Macarrão Instantâneo Lámen Carne Todeschini 85g",
@@ -829,28 +907,28 @@
         "preco_por_kg": 15.18
       },
       "enxuto": {
-        "nome": "Maca Fuji 350g (aprox. 2 Unidades)",
-        "preco": 2.44,
-        "preco_por_kg": 6.97
+        "nome": "Refrigerante Bioleve Zero Maca Verde Pet 510ml",
+        "preco": 3.99,
+        "preco_por_kg": 7.82
       },
       "mais_barato": "Atacadão"
     },
     {
       "id": "27",
       "carrefour": {
+        "nome": "Mexerica Murgote Aprox. 500g",
+        "preco": 3.49,
+        "preco_por_kg": 6.98
+      },
+      "giga": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
       },
-      "giga": {
-        "nome": "Mexericam Morgote",
-        "preco": 6.9,
-        "preco_por_kg": 6.9
-      },
       "covabra": {
         "nome": "Refrigerante Bioleve Zero Mexirica 1.5l",
-        "preco": 5.99,
-        "preco_por_kg": 3.99
+        "preco": 4.99,
+        "preco_por_kg": 3.33
       },
       "paguemenos": {
         "nome": "N/A",
@@ -858,38 +936,77 @@
         "preco_por_kg": 0
       },
       "atacadao": {
+        "nome": "Mexerica Morgot Quilo",
+        "preco": 0.11,
+        "preco_por_kg": 0.11
+      },
+      "tenda": {
+        "nome": "Mexerica Murcote 130g",
+        "preco": 1.3,
+        "preco_por_kg": 10
+      },
+      "enxuto": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
       },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "28",
+      "carrefour": {
+        "nome": "Margarina Cremosa com Sal Qualy 500g",
+        "preco": 5.98,
+        "preco_por_kg": 11.96
+      },
+      "giga": {
+        "nome": "Margarina Cremosa Com Sal Doriana 250G",
+        "preco": 4.4,
+        "preco_por_kg": 4.4
+      },
+      "covabra": {
+        "nome": "Margarina Claybom com Sal 500g",
+        "preco": 4.99,
+        "preco_por_kg": 9.98
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Margarina Dualís Com sal 500g",
+        "preco": 3.25,
+        "preco_por_kg": 6.5
+      },
       "tenda": {
-        "nome": "Mexerica Murcote 130g",
-        "preco": 0.52,
-        "preco_por_kg": 4
+        "nome": "Margarina com Sal Dualis 500g",
+        "preco": 4.09,
+        "preco_por_kg": 8.18
       },
       "enxuto": {
-        "nome": "Refrigerante Bioleve Zero Mexerica Pet 1,5l",
-        "preco": 5.99,
-        "preco_por_kg": 3.99
+        "nome": "Margarina Qualy Cremosa Com Sal 1kg",
+        "preco": 9.9,
+        "preco_por_kg": 9.9
       },
-      "mais_barato": "Covabra"
+      "mais_barato": "Giga"
     },
     {
       "id": "29",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Leite Zero Lactose Semidesnatado Parmalat ZYMIL 1L",
+        "preco": 6.79,
+        "preco_por_kg": 6.79
       },
       "giga": {
-        "nome": "Leite De Coco Sabor Nordeste 200Ml",
-        "preco": 4.99,
-        "preco_por_kg": 4.99
+        "nome": "Leite Zero Lactose Piracanjuba 1L",
+        "preco": 7.1,
+        "preco_por_kg": 7.1
       },
       "covabra": {
         "nome": "Leite Jussara Semi-Desnatado Zero Lactose L.V. Garrafa 1lt",
-        "preco": 6.89,
-        "preco_por_kg": 6.89
+        "preco": 5.89,
+        "preco_por_kg": 5.89
       },
       "paguemenos": {
         "nome": "N/A",
@@ -898,37 +1015,76 @@
       },
       "atacadao": {
         "nome": "Leite Longa Vida Parmalat Zero Lactose Semidesnatado 1L",
-        "preco": 5.49,
-        "preco_por_kg": 5.49
+        "preco": 3.97,
+        "preco_por_kg": 3.97
       },
       "tenda": {
-        "nome": "Leite Semidesnatado Zero Lactose Ninho 1L",
-        "preco": 6.69,
-        "preco_por_kg": 6.69
+        "nome": "Leite Longa Vida Zero Lactose Tirol 1L",
+        "preco": 5.29,
+        "preco_por_kg": 5.29
       },
       "enxuto": {
-        "nome": "Leite Italac Zero Lactose 1l",
-        "preco": 6.69,
-        "preco_por_kg": 6.69
+        "nome": "Leite Piracanjuba Semi Desnatado Zero Lactose 1l",
+        "preco": 5.99,
+        "preco_por_kg": 5.99
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "30",
+      "carrefour": {
+        "nome": "Requeijão Light Zero Lactose Itambé Nolac Pote 400g",
+        "preco": 21.19,
+        "preco_por_kg": 52.98
+      },
+      "giga": {
+        "nome": "Requeijão Cremoso Tradicional Danone 200g",
+        "preco": 8.49,
+        "preco_por_kg": 8.49
+      },
+      "covabra": {
+        "nome": "Requeijão Tirolez Light Zero Lactose 200g",
+        "preco": 10.98,
+        "preco_por_kg": 54.9
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "tenda": {
+        "nome": "Requeijão Cremoso Tirolez Zero Lactose 370g",
+        "preco": 16.99,
+        "preco_por_kg": 45.92
+      },
+      "enxuto": {
+        "nome": "Requeijao Tirolez Zero Lactose 370g",
+        "preco": 20.99,
+        "preco_por_kg": 56.73
       },
       "mais_barato": "Giga"
     },
     {
       "id": "31",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Queijo Mussarela Carrefour Peça Aproximadamente 3,5 kg",
+        "preco": 157.11,
+        "preco_por_kg": 44.89
       },
       "giga": {
-        "nome": "Queijo Mussarela F2 Três Barras",
-        "preco": 43.9,
-        "preco_por_kg": 43.9
+        "nome": "Empanado Feito Com Peito De Frango E Recheado Com Presunto Levíssimo Seara E Mussarela 110G",
+        "preco": 4.89,
+        "preco_por_kg": 4.89
       },
       "covabra": {
-        "nome": "Pizza Sadia Lombo, Catupiry e Mussarela 460g",
-        "preco": 22.99,
-        "preco_por_kg": 49.98
+        "nome": "Queijo Mussarela Porto Alegre Fatiado 402g",
+        "preco": 21.66,
+        "preco_por_kg": 53.88
       },
       "paguemenos": {
         "nome": "N/A",
@@ -942,32 +1098,32 @@
       },
       "tenda": {
         "nome": "Queijo Mussarela Peça Lactovale 4kg",
-        "preco": 143.6,
-        "preco_por_kg": 35.9
+        "preco": 115.56,
+        "preco_por_kg": 28.89
       },
       "enxuto": {
-        "nome": "Pizza Aurora 460g Lombo C/ Requeijão e Mussarela",
-        "preco": 19.9,
-        "preco_por_kg": 43.26
+        "nome": "Queijo Mussarela Bandeira Palito Kg",
+        "preco": 24.22,
+        "preco_por_kg": 24.22
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Giga"
     },
     {
       "id": "32",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Presunto Cozido sem Capa Fatiado Aurora Aproximadamente 200 g",
+        "preco": 8.79,
+        "preco_por_kg": 43.95
       },
       "giga": {
-        "nome": "Presunto Cozido Sem Capa Inteiro Perdigão",
-        "preco": 24.09,
-        "preco_por_kg": 24.09
+        "nome": "Patê De Presunto Seara 100g",
+        "preco": 2.89,
+        "preco_por_kg": 2.89
       },
       "covabra": {
         "nome": "Presunto Perdigão Magro Fatiado 1 Pacote 309g",
-        "preco": 9.42,
-        "preco_por_kg": 30.49
+        "preco": 6.14,
+        "preco_por_kg": 19.87
       },
       "paguemenos": {
         "nome": "N/A",
@@ -975,38 +1131,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Patê de Presunto Seara 100g",
-        "preco": 1.66,
-        "preco_por_kg": 16.6
+        "nome": "Presunto Cozido Fatiado Aurora quilo",
+        "preco": 2.24,
+        "preco_por_kg": 2.24
       },
       "tenda": {
         "nome": "Presunto Cozido Seara sem Capa Gordura Fatiado 400g",
-        "preco": 10.36,
-        "preco_por_kg": 25.9
+        "preco": 9.96,
+        "preco_por_kg": 24.9
       },
       "enxuto": {
         "nome": "Presunto Levissimo Seara Fat Kg",
-        "preco": 8.15,
-        "preco_por_kg": 8.15
+        "preco": 7.98,
+        "preco_por_kg": 7.98
       },
-      "mais_barato": "Enxuto"
+      "mais_barato": "Atacadão"
     },
     {
       "id": "33",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Mortadela Tubular Sadilar Familiar Sadia 1 kg",
+        "preco": 16.69,
+        "preco_por_kg": 16.69
       },
       "giga": {
-        "nome": "Mortadela Defumada Sadia",
-        "preco": 15.5,
-        "preco_por_kg": 15.5
+        "nome": "Mortadela Defumada Sadia 180g",
+        "preco": 7.49,
+        "preco_por_kg": 7.49
       },
       "covabra": {
-        "nome": "Mortadela Marba Mini 500g",
-        "preco": 8.99,
-        "preco_por_kg": 17.98
+        "nome": "Mortadela Perdigão Mista 1kg",
+        "preco": 16.19,
+        "preco_por_kg": 16.19
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1014,33 +1170,33 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Mortadela Marba Marbinha Peça com 400g",
-        "preco": 2.97,
-        "preco_por_kg": 7.42
+        "nome": "Mortadela Tubular Perdigão Preço por quilo na peça",
+        "preco": 5.35,
+        "preco_por_kg": 5.35
       },
       "tenda": {
         "nome": "Mortadela Estrelinha 400g",
-        "preco": 4.49,
-        "preco_por_kg": 11.22
+        "preco": 4.19,
+        "preco_por_kg": 10.47
       },
       "enxuto": {
-        "nome": "Mortadela Frango Confianca Seara 1kg",
-        "preco": 13.79,
-        "preco_por_kg": 13.79
+        "nome": "Mortadela Mista Perdigao 1kg",
+        "preco": 16.19,
+        "preco_por_kg": 16.19
       },
       "mais_barato": "Atacadão"
     },
     {
       "id": "34",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Batata Pré-Frita Palito Tradicional Congelada Bulnez Pacote 2kg",
+        "preco": 26.29,
+        "preco_por_kg": 13.14
       },
       "giga": {
-        "nome": "Batata Doce Rosada",
-        "preco": 4.49,
-        "preco_por_kg": 4.49
+        "nome": "Batata Congelada Bem Brasil Crinkle 2Kg",
+        "preco": 35.3,
+        "preco_por_kg": 35.3
       },
       "covabra": {
         "nome": "N/A",
@@ -1053,33 +1209,150 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Batata Pré-Frita Uai Congelada 2kg",
-        "preco": 19.9,
-        "preco_por_kg": 9.95
+        "nome": "Batata Pré-Frita Mais Batata Congelada 2kg",
+        "preco": 19.5,
+        "preco_por_kg": 9.75
       },
       "tenda": {
-        "nome": "Batata Palito Congelada Uai - 2kg",
-        "preco": 20.9,
-        "preco_por_kg": 10.45
+        "nome": "Batata Congelada Batataria 2kg",
+        "preco": 24.89,
+        "preco_por_kg": 12.45
       },
       "enxuto": {
         "nome": "Batata Palito Uai Congelada 2kg",
-        "preco": 18.98,
-        "preco_por_kg": 9.49
+        "preco": 26.89,
+        "preco_por_kg": 13.45
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "35",
+      "carrefour": {
+        "nome": "Mandioca Swift 600g",
+        "preco": 15.89,
+        "preco_por_kg": 26.48
+      },
+      "giga": {
+        "nome": "Farinha Mandioca Campo Belo Temperada Embalagem 250g",
+        "preco": 3.8,
+        "preco_por_kg": 3.8
+      },
+      "covabra": {
+        "nome": "Mandioca Mais Verdes Crua Descascada 700g",
+        "preco": 6.99,
+        "preco_por_kg": 9.99
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Mandioquinha Quilo",
+        "preco": 0.56,
+        "preco_por_kg": 0.56
+      },
+      "tenda": {
+        "nome": "Mandioca 500g",
+        "preco": 2,
+        "preco_por_kg": 4
+      },
+      "enxuto": {
+        "nome": "Farinha De Mandioca Monjolinho Grossa 1kg",
+        "preco": 7.99,
+        "preco_por_kg": 7.99
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "36",
+      "carrefour": {
+        "nome": "Mix 4 Legumes Congelado Viver 300 g",
+        "preco": 9.69,
+        "preco_por_kg": 2.42
+      },
+      "giga": {
+        "nome": "Macarrão Instantâneo Renata Express Legumes Pacote 85g",
+        "preco": 1.49,
+        "preco_por_kg": 1.49
+      },
+      "covabra": {
+        "nome": "Legumes De Marchi Congelado para Saltear 1,02kg",
+        "preco": 22.9,
+        "preco_por_kg": 22.45
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Dueto de Legumes Nutriz Congelado 1kg",
+        "preco": 14.5,
+        "preco_por_kg": 14.5
+      },
+      "tenda": {
+        "nome": "Mix de Legumes não Cozidos para Sopa Congelados De Marchi1,02Kg",
+        "preco": 13.9,
+        "preco_por_kg": 13.63
+      },
+      "enxuto": {
+        "nome": "Arroz Perdigao Meu Menu Legumes/frango C/milho Congelado 300g",
+        "preco": 16.99,
+        "preco_por_kg": 56.63
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "37",
+      "carrefour": {
+        "nome": "Água de Coco Coco Quadrado Com 1L",
+        "preco": 5.98,
+        "preco_por_kg": 5.98
+      },
+      "giga": {
+        "nome": "Água De Coco Nocoko 200Ml",
+        "preco": 1.39,
+        "preco_por_kg": 1.39
+      },
+      "covabra": {
+        "nome": "Água de Coco Coco Quadrado 1l",
+        "preco": 6.99,
+        "preco_por_kg": 6.99
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Água de Coco Puro Coco 1L",
+        "preco": 5.9,
+        "preco_por_kg": 5.9
+      },
+      "tenda": {
+        "nome": "Água de Coco Coco Quadrado Caixa 1l",
+        "preco": 7.49,
+        "preco_por_kg": 7.49
+      },
+      "enxuto": {
+        "nome": "Água De Coco Quadrado Tp 1l",
+        "preco": 11.99,
+        "preco_por_kg": 11.99
       },
       "mais_barato": "Giga"
     },
     {
       "id": "38",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Leite Fermentado Yakult 40 light 80g 6 Unidades",
+        "preco": 16.29,
+        "preco_por_kg": 0.41
       },
       "giga": {
-        "nome": "Leite De Coco Sabor Nordeste 200Ml",
-        "preco": 4.99,
-        "preco_por_kg": 4.99
+        "nome": "Leite Fermentado Frutap Embalagem 170g",
+        "preco": 3,
+        "preco_por_kg": 3
       },
       "covabra": {
         "nome": "Leite Fermentado Yakult 40 com 6 Light Bandeja 480g",
@@ -1092,77 +1365,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Leite Fermentado Serramar 900ml",
-        "preco": 7.49,
-        "preco_por_kg": 8.32
+        "nome": "Leite Fermentado Yakult 40 Light 6x80g",
+        "preco": 13.9,
+        "preco_por_kg": 0.35
       },
       "tenda": {
-        "nome": "Leite Fermentado Nestlé Chamyto® 450G com 6 unidades",
-        "preco": 4.49,
-        "preco_por_kg": 9.98
+        "nome": "Leite Fermentado Jamava 800g",
+        "preco": 7.79,
+        "preco_por_kg": 9.74
       },
       "enxuto": {
-        "nome": "Leite Fermentado Yakult 40 Light Com 6 Unidades 480g",
-        "preco": 14.99,
-        "preco_por_kg": 0.37
-      },
-      "mais_barato": "Enxuto"
-    },
-    {
-      "id": "42",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Arroz Branco Tipo 1 Tio João 1Kg",
-        "preco": 7.45,
-        "preco_por_kg": 7.45
-      },
-      "covabra": {
-        "nome": "Arroz Oliron Tipo 1 5kg",
-        "preco": 15.99,
-        "preco_por_kg": 3.2
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Arroz Extremo Sul Agulhinha - Tipo 1 5kg",
-        "preco": 15.89,
-        "preco_por_kg": 3.18
-      },
-      "tenda": {
-        "nome": "Arroz Tipo 1 Select 5Kg",
-        "preco": 17.9,
-        "preco_por_kg": 3.58
-      },
-      "enxuto": {
-        "nome": "Arroz Camil Tp1 5kg",
-        "preco": 23.99,
-        "preco_por_kg": 4.8
+        "nome": "Leite Fermentado Yakult Morango Com 6 Unidades 480g",
+        "preco": 12.89,
+        "preco_por_kg": 2.15
       },
       "mais_barato": "Atacadão"
     },
     {
-      "id": "47",
+      "id": "39",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Iogurte Semidesnatado Fazenda Bela Vista Morango com Polpa 500g",
+        "preco": 7.98,
+        "preco_por_kg": 15.96
       },
       "giga": {
-        "nome": "Queijo Ricota Ipanema Kg",
-        "preco": 24.45,
-        "preco_por_kg": 24.45
+        "nome": "Iogurte Polpa Morango Frutap 160G",
+        "preco": 2.59,
+        "preco_por_kg": 2.59
       },
       "covabra": {
-        "nome": "Queijo Mussarela Porto Alegre Ralado 402g",
-        "preco": 24.88,
-        "preco_por_kg": 61.89
+        "nome": "Bebida Láctea Itambé Polpa Morango 540g",
+        "preco": 6.99,
+        "preco_por_kg": 12.94
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1170,38 +1404,311 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Queijo Parmesão Ralado Gran Romano 40g",
-        "preco": 2.49,
-        "preco_por_kg": 62.25
+        "nome": "Bebida Láctea Frutilac Polpa Morango 480g",
+        "preco": 2.99,
+        "preco_por_kg": 6.23
       },
       "tenda": {
-        "nome": "Queijo Parmesão Ralado Grosso Pamfis 1kg",
-        "preco": 91.9,
-        "preco_por_kg": 91.9
+        "nome": "Iogurte Select Polpa de Morango 480g",
+        "preco": 5.39,
+        "preco_por_kg": 11.23
+      },
+      "enxuto": {
+        "nome": "Polpa Congelado Coco Leve Amora 190g",
+        "preco": 3.99,
+        "preco_por_kg": 21
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "40",
+      "carrefour": {
+        "nome": "Polpa de Acerola Congelada De Marchi 100 g",
+        "preco": 1.99,
+        "preco_por_kg": 19.9
+      },
+      "giga": {
+        "nome": "Polpa De Fruta Goiaba PolpaNorte Pacote 100g",
+        "preco": 1.73,
+        "preco_por_kg": 1.73
+      },
+      "covabra": {
+        "nome": "Polpa Fruta de Marchi Acerola 100g",
+        "preco": 4.9,
+        "preco_por_kg": 49
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Polpa de Fruta Brasfrut Congelada Acerola 100g",
+        "preco": 2.09,
+        "preco_por_kg": 20.9
+      },
+      "tenda": {
+        "nome": "Polpa de Fruta Acerola Select 100g",
+        "preco": 2.19,
+        "preco_por_kg": 21.9
+      },
+      "enxuto": {
+        "nome": "Polpa Congelada De Marchi Acerola E Laranja100g",
+        "preco": 4.99,
+        "preco_por_kg": 49.9
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "42",
+      "carrefour": {
+        "nome": "Arroz Tipo 1 Seletto Tradicional 5kg",
+        "preco": 16.99,
+        "preco_por_kg": 3.4
+      },
+      "giga": {
+        "nome": "Arroz Integral Tio Joao Tipo 1 500g",
+        "preco": 3.99,
+        "preco_por_kg": 3.99
+      },
+      "covabra": {
+        "nome": "Arroz Broto Legal Tipo I 5kg",
+        "preco": 19.99,
+        "preco_por_kg": 4
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Arroz Biguá Longo Fino - Tipo 1 5kg",
+        "preco": 18.39,
+        "preco_por_kg": 3.68
+      },
+      "tenda": {
+        "nome": "Arroz Tipo 1 Select 5Kg",
+        "preco": 16.89,
+        "preco_por_kg": 3.38
+      },
+      "enxuto": {
+        "nome": "Arroz Camil Tp1 5kg",
+        "preco": 18.98,
+        "preco_por_kg": 3.8
+      },
+      "mais_barato": "Tenda"
+    },
+    {
+      "id": "43",
+      "carrefour": {
+        "nome": "Feijao Preto Carrefour 1 Kg",
+        "preco": 5.98,
+        "preco_por_kg": 5.98
+      },
+      "giga": {
+        "nome": "SOPA IND CREM VONO 18G CALDINHO DE FEIJAO",
+        "preco": 2.89,
+        "preco_por_kg": 2.89
+      },
+      "covabra": {
+        "nome": "Feijão Oliron Carioca 1kg",
+        "preco": 6.89,
+        "preco_por_kg": 6.89
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Feijão Carioca 5 Estrelas Tipo 1 1kg",
+        "preco": 5.99,
+        "preco_por_kg": 5.99
+      },
+      "tenda": {
+        "nome": "Feijão Preto Tipo 1 5 Estrelas 1Kg",
+        "preco": 6.39,
+        "preco_por_kg": 6.39
+      },
+      "enxuto": {
+        "nome": "Feijão Preto Oliron 1kg",
+        "preco": 7.49,
+        "preco_por_kg": 7.49
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "44",
+      "carrefour": {
+        "nome": "Macarrão Espaguete de Arroz Urbano 500g",
+        "preco": 4.99,
+        "preco_por_kg": 9.98
+      },
+      "giga": {
+        "nome": "Macarrão De Sêmola Com Ovos Parafuso Rosane Pacote 500g",
+        "preco": 2.99,
+        "preco_por_kg": 2.99
+      },
+      "covabra": {
+        "nome": "Macarrão de Arroz Urbano Espaguete 500g",
+        "preco": 3.99,
+        "preco_por_kg": 7.98
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Macarrão com Ovos Floriani Espaguete 500g",
+        "preco": 1.99,
+        "preco_por_kg": 3.98
+      },
+      "tenda": {
+        "nome": "Macarrão de Arroz Espaguete Urbano 500g",
+        "preco": 2.99,
+        "preco_por_kg": 5.98
+      },
+      "enxuto": {
+        "nome": "Macarrão Espaguete Adria Ovos N8 500g",
+        "preco": 3.89,
+        "preco_por_kg": 7.78
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "45",
+      "carrefour": {
+        "nome": "Macarrão Penne Urbano Arroz Integral 500g",
+        "preco": 7.09,
+        "preco_por_kg": 14.18
+      },
+      "giga": {
+        "nome": "Macarrão De Sêmola Com Ovos Parafuso Rosane Pacote 500g",
+        "preco": 2.99,
+        "preco_por_kg": 2.99
+      },
+      "covabra": {
+        "nome": "Macarrão Camil Sêmola Penne 500g",
+        "preco": 2.99,
+        "preco_por_kg": 5.98
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Macarrão com Ovos Floriani Penne 500g",
+        "preco": 1.99,
+        "preco_por_kg": 3.98
+      },
+      "tenda": {
+        "nome": "Macarrão com Ovos Penne Camil 500g",
+        "preco": 3.29,
+        "preco_por_kg": 6.58
+      },
+      "enxuto": {
+        "nome": "Macarrão Basilar Sêmola Penne 400g",
+        "preco": 3.69,
+        "preco_por_kg": 9.22
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "46",
+      "carrefour": {
+        "nome": "Macarrão Parafuso Zero Glúten Massa de Arroz e Feijão Urbano 500 g",
+        "preco": 8.09,
+        "preco_por_kg": 16.18
+      },
+      "giga": {
+        "nome": "Macarrão De Sêmola Com Ovos Parafuso Rosane Pacote 500g",
+        "preco": 2.99,
+        "preco_por_kg": 2.99
+      },
+      "covabra": {
+        "nome": "Macarrão de Arroz Urbano Parafuso 500g",
+        "preco": 3.99,
+        "preco_por_kg": 7.98
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Macarrão com Ovos Floriani Parafuso 500g",
+        "preco": 1.99,
+        "preco_por_kg": 3.98
+      },
+      "tenda": {
+        "nome": "Macarrão de Arroz Parafuso Urbano 500g",
+        "preco": 2.99,
+        "preco_por_kg": 5.98
+      },
+      "enxuto": {
+        "nome": "Macarrão Parafuso Adria Ovos 500g",
+        "preco": 3.89,
+        "preco_por_kg": 7.78
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "47",
+      "carrefour": {
+        "nome": "Queijo Parmesão Ralado Quatá Pacote 50g",
+        "preco": 4.99,
+        "preco_por_kg": 99.8
+      },
+      "giga": {
+        "nome": "Queijo Ralado Pamfis Parmesão 40g",
+        "preco": 3.69,
+        "preco_por_kg": 3.69
+      },
+      "covabra": {
+        "nome": "Queijo Mussarela Porto Alegre Ralado 402g",
+        "preco": 21.66,
+        "preco_por_kg": 53.88
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Queijo Mussarela Ralada Soberano quilo",
+        "preco": 4.31,
+        "preco_por_kg": 4.31
+      },
+      "tenda": {
+        "nome": "Fettuccine Ao Molho Bolonhesa Com Queijo Parmesão Ralado Perdigão Meu Menu Pacote 300G",
+        "preco": 9.5,
+        "preco_por_kg": 31.67
       },
       "enxuto": {
         "nome": "Queijo Parmesão Vale Canastra Ralado",
         "preco": 7.9,
         "preco_por_kg": 7.9
       },
-      "mais_barato": "Enxuto"
+      "mais_barato": "Giga"
     },
     {
       "id": "48",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Tomate Pelado Carrefour Original 400g",
+        "preco": 8.99,
+        "preco_por_kg": 22.47
       },
       "giga": {
-        "nome": "Tomate Extra Seleção Giga",
-        "preco": 1,
-        "preco_por_kg": 1
+        "nome": "Tomate Pelado Sacciali Lata 400G",
+        "preco": 6.5,
+        "preco_por_kg": 6.5
       },
       "covabra": {
         "nome": "Tomate Pelado Sacciali Lata 240g",
-        "preco": 6.99,
-        "preco_por_kg": 29.13
+        "preco": 5.69,
+        "preco_por_kg": 23.71
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1209,38 +1716,77 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Tomate Pelado Arcobello 2,5kg",
-        "preco": 45.8,
-        "preco_por_kg": 18.32
+        "nome": "Tomate sem Pele La Campagnola Inteiro 400g",
+        "preco": 5.99,
+        "preco_por_kg": 14.97
       },
       "tenda": {
         "nome": "Tomate Pelado Inteiro Sacciali 400g",
-        "preco": 6.29,
-        "preco_por_kg": 15.72
+        "preco": 4.49,
+        "preco_por_kg": 11.22
       },
       "enxuto": {
-        "nome": "Tomate Pelado Olé Inteiro Lata 240g",
-        "preco": 5.99,
-        "preco_por_kg": 24.96
+        "nome": "Tomate Pelado Sacciali Inteiro Lata 400g",
+        "preco": 6.59,
+        "preco_por_kg": 16.47
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "49",
+      "carrefour": {
+        "nome": "Molho de Tomate Pomodoro Tradicional Cica Sachê 300g",
+        "preco": 1.58,
+        "preco_por_kg": 5.27
+      },
+      "giga": {
+        "nome": "Molho De Tomate Tradicional Stella D'Oro 300g",
+        "preco": 1.74,
+        "preco_por_kg": 1.74
+      },
+      "covabra": {
+        "nome": "Molho Tomate Fugini Tradicional Sachê 300g",
+        "preco": 2.29,
+        "preco_por_kg": 7.63
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Molho de Tomate Predilecta Tradicional 300g",
+        "preco": 1.15,
+        "preco_por_kg": 3.83
+      },
+      "tenda": {
+        "nome": "Molho de Tomate Tradicional Select 1,7kg",
+        "preco": 9.9,
+        "preco_por_kg": 5.82
+      },
+      "enxuto": {
+        "nome": "Molho Tomate Quero Tradicional 240g",
+        "preco": 0.99,
+        "preco_por_kg": 4.13
       },
       "mais_barato": "Giga"
     },
     {
       "id": "50",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Azeite Terras de Camões Extra Virgem Frutado 500ml",
+        "preco": 22.8,
+        "preco_por_kg": 45.6
       },
       "giga": {
-        "nome": "Azeite De Oliva Clássico Gallo 250Ml",
-        "preco": 23.9,
-        "preco_por_kg": 23.9
+        "nome": "Azeite Dende Cepera 100Ml",
+        "preco": 8.99,
+        "preco_por_kg": 8.99
       },
       "covabra": {
         "nome": "Azeite Cocinero Extra Virgem Pet 500ml",
-        "preco": 29.99,
-        "preco_por_kg": 59.98
+        "preco": 22.99,
+        "preco_por_kg": 45.98
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1248,38 +1794,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Azeite de Oliva Oliveira da Serra Extra Virgem 500ml",
-        "preco": 21.9,
-        "preco_por_kg": 43.8
+        "nome": "Azeite de Oliva Gallo 500ml",
+        "preco": 20.9,
+        "preco_por_kg": 41.8
       },
       "tenda": {
-        "nome": "Galheteiro Azeite e Vinagre 500ml Ingá",
-        "preco": 18.9,
-        "preco_por_kg": 37.8
+        "nome": "Azeite de Oliva Extra Virgem Select 2,01L",
+        "preco": 98.9,
+        "preco_por_kg": 49.2
       },
       "enxuto": {
-        "nome": "Pão De Forma Panco Artesanale Alecrim E Azeite 350g",
-        "preco": 11.19,
-        "preco_por_kg": 31.97
+        "nome": "Azeite Oliveira Da Serra Extra Virgem 500ml",
+        "preco": 31.9,
+        "preco_por_kg": 63.8
       },
       "mais_barato": "Giga"
     },
     {
       "id": "51",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Azeitonas Verdes sem Caroço Carrefour 120g",
+        "preco": 7.09,
+        "preco_por_kg": 59.08
       },
       "giga": {
-        "nome": "Azeitona Verde Fatiada",
-        "preco": 49.95,
-        "preco_por_kg": 49.95
+        "nome": "Azeitona Grande Verde Sem Caroço Temperada Atlas",
+        "preco": 0.46,
+        "preco_por_kg": 0.46
       },
       "covabra": {
         "nome": "Azeitona Vale Fértil Verde sem Caroço Doypack 120g",
-        "preco": 6.49,
-        "preco_por_kg": 54.08
+        "preco": 4.99,
+        "preco_por_kg": 41.58
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1287,38 +1833,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Azeitona Verde Rivoli Sem Caroço 1,010kg",
-        "preco": 33,
-        "preco_por_kg": 32.67
+        "nome": "Azeitona Verde Campo Belo Sem caroço 150g",
+        "preco": 3.99,
+        "preco_por_kg": 26.6
       },
       "tenda": {
         "nome": "Azeitona Verde sem Caroço Campo Belo 2kg",
-        "preco": 48.9,
-        "preco_por_kg": 24.45
+        "preco": 66.9,
+        "preco_por_kg": 33.45
       },
       "enxuto": {
         "nome": "Azeitona Verde Diza Gordal Sem Caroço Premium Vidro 500g",
-        "preco": 32.99,
-        "preco_por_kg": 65.98
+        "preco": 38.99,
+        "preco_por_kg": 77.98
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Giga"
     },
     {
-      "id": "61",
+      "id": "52",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Molho Shoyu Cepêra 1,01Kg",
+        "preco": 15.99,
+        "preco_por_kg": 15.83
       },
       "giga": {
-        "nome": "Açúcar Cristal Extra Fino Pateko Pacote 1kg",
-        "preco": 3.89,
-        "preco_por_kg": 3.89
+        "nome": "Molho Shoyu Kisabor 150Ml",
+        "preco": 3.59,
+        "preco_por_kg": 3.59
       },
       "covabra": {
-        "nome": "Açúcar Caravelas Natural Demerara 1kg",
-        "preco": 5.69,
-        "preco_por_kg": 5.69
+        "nome": "Molho Shoyu Karui Tradicional 1,01l",
+        "preco": 29.19,
+        "preco_por_kg": 28.9
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1326,38 +1872,389 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Açúcar Demerara Santa Isabel 1kg",
-        "preco": 3.49,
-        "preco_por_kg": 3.49
+        "nome": "Molho Shoyu Campo Belo 1,01L",
+        "preco": 6.99,
+        "preco_por_kg": 6.92
       },
       "tenda": {
-        "nome": "Açúcar Demerara Select 1kg",
-        "preco": 4.69,
-        "preco_por_kg": 4.69
+        "nome": "Molho Shoyu Portuense 5L",
+        "preco": 43.9,
+        "preco_por_kg": 8.78
       },
       "enxuto": {
+        "nome": "Molho Shoyu Kirin Tradicional 900ml",
+        "preco": 17.99,
+        "preco_por_kg": 19.99
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "53",
+      "carrefour": {
+        "nome": "Tempero Tradicional Ajinomoto 500g",
+        "preco": 43.38,
+        "preco_por_kg": 86.76
+      },
+      "giga": {
+        "nome": "Caldo Em Pó Costela Sazón Ajinomoto 32,5g",
+        "preco": 2.7,
+        "preco_por_kg": 2.7
+      },
+      "covabra": {
+        "nome": "Gyoza Ajinomoto Porco 600g",
+        "preco": 58.9,
+        "preco_por_kg": 98.17
+      },
+      "paguemenos": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Extrato de Tomate Ajinomoto 2kg",
+        "preco": 27.9,
+        "preco_por_kg": 13.95
+      },
+      "tenda": {
+        "nome": "Tempero Receita de Casa Ajinomoto 450g",
+        "preco": 13.89,
+        "preco_por_kg": 30.87
+      },
+      "enxuto": {
+        "nome": "Tempero Receita de Casa Ajinomoto 450G",
+        "preco": 17.59,
+        "preco_por_kg": 39.09
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "54",
+      "carrefour": {
+        "nome": "Farofa de Mandioca Temperada Kodilar 500g",
+        "preco": 8.39,
+        "preco_por_kg": 16.78
+      },
+      "giga": {
+        "nome": "Farofa Temperada Tradicional Da Terrinha Pacote 300g",
+        "preco": 7.49,
+        "preco_por_kg": 7.49
+      },
+      "covabra": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Farinha de Mandioca Yoki Temperada 800g",
+        "preco": 6.98,
+        "preco_por_kg": 8.72
+      },
+      "tenda": {
+        "nome": "Farofa de Mandioca Temperada Pronta Kisabor 400g",
+        "preco": 6.19,
+        "preco_por_kg": 15.47
+      },
+      "enxuto": {
+        "nome": "Farofa De Milho Yoki Temperada 400g",
+        "preco": 9.99,
+        "preco_por_kg": 24.97
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "55",
+      "carrefour": {
+        "nome": "Amido de Milho Confiare 200g",
+        "preco": 4.89,
+        "preco_por_kg": 24.45
+      },
+      "giga": {
+        "nome": "AMIDO DE MILHO APTI 200G",
+        "preco": 3.29,
+        "preco_por_kg": 3.29
+      },
+      "covabra": {
+        "nome": "Creme de Tratamento Skala Amido de Milho 1kg",
+        "preco": 15.49,
+        "preco_por_kg": 15.49
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Flocão de Milho Vitamilho 500g",
+        "preco": 2.29,
+        "preco_por_kg": 4.58
+      },
+      "tenda": {
+        "nome": "Creme para Tratamento 2 em 1 Amido de Milho Skala 1Kg",
+        "preco": 10.19,
+        "preco_por_kg": 10.19
+      },
+      "enxuto": {
+        "nome": "Amido De Milho Kimimo 500g",
+        "preco": 14.99,
+        "preco_por_kg": 29.98
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "56",
+      "carrefour": {
+        "nome": "Óleo de Soja Confiare 900ml",
+        "preco": 7.09,
+        "preco_por_kg": 7.88
+      },
+      "giga": {
+        "nome": "Óleo De Soja Liza 900 Ml",
+        "preco": 7.59,
+        "preco_por_kg": 7.59
+      },
+      "covabra": {
+        "nome": "Óleo de Soja Soya 900ml",
+        "preco": 8.98,
+        "preco_por_kg": 9.98
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Óleo de Soja Liza 900ml",
+        "preco": 6.89,
+        "preco_por_kg": 7.66
+      },
+      "tenda": {
+        "nome": "Óleo de Soja Coamo 900ml",
+        "preco": 7.59,
+        "preco_por_kg": 8.43
+      },
+      "enxuto": {
+        "nome": "Oleo Soja Vitaliv",
+        "preco": 5.99,
+        "preco_por_kg": 5.99
+      },
+      "mais_barato": "Enxuto"
+    },
+    {
+      "id": "57",
+      "carrefour": {
+        "nome": "Vinagre de Álcool Toscano 750ml",
+        "preco": 2.48,
+        "preco_por_kg": 3.31
+      },
+      "giga": {
+        "nome": "Vinagre De Álcool Palladio Embalagem 750Ml",
+        "preco": 2.09,
+        "preco_por_kg": 2.09
+      },
+      "covabra": {
+        "nome": "Vinagre Almaromi de Alcool 680ml",
+        "preco": 2.49,
+        "preco_por_kg": 3.66
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Vinagre de Álcool Vitalia 750ml",
+        "preco": 1.35,
+        "preco_por_kg": 1.8
+      },
+      "tenda": {
+        "nome": "Vinagre de Álcool Neval 750ml",
+        "preco": 1.79,
+        "preco_por_kg": 2.39
+      },
+      "enxuto": {
+        "nome": "Vinagre Vitalia Alcool Colorido 4% 750ml",
+        "preco": 3.29,
+        "preco_por_kg": 4.39
       },
       "mais_barato": "Atacadão"
     },
     {
-      "id": "62",
+      "id": "58",
       "carrefour": {
+        "nome": "Milho Verde Ferrara 800g",
+        "preco": 9.89,
+        "preco_por_kg": 12.36
+      },
+      "giga": {
+        "nome": "Sachê Milho Verde Fugini 170G",
+        "preco": 3.39,
+        "preco_por_kg": 3.39
+      },
+      "covabra": {
+        "nome": "Milho Verde + Fit 700g",
+        "preco": 5.99,
+        "preco_por_kg": 8.56
+      },
+      "paguemenos": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
       },
+      "atacadao": {
+        "nome": "Milho Verde Bandeja",
+        "preco": 3.33,
+        "preco_por_kg": 3.33
+      },
+      "tenda": {
+        "nome": "Milho Verde 300g",
+        "preco": 1.38,
+        "preco_por_kg": 4.6
+      },
+      "enxuto": {
+        "nome": "Milho Verde Fugini Sc 170g",
+        "preco": 3.99,
+        "preco_por_kg": 23.47
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "59",
+      "carrefour": {
+        "nome": "Seleta de Legumes Bulnez Lata 170g",
+        "preco": 3.69,
+        "preco_por_kg": 21.71
+      },
       "giga": {
-        "nome": "Açúcar Cristal Extra Fino Pateko Pacote 1kg",
-        "preco": 3.89,
-        "preco_por_kg": 3.89
+        "nome": "Seleta De Legumes Em Conserva Salsaretti Lata 170g",
+        "preco": 3.99,
+        "preco_por_kg": 3.99
       },
       "covabra": {
-        "nome": "Açúcar União Mascavo 1kg",
-        "preco": 27.99,
-        "preco_por_kg": 27.99
+        "nome": "Seleta Legumes Quero 170 g",
+        "preco": 6.39,
+        "preco_por_kg": 37.59
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Seleta de Legumes Predilecta 1,5kg",
+        "preco": 25.9,
+        "preco_por_kg": 17.27
+      },
+      "tenda": {
+        "nome": "Seleta de Legumes Congelados De Marchi 1,02kg",
+        "preco": 14.89,
+        "preco_por_kg": 14.6
+      },
+      "enxuto": {
+        "nome": "Seleta Legumes Quero Lata 170g",
+        "preco": 6.39,
+        "preco_por_kg": 37.59
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "60",
+      "carrefour": {
+        "nome": "Sardinha Óleo Coqueiro 125g",
+        "preco": 7.59,
+        "preco_por_kg": 60.72
+      },
+      "giga": {
+        "nome": "Sardinha Em Óleo Gomes Da Costa Lata 75G",
+        "preco": 6.29,
+        "preco_por_kg": 6.29
+      },
+      "covabra": {
+        "nome": "Sardinha Coqueiro em Óleo 125g",
+        "preco": 6.15,
+        "preco_por_kg": 49.2
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Sardinha Coqueiro Óleo 125g",
+        "preco": 5.19,
+        "preco_por_kg": 41.52
+      },
+      "tenda": {
+        "nome": "Sardinha Ralada em Óleo 88 110g",
+        "preco": 4.29,
+        "preco_por_kg": 39
+      },
+      "enxuto": {
+        "nome": "Sardinha Robinson Crusoe Em Oleo 125g",
+        "preco": 6.99,
+        "preco_por_kg": 55.92
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "61",
+      "carrefour": {
+        "nome": "Açúcar Demerara Orgânico La Terre 1Kg",
+        "preco": 8.09,
+        "preco_por_kg": 8.09
+      },
+      "giga": {
+        "nome": "Açucar Refinado Cuisine&Co Pacote 1kg",
+        "preco": 3.25,
+        "preco_por_kg": 3.25
+      },
+      "covabra": {
+        "nome": "Açúcar União Demerara 1kg",
+        "preco": 5.89,
+        "preco_por_kg": 5.89
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Açúcar Orgânico Native Demerara 1kg",
+        "preco": 4.99,
+        "preco_por_kg": 4.99
+      },
+      "tenda": {
+        "nome": "Açúcar Demerara Select 1kg",
+        "preco": 3.99,
+        "preco_por_kg": 3.99
+      },
+      "enxuto": {
+        "nome": "Acucar Demerara Caravelas Pacote 1kg",
+        "preco": 5.69,
+        "preco_por_kg": 5.69
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "62",
+      "carrefour": {
+        "nome": "Açúcar Mascavo DaColônia 500g",
+        "preco": 5.29,
+        "preco_por_kg": 10.58
+      },
+      "giga": {
+        "nome": "Açúcar Mascavo Dacolônia 500g",
+        "preco": 7.36,
+        "preco_por_kg": 7.36
+      },
+      "covabra": {
+        "nome": "Açúcar Vitao Mascavo 500g",
+        "preco": 12.9,
+        "preco_por_kg": 25.8
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1371,32 +2268,32 @@
       },
       "tenda": {
         "nome": "Açúcar Mascavo Select 1kg",
-        "preco": 6.49,
-        "preco_por_kg": 6.49
+        "preco": 6.99,
+        "preco_por_kg": 6.99
       },
       "enxuto": {
         "nome": "Acucar Mascavo Granelli 1kg",
         "preco": 14.99,
         "preco_por_kg": 14.99
       },
-      "mais_barato": "Giga"
+      "mais_barato": "Tenda"
     },
     {
-      "id": "67",
+      "id": "63",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Sal Refinado Globo 1 kg",
+        "preco": 2.19,
+        "preco_por_kg": 2.19
       },
       "giga": {
-        "nome": "Mostarda Amarela Cepêra 3,3Kg",
-        "preco": 39.4,
-        "preco_por_kg": 39.4
+        "nome": "Sal Refinado Lebre 1Kg",
+        "preco": 2.45,
+        "preco_por_kg": 2.45
       },
       "covabra": {
-        "nome": "Mostarda Mais Verdes",
-        "preco": 6.99,
-        "preco_por_kg": 6.99
+        "nome": "Sal Lebre Refinado 1kg",
+        "preco": 3.49,
+        "preco_por_kg": 3.49
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1404,9 +2301,165 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Molho Mostarda Ekma 950g",
-        "preco": 6.99,
-        "preco_por_kg": 7.36
+        "nome": "Sal Lebre Refinado 1kg",
+        "preco": 1.99,
+        "preco_por_kg": 1.99
+      },
+      "tenda": {
+        "nome": "Sal Marinho Marfim 1kg",
+        "preco": 2.09,
+        "preco_por_kg": 2.09
+      },
+      "enxuto": {
+        "nome": "Sal Refinado Lebre 1kg",
+        "preco": 3.19,
+        "preco_por_kg": 3.19
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "64",
+      "carrefour": {
+        "nome": "Suco Concentrado de Caju Da Fruta 1 Litro",
+        "preco": 9.79,
+        "preco_por_kg": 9.79
+      },
+      "giga": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "covabra": {
+        "nome": "Suco Maguary Concentrado Caju 500ml",
+        "preco": 4.29,
+        "preco_por_kg": 8.58
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Suco Concentrado Maguary Caju 1L",
+        "preco": 7.89,
+        "preco_por_kg": 7.89
+      },
+      "tenda": {
+        "nome": "Suco Concentrado de Caju Maguary 500ml",
+        "preco": 3.99,
+        "preco_por_kg": 7.98
+      },
+      "enxuto": {
+        "nome": "Suco Maguary Concentrado Caju 500ml",
+        "preco": 4.99,
+        "preco_por_kg": 9.98
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "65",
+      "carrefour": {
+        "nome": "Ketchup Tradicional Cepêra 1,01 kg",
+        "preco": 7.98,
+        "preco_por_kg": 7.9
+      },
+      "giga": {
+        "nome": "Ketchup Tradicional Fugini 180g",
+        "preco": 2.6,
+        "preco_por_kg": 2.6
+      },
+      "covabra": {
+        "nome": "Ketchup Hemmer Tradicional 750g",
+        "preco": 9.99,
+        "preco_por_kg": 13.32
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Ketchup Campo Belo 3,05kg",
+        "preco": 9.9,
+        "preco_por_kg": 3.25
+      },
+      "tenda": {
+        "nome": "Ketchup Tradicional Ekma 3,3Kg",
+        "preco": 22.9,
+        "preco_por_kg": 6.94
+      },
+      "enxuto": {
+        "nome": "Ketchup Heinz Picles",
+        "preco": 18.79,
+        "preco_por_kg": 18.79
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "66",
+      "carrefour": {
+        "nome": "Maionese Arisco Tradicional 500g",
+        "preco": 7.19,
+        "preco_por_kg": 14.38
+      },
+      "giga": {
+        "nome": "Maionese Fugini Original Com Bico Sache 180g",
+        "preco": 2.7,
+        "preco_por_kg": 2.7
+      },
+      "covabra": {
+        "nome": "Maionese Liza Tradicional 250g",
+        "preco": 2.99,
+        "preco_por_kg": 11.96
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Maionese Vigor 500g",
+        "preco": 3.99,
+        "preco_por_kg": 7.98
+      },
+      "tenda": {
+        "nome": "Maionese Mariana Balde 3kg",
+        "preco": 29.9,
+        "preco_por_kg": 9.97
+      },
+      "enxuto": {
+        "nome": "Maionese Quero Tradicional 495g",
+        "preco": 8.29,
+        "preco_por_kg": 16.75
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "67",
+      "carrefour": {
+        "nome": "Mostarda Amarela Cepêra Garrafa 1,01 kg",
+        "preco": 9.99,
+        "preco_por_kg": 9.89
+      },
+      "giga": {
+        "nome": "Mostarda Original Fugini 180G",
+        "preco": 3.79,
+        "preco_por_kg": 3.79
+      },
+      "covabra": {
+        "nome": "Mostarda Hemmer Amarela 700g",
+        "preco": 16.79,
+        "preco_por_kg": 23.99
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Mostarda Campo Belo 3,05kg",
+        "preco": 9.9,
+        "preco_por_kg": 3.25
       },
       "tenda": {
         "nome": "Mostarda Campo Belo 3,05kg",
@@ -1418,24 +2471,24 @@
         "preco": 15.99,
         "preco_por_kg": 15.83
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Atacadão"
     },
     {
       "id": "68",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Leite Condensado Semi Desnatado Campos Jordão Caixa 395g",
+        "preco": 5.98,
+        "preco_por_kg": 15.14
       },
       "giga": {
-        "nome": "Leite De Coco Sabor Nordeste 200Ml",
-        "preco": 4.99,
-        "preco_por_kg": 4.99
+        "nome": "Iogurte Sabor Morango Com Leite Condensado Frutap 160g",
+        "preco": 2.59,
+        "preco_por_kg": 2.59
       },
       "covabra": {
-        "nome": "Leite Condensado Piracanjuba Semidesnatado 395g",
-        "preco": 7.69,
-        "preco_por_kg": 19.47
+        "nome": "Leite Condensado Italac Semidesnatado TP 395g",
+        "preco": 7.79,
+        "preco_por_kg": 19.72
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1444,37 +2497,349 @@
       },
       "atacadao": {
         "nome": "Leite Condensado Marajoara Semidesnatado 395g",
-        "preco": 4.79,
-        "preco_por_kg": 12.13
+        "preco": 4.99,
+        "preco_por_kg": 12.63
       },
       "tenda": {
-        "nome": "Leite Condensado Semidesnatado Campos do Jordão 395g",
-        "preco": 3.59,
-        "preco_por_kg": 9.09
+        "nome": "Iogurte Sabor Morango com Leite Condensado Frutap 1,25kg",
+        "preco": 13.99,
+        "preco_por_kg": 11.19
       },
       "enxuto": {
         "nome": "Leite Condensado Piracanjuba Tp 395g",
-        "preco": 7.39,
-        "preco_por_kg": 18.71
+        "preco": 6.99,
+        "preco_por_kg": 17.7
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "69",
+      "carrefour": {
+        "nome": "Creme de Leite Carrefour 200g",
+        "preco": 2.99,
+        "preco_por_kg": 14.95
+      },
+      "giga": {
+        "nome": "Creme De Leite Pasteurizado Verde Campo 500G",
+        "preco": 26.9,
+        "preco_por_kg": 26.9
+      },
+      "covabra": {
+        "nome": "Creme de Leite Shefa 200g",
+        "preco": 3.99,
+        "preco_por_kg": 19.95
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Creme de Leite Damare Leve 200g",
+        "preco": 2.99,
+        "preco_por_kg": 14.95
+      },
+      "tenda": {
+        "nome": "Mistura Láctea Creme de Leite Daus 200g",
+        "preco": 1.89,
+        "preco_por_kg": 9.45
+      },
+      "enxuto": {
+        "nome": "Creme De Leite Itambe Levissimo Tp 200g",
+        "preco": 3.69,
+        "preco_por_kg": 18.45
+      },
+      "mais_barato": "Tenda"
+    },
+    {
+      "id": "70",
+      "carrefour": {
+        "nome": "Café em Cápsula Nescafé Dolce Gusto Mochaccino Avelã 10 Cápsulas",
+        "preco": 27.99,
+        "preco_por_kg": 27.99
+      },
+      "giga": {
+        "nome": "Capsula De Café Espresso Ameno 3 Corações Com 10Un",
+        "preco": 22.79,
+        "preco_por_kg": 22.79
+      },
+      "covabra": {
+        "nome": "Capsula de Café Espresso Atento 3 Corações 10 unid",
+        "preco": 11.99,
+        "preco_por_kg": 11.99
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Café em Cápsulas Dolce Gusto Mochaccino Canela 172g",
+        "preco": 15.99,
+        "preco_por_kg": 92.97
+      },
+      "tenda": {
+        "nome": "Café em Cápsula NESCAFÉ DOLCE GUSTO Café Au Lait 10 Cápsulas",
+        "preco": 18.39,
+        "preco_por_kg": 18.39
+      },
+      "enxuto": {
+        "nome": "Capsula Cafe Pilao Espresso 12und 52g",
+        "preco": 14.99,
+        "preco_por_kg": 1.25
+      },
+      "mais_barato": "Enxuto"
+    },
+    {
+      "id": "71",
+      "carrefour": {
+        "nome": "Café Torrado e Moído Caboclo Tradicional Almofada 500 g",
+        "preco": 18.99,
+        "preco_por_kg": 37.98
+      },
+      "giga": {
+        "nome": "Café Solúvel Tradição Forte Nescafé 40g",
+        "preco": 8.89,
+        "preco_por_kg": 8.89
+      },
+      "covabra": {
+        "nome": "Café União Tradicional Pouch 500g",
+        "preco": 17.99,
+        "preco_por_kg": 35.98
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Café Bulnez Tradicional 500g",
+        "preco": 14.9,
+        "preco_por_kg": 29.8
+      },
+      "tenda": {
+        "nome": "Capsula de Café Filtrado Tradicional 3 Corações 10 unid",
+        "preco": 25.49,
+        "preco_por_kg": 25.49
+      },
+      "enxuto": {
+        "nome": "Cafe Moraes Tradicional Almofada 500g",
+        "preco": 17.98,
+        "preco_por_kg": 35.96
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "72",
+      "carrefour": {
+        "nome": "Chá de Camomila Leão Fuze - 15 Sachês",
+        "preco": 7.19,
+        "preco_por_kg": 7.19
+      },
+      "giga": {
+        "nome": "Chá Verde Zero Açúcar Turma Da Mônica Lichia Yaí 200Ml",
+        "preco": 3.49,
+        "preco_por_kg": 3.49
+      },
+      "covabra": {
+        "nome": "Chá Leão Ice Tea Zero Pessego Pet 1,5lt",
+        "preco": 7.79,
+        "preco_por_kg": 5.19
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Chá Lipton Ice Tea Pêssego 1,5L",
+        "preco": 6.49,
+        "preco_por_kg": 4.33
+      },
+      "tenda": {
+        "nome": "Chá Matte Natural Leão 450ml",
+        "preco": 3.99,
+        "preco_por_kg": 8.87
+      },
+      "enxuto": {
+        "nome": "Chá Leão Fuze Preto Natural 10 Unds. De 16g",
+        "preco": 6.99,
+        "preco_por_kg": 0.7
+      },
+      "mais_barato": "Enxuto"
+    },
+    {
+      "id": "73",
+      "carrefour": {
+        "nome": "Pipoca para Micro-Ondas Manteiga de Cinema Yoki Pacote 100g",
+        "preco": 4.59,
+        "preco_por_kg": 45.9
+      },
+      "giga": {
+        "nome": "Pipoca Doce Magitlec 40g",
+        "preco": 1.59,
+        "preco_por_kg": 1.59
+      },
+      "covabra": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Milho de Pipoca para Micro-ondas Yoki Manteiga Cinema 100g",
+        "preco": 2.99,
+        "preco_por_kg": 29.9
+      },
+      "tenda": {
+        "nome": "Kit de Pipoca para Micro-Ondas Yoki com Guaraná Antarctica 1,5L",
+        "preco": 9.59,
+        "preco_por_kg": 6.39
+      },
+      "enxuto": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "74",
+      "carrefour": {
+        "nome": "Macarrão Instantâneo a Base de Arroz Bifum Sabor Legumes 67g",
+        "preco": 5.98,
+        "preco_por_kg": 89.25
+      },
+      "giga": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "covabra": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "tenda": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "enxuto": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "mais_barato": "Carrefour"
+    },
+    {
+      "id": "75",
+      "carrefour": {
+        "nome": "Flocão de Milho Urbano Com 500g",
+        "preco": 3.29,
+        "preco_por_kg": 6.58
+      },
+      "giga": {
+        "nome": "Farinha De Milho Flocão Da Terrinha Pacote 400g",
+        "preco": 2.99,
+        "preco_por_kg": 2.99
+      },
+      "covabra": {
+        "nome": "Flocos de Milho Kisabor Flocão 500g",
+        "preco": 3.49,
+        "preco_por_kg": 6.98
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Flocão de Milho Dona Clara 500g",
+        "preco": 1.69,
+        "preco_por_kg": 3.38
+      },
+      "tenda": {
+        "nome": "Flocão de Milho Dona Clara 500g",
+        "preco": 2.19,
+        "preco_por_kg": 4.38
+      },
+      "enxuto": {
+        "nome": "Flocão Dona Clara 500g",
+        "preco": 2.99,
+        "preco_por_kg": 5.98
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "76",
+      "carrefour": {
+        "nome": "Pão de Forma Integral Wickbold 500g",
+        "preco": 6.89,
+        "preco_por_kg": 13.78
+      },
+      "giga": {
+        "nome": "Pão De Forma Tradicional Seven Boys 450g",
+        "preco": 4.99,
+        "preco_por_kg": 4.99
+      },
+      "covabra": {
+        "nome": "Pão de Forma Seven Boys Tradicional 450g",
+        "preco": 6.99,
+        "preco_por_kg": 15.53
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Pão de Forma Visconti Tradicional 400g",
+        "preco": 3.59,
+        "preco_por_kg": 8.97
+      },
+      "tenda": {
+        "nome": "Pão de Forma Tradicional Seven Boys 450g",
+        "preco": 4.79,
+        "preco_por_kg": 10.64
+      },
+      "enxuto": {
+        "nome": "Pao Seven Boys Forma Tradicional 430g",
+        "preco": 5.99,
+        "preco_por_kg": 13.93
       },
       "mais_barato": "Giga"
     },
     {
       "id": "77",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Tapioca Carrefour 500g",
+        "preco": 3.98,
+        "preco_por_kg": 7.96
       },
       "giga": {
-        "nome": "Massa Para Tapioca Terrinha 500G",
-        "preco": 7.3,
-        "preco_por_kg": 7.3
+        "nome": "Goma Mandioca Tapioca Campo Belo Embalagem 500g",
+        "preco": 4.89,
+        "preco_por_kg": 4.89
       },
       "covabra": {
         "nome": "Goma para Tapioca Akio 320g",
-        "preco": 2.49,
-        "preco_por_kg": 7.78
+        "preco": 1.99,
+        "preco_por_kg": 6.22
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1483,37 +2848,37 @@
       },
       "atacadao": {
         "nome": "Tapioca Oruam Hidratada 1kg",
-        "preco": 9.79,
-        "preco_por_kg": 9.79
+        "preco": 8.48,
+        "preco_por_kg": 8.48
       },
       "tenda": {
-        "nome": "Massa de Tapioca Beijubom 1kg",
-        "preco": 9.99,
-        "preco_por_kg": 9.99
+        "nome": "Massa de Tapioca Tradicional Select 1kg",
+        "preco": 10.9,
+        "preco_por_kg": 10.9
       },
       "enxuto": {
-        "nome": "Tapioca Enxuto Desde 1963 500g",
-        "preco": 3.99,
-        "preco_por_kg": 7.98
+        "nome": "Tapioca Akio 320g",
+        "preco": 2.99,
+        "preco_por_kg": 9.34
       },
       "mais_barato": "Giga"
     },
     {
       "id": "78",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Desinfetante Líquido Lysoform Original 2L",
+        "preco": 19.99,
+        "preco_por_kg": 9.99
       },
       "giga": {
-        "nome": "Desinfetante Uso Geral Original Lysoform 2L",
-        "preco": 26.65,
-        "preco_por_kg": 26.65
+        "nome": "Desinfetante Original Lysoform Frasco 500ml",
+        "preco": 10,
+        "preco_por_kg": 10
       },
       "covabra": {
         "nome": "Desinfetante Lysoform Original 2lt",
-        "preco": 23.9,
-        "preco_por_kg": 11.95
+        "preco": 19.9,
+        "preco_por_kg": 9.95
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1521,38 +2886,77 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Lysoclin Bruto 1L",
+        "preco": 8.9,
+        "preco_por_kg": 8.9
       },
       "tenda": {
-        "nome": "Desinfetante Bruto Original Lysoform 5L",
-        "preco": 51.9,
-        "preco_por_kg": 10.38
+        "nome": "Desinfetante Uso Geral Citrus Lysoform 2L",
+        "preco": 23.89,
+        "preco_por_kg": 11.95
       },
       "enxuto": {
         "nome": "Desinfetante Lysoform Suave 2l",
         "preco": 28.99,
         "preco_por_kg": 14.49
       },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "79",
+      "carrefour": {
+        "nome": "Álcool Liquido Com Bicarbonato Zulu 1l",
+        "preco": 9.89,
+        "preco_por_kg": 9.89
+      },
+      "giga": {
+        "nome": "Álcool Líquido Tradicional Com Bicarbonato Luar 1l",
+        "preco": 5.2,
+        "preco_por_kg": 5.2
+      },
+      "covabra": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Desinfetante Álcool Líquido Coperalcool 46°INPM 1L",
+        "preco": 10.9,
+        "preco_por_kg": 10.9
+      },
+      "tenda": {
+        "nome": "Álcool Líquido Select Bicarbonato - 1 Litro",
+        "preco": 4.89,
+        "preco_por_kg": 4.89
+      },
+      "enxuto": {
+        "nome": "Álcool Líquido Safra Bactericida 46.2° 1l Neutro",
+        "preco": 10.89,
+        "preco_por_kg": 10.89
+      },
       "mais_barato": "Tenda"
     },
     {
       "id": "80",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Limpador Multiuso Ypê Desengordurante 500ml",
+        "preco": 3.12,
+        "preco_por_kg": 6.24
       },
       "giga": {
         "nome": "Limpador Multiuso Clássico Ypê 500Ml",
-        "preco": 4.15,
-        "preco_por_kg": 4.15
+        "preco": 3.9,
+        "preco_por_kg": 3.9
       },
       "covabra": {
-        "nome": "Limpador Ypê Perfumado Cha Branco 2l",
-        "preco": 14.9,
-        "preco_por_kg": 7.45
+        "nome": "Limpador Casa & Limpeza Multiuso Perfumado Mistério Intenso 500ml",
+        "preco": 2.99,
+        "preco_por_kg": 5.98
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1561,32 +2965,32 @@
       },
       "atacadao": {
         "nome": "Limpador Multiuso Zulu Álcool+Bicarbonato 1L",
-        "preco": 5.99,
-        "preco_por_kg": 5.99
+        "preco": 3.99,
+        "preco_por_kg": 3.99
       },
       "tenda": {
-        "nome": "Limpador Perfumado Ypê Pro 7L",
-        "preco": 44.89404,
-        "preco_por_kg": 6.41
+        "nome": "Limpador UAU Multiuso Lavanda 500ml",
+        "preco": 3.39,
+        "preco_por_kg": 6.78
       },
       "enxuto": {
-        "nome": "Limpador Ypê Fácil Multiuso Com Álcool 500ml",
-        "preco": 4.99,
-        "preco_por_kg": 9.98
+        "nome": "Limpador Uau Perf.lv1lt/pg800ml Brisa Frescor",
+        "preco": 9.99,
+        "preco_por_kg": 9.99
       },
       "mais_barato": "Giga"
     },
     {
       "id": "81",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Removedor de Esmalte Seduction Zulu 500ml",
+        "preco": 15.99,
+        "preco_por_kg": 31.98
       },
       "giga": {
-        "nome": "Removedor De Esmaltes Zulu Embalagem 200Ml",
-        "preco": 10.35,
-        "preco_por_kg": 10.35
+        "nome": "Removedor De Esmalte Zulu Embalagem 90Ml",
+        "preco": 4.5,
+        "preco_por_kg": 4.5
       },
       "covabra": {
         "nome": "Removedor de Esmaltes Beira Alta 90ml",
@@ -1599,38 +3003,116 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Removedor de Esmalte Beira Alta 450ml",
-        "preco": 11.9,
-        "preco_por_kg": 26.44
+        "nome": "Removedor de Esmalte Beira Alta 90ml",
+        "preco": 2.19,
+        "preco_por_kg": 24.33
       },
       "tenda": {
         "nome": "Removedor de Esmalte Seduction Zulu 90ml",
-        "preco": 4.29,
-        "preco_por_kg": 47.67
+        "preco": 4.79,
+        "preco_por_kg": 53.22
       },
       "enxuto": {
-        "nome": "Esmalte Dailus Regular Cremoso Black Tie",
-        "preco": 10.99,
-        "preco_por_kg": 10.99
+        "nome": "Removedor Esmalte Acemar Sem Acetona Uva 90ml",
+        "preco": 6.99,
+        "preco_por_kg": 77.67
       },
       "mais_barato": "Giga"
     },
     {
-      "id": "84",
+      "id": "82",
       "carrefour": {
+        "nome": "Aromatizador Bom Ar Click Spray Refil Leve 3 Pague 2 Campos de Lavanda",
+        "preco": 39.09,
+        "preco_por_kg": 39.09
+      },
+      "giga": {
+        "nome": "Bom Ar Air Wick Aero 360Ml Lavanda 20% Desc.",
+        "preco": 22.1,
+        "preco_por_kg": 22.1
+      },
+      "covabra": {
+        "nome": "Refil Difusor Bom Ar Elétrico Algodão 30% Desconto no Segundo Refil un",
+        "preco": 49.09,
+        "preco_por_kg": 49.09
+      },
+      "paguemenos": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
       },
+      "atacadao": {
+        "nome": "Desodorizador Aerossol Bom Ar Lavanda 432ml",
+        "preco": 17.9,
+        "preco_por_kg": 41.44
+      },
+      "tenda": {
+        "nome": "Aromatizador Bom Ar Click Spray Refil Leve 3 Pague 2 Flor de Algodão",
+        "preco": 30.592294,
+        "preco_por_kg": 30.59
+      },
+      "enxuto": {
+        "nome": "Desinfetante Lysorform Bruto Bom Bril 500ml",
+        "preco": 11.99,
+        "preco_por_kg": 23.98
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "83",
+      "carrefour": {
+        "nome": "Lâmpada LED Bulbo 4,8 W Branca Bivolt E27 Galaxy LED A60",
+        "preco": 8.99,
+        "preco_por_kg": 332.96
+      },
       "giga": {
-        "nome": "Saco Para Lixo Super Econômico Embalixo Com 25 Unidades 100L",
-        "preco": 12.1,
-        "preco_por_kg": 12.1
+        "nome": "Lâmpada Led 6W 6,5K Bivolt Branca Kian",
+        "preco": 4.1,
+        "preco_por_kg": 4.1
+      },
+      "covabra": {
+        "nome": "Lâmpada Kian Led Bolinha Azul 1-3 Bivolt un",
+        "preco": 4.99,
+        "preco_por_kg": 4.99
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Lâmpada Ledvance 9W Bivolt un",
+        "preco": 1.79,
+        "preco_por_kg": 1.79
+      },
+      "tenda": {
+        "nome": "Lâmpada Led 12W 6.5K Kian Bivolt",
+        "preco": 6.59,
+        "preco_por_kg": 6.59
+      },
+      "enxuto": {
+        "nome": "Lampada Ourolux Superled 9w Bivolt Und",
+        "preco": 6.99,
+        "preco_por_kg": 6.99
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "84",
+      "carrefour": {
+        "nome": "Saco de Lixo Bulnez Super Econômico Preto 100L 10 Unidades",
+        "preco": 7.99,
+        "preco_por_kg": 0.08
+      },
+      "giga": {
+        "nome": "Saco Plástico Freezer E Microondas 20X33Cm 2L Pratsy Bag Rolo 50 Un",
+        "preco": 6.25,
+        "preco_por_kg": 6.25
       },
       "covabra": {
         "nome": "Saco Plástico Saron para Lixo 100l 5Unidades",
-        "preco": 4.99,
-        "preco_por_kg": 0.05
+        "preco": 7.79,
+        "preco_por_kg": 0.08
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1643,33 +3125,33 @@
         "preco_por_kg": 0.08
       },
       "tenda": {
-        "nome": "Saco Lixo Econômico Rolo Azul Embalixo 100L 25un.",
-        "preco": 2.07,
-        "preco_por_kg": 0.02
+        "nome": "Saco Lixo Reforçado Fecha Fácil Rolo Azul Embalixo 100L 15un.",
+        "preco": 16.5,
+        "preco_por_kg": 0.17
       },
       "enxuto": {
         "nome": "Saco Lixo Esfrelux 100l C/15und Emb Economica",
         "preco": 16.99,
         "preco_por_kg": 0.17
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Carrefour"
     },
     {
       "id": "85",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Saco de Lixo Bulnez Super Econômico Preto 50L 20 Unidades",
+        "preco": 5.99,
+        "preco_por_kg": 0.12
       },
       "giga": {
-        "nome": "Saco Para Lixo Super Econômico Embalixo Com 25 Unidades 100L",
-        "preco": 12.1,
-        "preco_por_kg": 12.1
+        "nome": "Saco Plástico Freezer E Microondas 20X33Cm 2L Pratsy Bag Rolo 50 Un",
+        "preco": 6.25,
+        "preco_por_kg": 6.25
       },
       "covabra": {
         "nome": "Saco Plástico Saron para Lixo 50l 10Unidades",
-        "preco": 4.99,
-        "preco_por_kg": 0.1
+        "preco": 7.79,
+        "preco_por_kg": 0.16
       },
       "paguemenos": {
         "nome": "N/A",
@@ -1691,19 +3173,19 @@
         "preco": 15.99,
         "preco_por_kg": 0.32
       },
-      "mais_barato": "Covabra"
+      "mais_barato": "Carrefour"
     },
     {
       "id": "86",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Água Sanitária Carrefour 2 Litros",
+        "preco": 3.69,
+        "preco_por_kg": 1.84
       },
       "giga": {
-        "nome": "Água Sanitária Sanol 2Lt",
-        "preco": 14.3,
-        "preco_por_kg": 14.3
+        "nome": "AGUA SANITARIA SUPREMA 1L",
+        "preco": 2.9,
+        "preco_por_kg": 2.9
       },
       "covabra": {
         "nome": "Água Sanitária Triex 5l",
@@ -1716,1949 +3198,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Água Sanitária Suprema 5L",
-        "preco": 9.95,
-        "preco_por_kg": 1.99
+        "nome": "Água Sanitária Tay 5L",
+        "preco": 7.89,
+        "preco_por_kg": 1.58
       },
       "tenda": {
-        "nome": "Água Sanitária Branca Triex 5L",
-        "preco": 10.79,
-        "preco_por_kg": 2.16
+        "nome": "Água Sanitária Branca Triex 2L",
+        "preco": 3.99,
+        "preco_por_kg": 2
       },
       "enxuto": {
         "nome": "Água Sanitária Sanol 5l",
-        "preco": 13.99,
-        "preco_por_kg": 2.8
+        "preco": 15.2,
+        "preco_por_kg": 3.04
       },
       "mais_barato": "Atacadão"
-    },
-    {
-      "id": "89",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Detergente Para Lava Louças Em Pó Finish 1Kg",
-        "preco": 59.75,
-        "preco_por_kg": 59.75
-      },
-      "covabra": {
-        "nome": "Detergente em pó para Máquina de Lavar Louças Ypê 1kg",
-        "preco": 39.9,
-        "preco_por_kg": 39.9
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Detergente Líquido Ypê PRO Neutro 7L",
-        "preco": 25.9,
-        "preco_por_kg": 3.7
-      },
-      "tenda": {
-        "nome": "Detergente Líquido Neutro Suprema 5L",
-        "preco": 15.9,
-        "preco_por_kg": 3.18
-      },
-      "enxuto": {
-        "nome": "Detergente Sanitário Em Pedra Lavanda Pato Grátis 25% De Desconto",
-        "preco": 3.99,
-        "preco_por_kg": 3.99
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "90",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Limpador Multiuso Clássico Ypê 500Ml",
-        "preco": 4.15,
-        "preco_por_kg": 4.15
-      },
-      "covabra": {
-        "nome": "Limpador Multiuso Ypê Desengordurante 500ml",
-        "preco": 3.9,
-        "preco_por_kg": 7.8
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Limpador Multiuso Ypê Desengordurante 500ml",
-        "preco": 3.08,
-        "preco_por_kg": 6.16
-      },
-      "tenda": {
-        "nome": "Limpador Multiuso Perfumes Rosas & Sedução Uau 500ml",
-        "preco": 4,
-        "preco_por_kg": 8
-      },
-      "enxuto": {
-        "nome": "Limpador Ype Multiuso 2 Em 1 Premium Clareante 500ml",
-        "preco": 4.59,
-        "preco_por_kg": 9.18
-      },
-      "mais_barato": "Giga"
-    },
-    {
-      "id": "91",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Limpador Multiuso Clássico Ypê 500Ml",
-        "preco": 4.15,
-        "preco_por_kg": 4.15
-      },
-      "covabra": {
-        "nome": "Limpador Veja Limpeza Pesada com Cloro 2em1 Lv+ Pg- 1l",
-        "preco": 19.59,
-        "preco_por_kg": 19.59
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Limpador Desinfetante Qboa Cloro Gel 1L",
-        "preco": 9.9,
-        "preco_por_kg": 9.9
-      },
-      "tenda": {
-        "nome": "Limpador Tira Limo com Cloro Ativo Azulim 500ml",
-        "preco": 3.8,
-        "preco_por_kg": 7.6
-      },
-      "enxuto": {
-        "nome": "Limpador Veja Limpeza Pesada Cloro 1l Com 20% Desconto",
-        "preco": 19.59,
-        "preco_por_kg": 19.59
-      },
-      "mais_barato": "Giga"
-    },
-    {
-      "id": "92",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Desinfetante Uso Geral Original Lysoform 2L",
-        "preco": 26.65,
-        "preco_por_kg": 26.65
-      },
-      "covabra": {
-        "nome": "Desinfetante Lysoform Original 2lt",
-        "preco": 23.9,
-        "preco_por_kg": 11.95
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Desinfetante Urca Lavanda 5L",
-        "preco": 12.4,
-        "preco_por_kg": 2.48
-      },
-      "tenda": {
-        "nome": "Desinfetante Lavanda Suprema 5L",
-        "preco": 9.49,
-        "preco_por_kg": 1.9
-      },
-      "enxuto": {
-        "nome": "Desinfetante Candura 5l Eucalipto",
-        "preco": 14.89,
-        "preco_por_kg": 2.98
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "96",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Papel Toalha Quick Big 360 Folhas",
-        "preco": 15.9,
-        "preco_por_kg": 15.9
-      },
-      "covabra": {
-        "nome": "Papel Higiênico Duetto Folha Dupla Neutro com 4 Rolos 30m",
-        "preco": 8.9,
-        "preco_por_kg": 8.9
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Papel Higiênico Personal Vip Folha Dupla - 30m 4 rolos",
-        "preco": 7.23,
-        "preco_por_kg": 7.23
-      },
-      "tenda": {
-        "nome": "Papel Higiênico Folha Simples Sublime 30m Leve 12 Pague 11",
-        "preco": 10.9,
-        "preco_por_kg": 10.9
-      },
-      "enxuto": {
-        "nome": "Papel Higiênico Paloma Folha Simples Neutro 30mt Com 8und",
-        "preco": 8.99,
-        "preco_por_kg": 1.12
-      },
-      "mais_barato": "Enxuto"
-    },
-    {
-      "id": "97",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Detergente Sanitario Gel Adesivo Marine Pato 3 Unidades 38G",
-        "preco": 37.8,
-        "preco_por_kg": 37.8
-      },
-      "covabra": {
-        "nome": "Detergente Sanitário Pato Pastilha Adesivo Edição Limitada Fruturistico 3un",
-        "preco": 11.99,
-        "preco_por_kg": 11.99
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Detergente Sanitário Pastilha Adesiva Fresh Pato 3 Un Oferta Especial",
-        "preco": 8.9,
-        "preco_por_kg": 8.9
-      },
-      "tenda": {
-        "nome": "Desodorizador Sanitário Pato Pastilha Adesiva Floral 3UN 20% Desconto",
-        "preco": 7.15,
-        "preco_por_kg": 7.15
-      },
-      "enxuto": {
-        "nome": "Gel Adesivo Sanitário Pato Citrus Refil 38g 6 Discos",
-        "preco": 17.59,
-        "preco_por_kg": 462.89
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "100",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Sabonete Francis Barra Vegetal Lavanda E Âmbar 90g",
-        "preco": 3.95,
-        "preco_por_kg": 3.95
-      },
-      "covabra": {
-        "nome": "Sabonete Líquido Flor de Ypê Rosas Brancas e Avelã Refil 200ml",
-        "preco": 6.99,
-        "preco_por_kg": 34.95
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Sabonete Líquido Tacto Erva Doce 5L",
-        "preco": 30.3,
-        "preco_por_kg": 6.06
-      },
-      "tenda": {
-        "nome": "Sabonete Líquido Dex Softfix Neutro - 1,9L",
-        "preco": 12.49,
-        "preco_por_kg": 6.57
-      },
-      "enxuto": {
-        "nome": "Sabonete Líquido Fiorucci Flor Cerejeira Refil 440ml",
-        "preco": 13.99,
-        "preco_por_kg": 31.8
-      },
-      "mais_barato": "Giga"
-    },
-    {
-      "id": "101",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Sabonete Francis Barra Vegetal Lavanda E Âmbar 90g",
-        "preco": 3.95,
-        "preco_por_kg": 3.95
-      },
-      "covabra": {
-        "nome": "Sabonete Flor de Ypê Flor de Maçã e Framboesa 85 g",
-        "preco": 1.95,
-        "preco_por_kg": 22.94
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Sabonete Líquido Tacto Erva Doce 5L",
-        "preco": 30.3,
-        "preco_por_kg": 6.06
-      },
-      "tenda": {
-        "nome": "Sabonete em Barra Amêndoas Johnsons 80g",
-        "preco": 1.79,
-        "preco_por_kg": 22.38
-      },
-      "enxuto": {
-        "nome": "Sabonete Dove Orig Com 6und 90g Leve + Pague -",
-        "preco": 39,
-        "preco_por_kg": 6.5
-      },
-      "mais_barato": "Giga"
-    },
-    {
-      "id": "102",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Sabonete Francis Barra Vegetal Lavanda E Âmbar 90g",
-        "preco": 3.95,
-        "preco_por_kg": 3.95
-      },
-      "covabra": {
-        "nome": "Sabonete Granado Bebê 90g",
-        "preco": 7.99,
-        "preco_por_kg": 88.78
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Sabonete Em Barra Para Bebê Protex Baby Glicerina Natural 85g",
-        "preco": 3.3,
-        "preco_por_kg": 38.82
-      },
-      "tenda": {
-        "nome": "Sabonete Líquido Perfuminho para Bebê 1,9L- Dex",
-        "preco": 12.49,
-        "preco_por_kg": 6.57
-      },
-      "enxuto": {
-        "nome": "Sabonete Granado Bebe Lavanda 90g",
-        "preco": 8.29,
-        "preco_por_kg": 92.11
-      },
-      "mais_barato": "Giga"
-    },
-    {
-      "id": "104",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Haste Piquitucho Com 138 Unidades",
-        "preco": 5.3,
-        "preco_por_kg": 5.3
-      },
-      "covabra": {
-        "nome": "Hastes Flexíveis Dengo com 75un",
-        "preco": 2.89,
-        "preco_por_kg": 2.89
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Hastes Flexíveis Piquitucho 68 un",
-        "preco": 1.39,
-        "preco_por_kg": 1.39
-      },
-      "tenda": {
-        "nome": "Haste Flexível Johnsons 150un",
-        "preco": 13.99,
-        "preco_por_kg": 13.99
-      },
-      "enxuto": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "106",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "Desodorante Antitranspirante Em Barra Secret Proteção De Algodão 45g",
-        "preco": 26.1,
-        "preco_por_kg": 26.1
-      },
-      "covabra": {
-        "nome": "Algodão Dengo Rolo 1un",
-        "preco": 5.09,
-        "preco_por_kg": 5.09
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Disco de Algodão Facial Cotondela 70un",
-        "preco": 6.25,
-        "preco_por_kg": 6.25
-      },
-      "tenda": {
-        "nome": "Algodão Disco Select 50Un",
-        "preco": 6.49,
-        "preco_por_kg": 6.49
-      },
-      "enxuto": {
-        "nome": "Algodão Johnson Baby Recém-nascido Quadrado 50 Unid",
-        "preco": 29.9,
-        "preco_por_kg": 0.6
-      },
-      "mais_barato": "Enxuto"
-    },
-    {
-      "id": "2",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Ovos Mantiqueira Happy Eggs Branco Grande Pvc Cx C/10 un",
-        "preco": 8.99,
-        "preco_por_kg": 8.99
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Ovo Branco Grande Polpa 12 un",
-        "preco": 9.9,
-        "preco_por_kg": 9.9
-      },
-      "tenda": {
-        "nome": "Ovos Grandes Brancos Select - Pacote com 10 Unidades",
-        "preco": 8.49,
-        "preco_por_kg": 8.49
-      },
-      "enxuto": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "11",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Vagem Daucy Congelada 300 g",
-        "preco": 8.99,
-        "preco_por_kg": 29.97
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Vagem Macarrão 400g",
-        "preco": 12.19,
-        "preco_por_kg": 30.47
-      },
-      "tenda": {
-        "nome": "Vagem Macarrão Bandeja 250g",
-        "preco": 4.19,
-        "preco_por_kg": 16.76
-      },
-      "enxuto": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "19",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Cheiro Verde Mais Verde Hidropônico",
-        "preco": 2.99,
-        "preco_por_kg": 2.99
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Cheiro-Verde un",
-        "preco": 3.99,
-        "preco_por_kg": 3.99
-      },
-      "tenda": {
-        "nome": "Cheiro Verde Maço Unidade",
-        "preco": 3.99,
-        "preco_por_kg": 3.99
-      },
-      "enxuto": {
-        "nome": "Tempero Sazon Na Medida Cheiro Verde Pct 30g",
-        "preco": 4.29,
-        "preco_por_kg": 143
-      },
-      "mais_barato": "Covabra"
-    },
-    {
-      "id": "20",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Alface Mais Verdes Crespa Hidropônico un",
-        "preco": 1.99,
-        "preco_por_kg": 1.99
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Alface Crespa un",
-        "preco": 3.89,
-        "preco_por_kg": 3.89
-      },
-      "tenda": {
-        "nome": "Alface Roxa Unidade",
-        "preco": 3.99,
-        "preco_por_kg": 3.99
-      },
-      "enxuto": {
-        "nome": "Alface Lisa Accorsi Und",
-        "preco": 5.49,
-        "preco_por_kg": 5.49
-      },
-      "mais_barato": "Covabra"
-    },
-    {
-      "id": "25",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Refresco Maguary Uva 1l",
-        "preco": 5.99,
-        "preco_por_kg": 5.99
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Suco Néctar Del Valle Uva 1L",
-        "preco": 8.79,
-        "preco_por_kg": 8.79
-      },
-      "tenda": {
-        "nome": "Refrigerante Sabor Uva Dolly 2L",
-        "preco": 5.49,
-        "preco_por_kg": 2.75
-      },
-      "enxuto": {
-        "nome": "Refrigerante Sukita Uva 2l",
-        "preco": 6.69,
-        "preco_por_kg": 3.35
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "28",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Margarina Doriana com Sal 500g",
-        "preco": 6.65,
-        "preco_por_kg": 13.3
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Margarina Cremosy Com sal 1kg",
-        "preco": 9.9,
-        "preco_por_kg": 9.9
-      },
-      "tenda": {
-        "nome": "Margarina com Sal Dualis 500g",
-        "preco": 4.29,
-        "preco_por_kg": 8.58
-      },
-      "enxuto": {
-        "nome": "Margarina Claybom Com Sal 500g",
-        "preco": 7.29,
-        "preco_por_kg": 14.58
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "30",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Requeijão Tirolez Light Zero Lactose 200g",
-        "preco": 10.98,
-        "preco_por_kg": 54.9
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Requeijão Cremoso Batavo Light Pense Zero 400g",
-        "preco": 16.3,
-        "preco_por_kg": 40.75
-      },
-      "tenda": {
-        "nome": "Requeijão Cremoso Tirolez Zero Lactose 370g",
-        "preco": 16.9,
-        "preco_por_kg": 45.68
-      },
-      "enxuto": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "35",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Mandioca Descascada 1 Unidade 288g",
-        "preco": 2.58,
-        "preco_por_kg": 8.96
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Farinha de Mandioca Glúten Free Fina 500g",
-        "preco": 2.39,
-        "preco_por_kg": 4.78
-      },
-      "tenda": {
-        "nome": "Mandioca 500g",
-        "preco": 1.75,
-        "preco_por_kg": 3.5
-      },
-      "enxuto": {
-        "nome": "Mandioca 800g",
-        "preco": 3.19,
-        "preco_por_kg": 3.99
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "36",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Legumes De Marchi Congelado para Saltear 1,02kg",
-        "preco": 22.9,
-        "preco_por_kg": 22.45
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Mix 4 Legumes Daucy Congelado 1kg",
-        "preco": 17.9,
-        "preco_por_kg": 4.47
-      },
-      "tenda": {
-        "nome": "Seleta de Legumes Congelados De Marchi 1,02kg",
-        "preco": 13.5,
-        "preco_por_kg": 13.24
-      },
-      "enxuto": {
-        "nome": "Legumes De Marchi Saltear Congelado 1,02kg",
-        "preco": 23.59,
-        "preco_por_kg": 23.13
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "37",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Água de Coco Mais Coco 1l",
-        "preco": 7.99,
-        "preco_por_kg": 7.99
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Água de Coco Puro Coco 1L",
-        "preco": 5.89,
-        "preco_por_kg": 5.89
-      },
-      "tenda": {
-        "nome": "Água de Coco Coco Quadrado Caixa 1l",
-        "preco": 6.39,
-        "preco_por_kg": 6.39
-      },
-      "enxuto": {
-        "nome": "Água De Coco Quadrado Tp 1l",
-        "preco": 10.99,
-        "preco_por_kg": 10.99
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "39",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Bebida Láctea Batavo Polpa Morango/Morango 510g",
-        "preco": 4.79,
-        "preco_por_kg": 9.39
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Bebida Láctea Polpa Elegê Morango 510g",
-        "preco": 5.99,
-        "preco_por_kg": 11.75
-      },
-      "tenda": {
-        "nome": "Bebida Láctea Fermentada Polpa de Morango Elegê 510g",
-        "preco": 5.19,
-        "preco_por_kg": 10.18
-      },
-      "enxuto": {
-        "nome": "Iogurte Nestlé Polpa Morango 510g",
-        "preco": 8.99,
-        "preco_por_kg": 17.63
-      },
-      "mais_barato": "Covabra"
-    },
-    {
-      "id": "40",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Polpa Fruta de Marchi Acerola 100g",
-        "preco": 4.9,
-        "preco_por_kg": 49
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Polpa de Fruta Polpanorte Congelada Acerola 100g",
-        "preco": 1.79,
-        "preco_por_kg": 17.9
-      },
-      "tenda": {
-        "nome": "Polpa de Fruta Acerola Select 100g",
-        "preco": 1.69,
-        "preco_por_kg": 16.9
-      },
-      "enxuto": {
-        "nome": "Polpa Congelada De Marchi Acerola E Laranja100g",
-        "preco": 4.99,
-        "preco_por_kg": 49.9
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "41",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Polpa Fruta de Marchi Abacaxi com Hortelã 100g",
-        "preco": 4.9,
-        "preco_por_kg": 49
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Polpa de Fruta Polpanorte Cong Abacaxi com hortelã 100g",
-        "preco": 2.05,
-        "preco_por_kg": 20.5
-      },
-      "tenda": {
-        "nome": "Polpa de Fruta Congelada Abacaxi com Hortelã De Marchi 100g",
-        "preco": 2.75,
-        "preco_por_kg": 27.5
-      },
-      "enxuto": {
-        "nome": "Polpa Congelada De Marchi Abacaxi Com Hortela 100g",
-        "preco": 4.99,
-        "preco_por_kg": 49.9
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "43",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Feijão Camil Preto 1kg",
-        "preco": 7.49,
-        "preco_por_kg": 7.49
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Feijão Preto Sabor Máximo Tipo 1 1kg",
-        "preco": 5.99,
-        "preco_por_kg": 5.99
-      },
-      "tenda": {
-        "nome": "Feijão Preto Tipo 1 Select 1kg",
-        "preco": 6.09,
-        "preco_por_kg": 6.09
-      },
-      "enxuto": {
-        "nome": "Feijão Preto Oliron 1kg",
-        "preco": 6.59,
-        "preco_por_kg": 6.59
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "44",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Macarrão de Arroz Urbano Espaguete 500g",
-        "preco": 5.89,
-        "preco_por_kg": 11.78
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Macarrão de Arroz Urbano Espaguete 500g",
-        "preco": 3.99,
-        "preco_por_kg": 7.98
-      },
-      "tenda": {
-        "nome": "Macarrão de Arroz Espaguete Urbano 500g",
-        "preco": 4.35,
-        "preco_por_kg": 8.7
-      },
-      "enxuto": {
-        "nome": "Macarrão Galo Semola Espaguete 8 500g",
-        "preco": 4.49,
-        "preco_por_kg": 8.98
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "45",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Macarrão Dona Benta com Ovos Penne 500g",
-        "preco": 3.59,
-        "preco_por_kg": 7.18
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Macarrão com Ovos Floriani Penne 500g",
-        "preco": 2.39,
-        "preco_por_kg": 4.78
-      },
-      "tenda": {
-        "nome": "Macarrão com Ovos Penne Camil 500g",
-        "preco": 3.29,
-        "preco_por_kg": 6.58
-      },
-      "enxuto": {
-        "nome": "Macarrão De Sêmola Penne Galo Pacote 500g",
-        "preco": 4.49,
-        "preco_por_kg": 8.98
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "46",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Macarrão de Arroz Urbano Parafuso 500g",
-        "preco": 5.89,
-        "preco_por_kg": 11.78
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Macarrão com Ovos Floriani Parafuso 500g",
-        "preco": 2.39,
-        "preco_por_kg": 4.78
-      },
-      "tenda": {
-        "nome": "Macarrão de Arroz Parafuso Urbano 500g",
-        "preco": 4.35,
-        "preco_por_kg": 8.7
-      },
-      "enxuto": {
-        "nome": "Macarrão D Benta Com Ovos Parafuso 500g",
-        "preco": 3.99,
-        "preco_por_kg": 7.98
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "49",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Molho Tomate Tarantella Sachê Tradicional 300g",
-        "preco": 1.89,
-        "preco_por_kg": 6.3
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Molho de Tomate Tomadoro 300g",
-        "preco": 1.25,
-        "preco_por_kg": 4.17
-      },
-      "tenda": {
-        "nome": "Molho de Tomate Tradicional Select 1,7kg",
-        "preco": 9.5,
-        "preco_por_kg": 5.59
-      },
-      "enxuto": {
-        "nome": "Molho Tomate Quero Tradicional 240g",
-        "preco": 1.99,
-        "preco_por_kg": 8.29
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "52",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Molho Shoyu Karui Tradicional 1,01l",
-        "preco": 29.19,
-        "preco_por_kg": 28.9
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Molho Shoyu Arrifana 1,01L",
-        "preco": 8.49,
-        "preco_por_kg": 8.41
-      },
-      "tenda": {
-        "nome": "Molho Shoyu Campo Belo 1,01L",
-        "preco": 6.99,
-        "preco_por_kg": 6.92
-      },
-      "enxuto": {
-        "nome": "Molho Shoyu Kirin Tradicional 900ml",
-        "preco": 17.99,
-        "preco_por_kg": 19.99
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "53",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Gyoza Ajinomoto Porco 600g",
-        "preco": 59.9,
-        "preco_por_kg": 99.83
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Extrato de Tomate Ajinomoto 2kg",
-        "preco": 22.9,
-        "preco_por_kg": 11.45
-      },
-      "tenda": {
-        "nome": "Tempero Receita de Casa Ajinomoto 450g",
-        "preco": 13.89,
-        "preco_por_kg": 30.87
-      },
-      "enxuto": {
-        "nome": "Realçador De Sabor Para Churrasco Ajinomoto 500g",
-        "preco": 11.59,
-        "preco_por_kg": 23.18
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "55",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Creme de Tratamento Skala Amido de Milho 1kg",
-        "preco": 15.49,
-        "preco_por_kg": 15.49
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Amido de Milho Apti 1kg",
-        "preco": 9.38,
-        "preco_por_kg": 9.38
-      },
-      "tenda": {
-        "nome": "Amido de Milho Pq 1kg",
-        "preco": 7.9,
-        "preco_por_kg": 7.9
-      },
-      "enxuto": {
-        "nome": "Creme Tratamento Skala Amido De Milho 1kg",
-        "preco": 15.49,
-        "preco_por_kg": 15.49
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "56",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Óleo de Soja Soya 900ml",
-        "preco": 8.98,
-        "preco_por_kg": 9.98
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Óleo de Soja Soya 900ml",
-        "preco": 6.65,
-        "preco_por_kg": 7.39
-      },
-      "tenda": {
-        "nome": "Óleo de Soja Soya Pet 900ml",
-        "preco": 6.69,
-        "preco_por_kg": 7.43
-      },
-      "enxuto": {
-        "nome": "Oleo Soja Vitaliv",
-        "preco": 7.49,
-        "preco_por_kg": 7.49
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "57",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Vinagre Toscano Álcool 750ml",
-        "preco": 3.39,
-        "preco_por_kg": 4.52
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Vinagre de Álcool Vitalia 750ml",
-        "preco": 1.79,
-        "preco_por_kg": 2.39
-      },
-      "tenda": {
-        "nome": "Vinagre de Álcool Neval 750ml",
-        "preco": 1.79,
-        "preco_por_kg": 2.39
-      },
-      "enxuto": {
-        "nome": "Vinagre Toscano De Álcool Colorido 750ml",
-        "preco": 3.49,
-        "preco_por_kg": 4.65
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "58",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Milho Verde + Fit 700g",
-        "preco": 6.99,
-        "preco_por_kg": 9.99
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Milho Verde Bandeja",
-        "preco": 6.49,
-        "preco_por_kg": 6.49
-      },
-      "tenda": {
-        "nome": "Milho Verde 300g",
-        "preco": 1.8,
-        "preco_por_kg": 6
-      },
-      "enxuto": {
-        "nome": "Milho Verde Fugini Sc 170g",
-        "preco": 3.79,
-        "preco_por_kg": 22.29
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "59",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Seleta Legumes Quero 170 g",
-        "preco": 6.39,
-        "preco_por_kg": 37.59
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Seleta de Legumes Bulnez 170g",
-        "preco": 3.19,
-        "preco_por_kg": 18.76
-      },
-      "tenda": {
-        "nome": "Seleta de Legumes Select 1,7kg",
-        "preco": 20.47,
-        "preco_por_kg": 12.04
-      },
-      "enxuto": {
-        "nome": "Seleta Legumes Quero Lata 170g",
-        "preco": 5.49,
-        "preco_por_kg": 32.29
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "60",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Sardinha Coqueiro em Óleo 125g",
-        "preco": 6.15,
-        "preco_por_kg": 49.2
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Sardinha Coqueiro Óleo 125g",
-        "preco": 5.59,
-        "preco_por_kg": 44.72
-      },
-      "tenda": {
-        "nome": "Sardinha Ralada em Óleo 88 110g",
-        "preco": 4.29,
-        "preco_por_kg": 39
-      },
-      "enxuto": {
-        "nome": "Sardinha Coqueiro Oleo 125g",
-        "preco": 6.99,
-        "preco_por_kg": 55.92
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "63",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Sal Lebre Refinado 1kg",
-        "preco": 3.19,
-        "preco_por_kg": 3.19
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Sal Lebre Refinado 1kg",
-        "preco": 1.99,
-        "preco_por_kg": 1.99
-      },
-      "tenda": {
-        "nome": "Sal Lebre Refinado 1kg",
-        "preco": 2.69,
-        "preco_por_kg": 2.69
-      },
-      "enxuto": {
-        "nome": "Sal Refinado Lebre 1kg",
-        "preco": 3.19,
-        "preco_por_kg": 3.19
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "64",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Suco Dafruta Concentrado Caju 500ml",
-        "preco": 3.99,
-        "preco_por_kg": 7.98
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Suco Concentrado Dafruta Caju 500ml",
-        "preco": 3.15,
-        "preco_por_kg": 6.3
-      },
-      "tenda": {
-        "nome": "Suco Concentrado de Caju Maguary 500ml",
-        "preco": 3.99,
-        "preco_por_kg": 7.98
-      },
-      "enxuto": {
-        "nome": "Suco Maguary Concentrado Caju 500ml",
-        "preco": 5.39,
-        "preco_por_kg": 10.78
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "65",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Ketchup Quero Squeeze 1,028kg",
-        "preco": 13.99,
-        "preco_por_kg": 13.61
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Ketchup Ekma 3,3kg",
-        "preco": 21.9,
-        "preco_por_kg": 6.64
-      },
-      "tenda": {
-        "nome": "Ketchup Tradicional Predilecta 3,5Kg",
-        "preco": 21.9,
-        "preco_por_kg": 6.26
-      },
-      "enxuto": {
-        "nome": "Ketchup Heinz Picles",
-        "preco": 15.99,
-        "preco_por_kg": 15.99
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "66",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Maionese Arisco Tradicional 500g",
-        "preco": 7.29,
-        "preco_por_kg": 14.58
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Maionese Vigor 500g",
-        "preco": 5.89,
-        "preco_por_kg": 11.78
-      },
-      "tenda": {
-        "nome": "Maionese Mariana Balde 3kg",
-        "preco": 29.9,
-        "preco_por_kg": 9.97
-      },
-      "enxuto": {
-        "nome": "Maionese Heinz Tradicional C/2und 400g",
-        "preco": 29.9,
-        "preco_por_kg": 14.95
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "69",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Creme de Leite Shefa 200g",
-        "preco": 3.69,
-        "preco_por_kg": 18.45
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Creme de Leite Casaberta 200g",
-        "preco": 1.99,
-        "preco_por_kg": 9.95
-      },
-      "tenda": {
-        "nome": "Mistura Láctea Creme de Leite Mococa 200g",
-        "preco": 1.69,
-        "preco_por_kg": 8.45
-      },
-      "enxuto": {
-        "nome": "Creme De Leite Piracanjuba Tp 200g",
-        "preco": 3.29,
-        "preco_por_kg": 16.45
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "70",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Capsula de Café Espresso Atento 3 Corações 10 unid",
-        "preco": 17.99,
-        "preco_por_kg": 17.99
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Café em Cápsula Dolce Gusto Pingado 140g",
-        "preco": 17.79,
-        "preco_por_kg": 127.07
-      },
-      "tenda": {
-        "nome": "Capsula de Café Cerrado Mineiro Compativel com Nespresso 3 Corações 10 unid",
-        "preco": 19.99,
-        "preco_por_kg": 19.99
-      },
-      "enxuto": {
-        "nome": "Capsula Cafe Pilao Espresso 12und 52g",
-        "preco": 22.4,
-        "preco_por_kg": 1.87
-      },
-      "mais_barato": "Enxuto"
-    },
-    {
-      "id": "71",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Café 3 Corações Vácuo Tradicional 500g",
-        "preco": 25.9,
-        "preco_por_kg": 51.8
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Café Bulnez Tradicional 500g",
-        "preco": 18.9,
-        "preco_por_kg": 37.8
-      },
-      "tenda": {
-        "nome": "Café Torrado e Moído Tradicional Jaraguá 500g",
-        "preco": 17.9,
-        "preco_por_kg": 35.8
-      },
-      "enxuto": {
-        "nome": "Café São Joaquim Vácuo Tradicional 500g",
-        "preco": 19.89,
-        "preco_por_kg": 39.78
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "72",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Chá Leão Ice Tea Zero Pessego Pet 1,5lt",
-        "preco": 7.79,
-        "preco_por_kg": 5.19
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Chá Lipton Ice Tea Pêssego 1,5L",
-        "preco": 7.59,
-        "preco_por_kg": 5.06
-      },
-      "tenda": {
-        "nome": "Chá Ice Tea Midsugar Limão Leão 1,5L",
-        "preco": 7.49,
-        "preco_por_kg": 4.99
-      },
-      "enxuto": {
-        "nome": "Chá Leão Fuze Preto Natural 10 Unds. De 16g",
-        "preco": 6.49,
-        "preco_por_kg": 0.65
-      },
-      "mais_barato": "Enxuto"
-    },
-    {
-      "id": "75",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Farinha Milho Dona Clara Flocão 500g",
-        "preco": 3.69,
-        "preco_por_kg": 7.38
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Flocão de Milho Kisabor 500g",
-        "preco": 2.19,
-        "preco_por_kg": 4.38
-      },
-      "tenda": {
-        "nome": "Flocão de Milho Pré-Cozido Dalon 400g",
-        "preco": 1.49,
-        "preco_por_kg": 3.72
-      },
-      "enxuto": {
-        "nome": "Flocão Dona Clara 500g",
-        "preco": 2.49,
-        "preco_por_kg": 4.98
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "76",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Pão de Forma Seven Boys Tradicional 450g",
-        "preco": 6.48,
-        "preco_por_kg": 14.4
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Pão de Forma Seven Boys 450g",
-        "preco": 4.89,
-        "preco_por_kg": 10.87
-      },
-      "tenda": {
-        "nome": "Pão de Forma Tradicional Seven Boys 450g",
-        "preco": 4.98,
-        "preco_por_kg": 11.07
-      },
-      "enxuto": {
-        "nome": "Pão Wickbold Do Forno Australiano",
-        "preco": 12.89,
-        "preco_por_kg": 12.89
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "82",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Refil Difusor Bom Ar Elétrico Algodão 30% Desconto no Segundo Refil un",
-        "preco": 33.79,
-        "preco_por_kg": 33.79
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Kit Click Spray Bom Ar Refil Lavanda 3 un",
-        "preco": 19.4,
-        "preco_por_kg": 19.4
-      },
-      "tenda": {
-        "nome": "Aromatizador Bom Ar Click Spray Refil Leve 3 Pague 2 Flor de Algodão",
-        "preco": 31.5,
-        "preco_por_kg": 31.5
-      },
-      "enxuto": {
-        "nome": "Odorizador De Ambientes Bom Ar Click Spray Aparelho E Refil Lavanda",
-        "preco": 23.39,
-        "preco_por_kg": 23.39
-      },
-      "mais_barato": "Atacadão"
-    },
-    {
-      "id": "83",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "Lâmpada Kian Led Classic 9W Bivolt Branca",
-        "preco": 4.99,
-        "preco_por_kg": 4.99
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Lâmpada Led Bellalux 20W Bivolt un",
-        "preco": 7.99,
-        "preco_por_kg": 7.99
-      },
-      "tenda": {
-        "nome": "Lâmpada Led 6,0W 6.5K Bivolt Kian",
-        "preco": 3.99,
-        "preco_por_kg": 3.99
-      },
-      "enxuto": {
-        "nome": "Lampada Ourolux Superled 9w Bivolt Und",
-        "preco": 6.99,
-        "preco_por_kg": 6.99
-      },
-      "mais_barato": "Tenda"
     },
     {
       "id": "87",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Lava-Roupas Líquido Lavanda Omo 3L",
+        "preco": 47.03,
+        "preco_por_kg": 15.68
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Lava Louças Líquido Clear Ypê Squeeze 500ml",
+        "preco": 2.65,
+        "preco_por_kg": 2.65
       },
       "covabra": {
-        "nome": "Lava Roupas Omo Liquido Lavagem Perfeita 1,8L",
-        "preco": 24.9,
-        "preco_por_kg": 13.83
+        "nome": "Lava Roupas Omo Líquido Lavagem Perfeita 3l",
+        "preco": 29.9,
+        "preco_por_kg": 9.97
       },
       "paguemenos": {
         "nome": "N/A",
@@ -3666,38 +3237,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Lava Roupas Líquido Omo Lavagem Perfeita 7L",
-        "preco": 73.9,
-        "preco_por_kg": 10.56
+        "nome": "Lava Roupas Líquido Omo Perfect White PRO 7L",
+        "preco": 74.6,
+        "preco_por_kg": 10.66
       },
       "tenda": {
         "nome": "Lava Roupas Líquido OMO Lavanderia Profissional Lavagem Profissional 7 L",
-        "preco": 71.9,
-        "preco_por_kg": 10.27
+        "preco": 69.89,
+        "preco_por_kg": 9.98
       },
       "enxuto": {
         "nome": "Lava Roupas Líquido Omo Lavagem Perfeita Refil 900ml",
-        "preco": 17.89,
-        "preco_por_kg": 19.88
+        "preco": 15.99,
+        "preco_por_kg": 17.77
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Giga"
     },
     {
       "id": "88",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Amaciante Carrefour Essential Classic 2 litros",
+        "preco": 9.49,
+        "preco_por_kg": 4.75
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Amaciante De Roupas Alegres Encantos Suprema 2L",
+        "preco": 5.95,
+        "preco_por_kg": 5.95
       },
       "covabra": {
-        "nome": "Amaciante Candura Clássico 5l",
-        "preco": 14.9,
-        "preco_por_kg": 2.98
+        "nome": "Amaciante Ypê Ultra Aconchego 5 Litros",
+        "preco": 27.9,
+        "preco_por_kg": 5.58
       },
       "paguemenos": {
         "nome": "N/A",
@@ -3706,32 +3277,188 @@
       },
       "atacadao": {
         "nome": "Amaciante para Roupas Urca Brisa 5L",
-        "preco": 15.5,
-        "preco_por_kg": 3.1
+        "preco": 15.9,
+        "preco_por_kg": 3.18
       },
       "tenda": {
-        "nome": "Amaciante Select Maciez 5L",
-        "preco": 17.9,
-        "preco_por_kg": 3.58
+        "nome": "Amaciante Urca Floral 5l",
+        "preco": 12.89,
+        "preco_por_kg": 2.58
       },
       "enxuto": {
         "nome": "Amaciante Plush Harmonia Da Manha5l",
         "preco": 21.9,
         "preco_por_kg": 4.38
       },
-      "mais_barato": "Covabra"
+      "mais_barato": "Tenda"
     },
     {
-      "id": "93",
+      "id": "89",
       "carrefour": {
+        "nome": "Detergente Liquido Clear Ype 5 L",
+        "preco": 17.75,
+        "preco_por_kg": 3.55
+      },
+      "giga": {
+        "nome": "Detergente Líquido Neutro Suprema Frasco 500ml",
+        "preco": 1.89,
+        "preco_por_kg": 1.89
+      },
+      "covabra": {
+        "nome": "Detergente Ypê Clear 500ml",
+        "preco": 3.09,
+        "preco_por_kg": 6.18
+      },
+      "paguemenos": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
       },
+      "atacadao": {
+        "nome": "Detergente Líquido Minuano Neutro 500ml",
+        "preco": 1.79,
+        "preco_por_kg": 3.58
+      },
+      "tenda": {
+        "nome": "Detergente Líquido Neutro Conde 5L",
+        "preco": 12.49,
+        "preco_por_kg": 2.5
+      },
+      "enxuto": {
+        "nome": "Detergente Liquido Esfrelux Mel 500ml",
+        "preco": 2.19,
+        "preco_por_kg": 4.38
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "90",
+      "carrefour": {
+        "nome": "Limpador Multiuso Ypê Desengordurante 500ml",
+        "preco": 3.12,
+        "preco_por_kg": 6.24
+      },
       "giga": {
+        "nome": "Limpador Multiuso Suprema Tradicional Embalagem 500Ml",
+        "preco": 2.95,
+        "preco_por_kg": 2.95
+      },
+      "covabra": {
+        "nome": "Limpador Casa & Limpeza Multiuso Perfumado Mistério Intenso 500ml",
+        "preco": 2.99,
+        "preco_por_kg": 5.98
+      },
+      "paguemenos": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Limpador Multiuso Zulu Álcool+Bicarbonato 1L",
+        "preco": 3.99,
+        "preco_por_kg": 3.99
+      },
+      "tenda": {
+        "nome": "Limpador Multiuso Perfumes Rosas & Sedução Uau 500ml",
+        "preco": 3.09,
+        "preco_por_kg": 6.18
+      },
+      "enxuto": {
+        "nome": "Limpador Ype Multiuso Pack C/4 Und 500ml",
+        "preco": 20.89,
+        "preco_por_kg": 5.22
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "91",
+      "carrefour": {
+        "nome": "Limpa Piso com Cloro Carrefour Limpeza Pesada Original 1 Litro",
+        "preco": 9.19,
+        "preco_por_kg": 9.19
+      },
+      "giga": {
+        "nome": "Limpador Multiuso Clássico Ypê 500Ml",
+        "preco": 3.9,
+        "preco_por_kg": 3.9
+      },
+      "covabra": {
+        "nome": "Limpador Veja Limpeza Pesada com Cloro 2em1 Lv+ Pg- 1l",
+        "preco": 17.9,
+        "preco_por_kg": 17.9
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Limpador Desinfetante Qboa Cloro Gel 1L",
+        "preco": 8.9,
+        "preco_por_kg": 8.9
+      },
+      "tenda": {
+        "nome": "Limpador Tira Limo com Cloro Ativo Azulim 500ml",
+        "preco": 3.8,
+        "preco_por_kg": 7.6
+      },
+      "enxuto": {
+        "nome": "Limpador Veja Limpeza Pesada Cloro 1l Com 20% Desconto",
+        "preco": 22.39,
+        "preco_por_kg": 22.39
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "92",
+      "carrefour": {
+        "nome": "Desinfetante Búfalo Lavanda 2 Litros",
+        "preco": 7.29,
+        "preco_por_kg": 3.65
+      },
+      "giga": {
+        "nome": "Desinfetante Ypê Bak Floral 500Ml",
+        "preco": 3.65,
+        "preco_por_kg": 3.65
+      },
+      "covabra": {
+        "nome": "Desinfetante Lysoform Original 2lt",
+        "preco": 19.9,
+        "preco_por_kg": 9.95
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Desinfetante Urca Lavanda 5L",
+        "preco": 9.5,
+        "preco_por_kg": 1.9
+      },
+      "tenda": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "enxuto": {
+        "nome": "Desinfetante Urca Floral 2l",
+        "preco": 7.29,
+        "preco_por_kg": 3.65
+      },
+      "mais_barato": "Atacadão"
+    },
+    {
+      "id": "93",
+      "carrefour": {
+        "nome": "Esponja Multiuso Bombril 1 Unidade",
+        "preco": 2.19,
+        "preco_por_kg": 2.19
+      },
+      "giga": {
+        "nome": "Esponja Brilhus Multiuso 1 Unidade",
+        "preco": 1.33,
+        "preco_por_kg": 1.33
       },
       "covabra": {
         "nome": "Esponja Tinindo Multiuso Leve 4 Pague 3Unidades",
@@ -3745,8 +3472,8 @@
       },
       "atacadao": {
         "nome": "Esponja Multiuso Vip un",
-        "preco": 0.65,
-        "preco_por_kg": 0.65
+        "preco": 0.7,
+        "preco_por_kg": 0.7
       },
       "tenda": {
         "nome": "Esponja Multiuso Esfrebom 1 Unidade",
@@ -3763,14 +3490,14 @@
     {
       "id": "94",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Esponja Multiuso Bombril 1 Unidade",
+        "preco": 2.19,
+        "preco_por_kg": 2.19
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Esponja Aço Eco Bombril 45g 6 Unidades",
+        "preco": 2.55,
+        "preco_por_kg": 2.55
       },
       "covabra": {
         "nome": "Lã de Aço Bombril 6 un",
@@ -3784,37 +3511,37 @@
       },
       "atacadao": {
         "nome": "Esponja Multiuso Bombril un",
-        "preco": 1.65,
-        "preco_por_kg": 1.65
+        "preco": 1.59,
+        "preco_por_kg": 1.59
       },
       "tenda": {
-        "nome": "Esponja de Aço Bombril 60g 8 unidades",
-        "preco": 3.1,
-        "preco_por_kg": 51.67
+        "nome": "Esponja de Aço Eco Bombril 45g 6 Unidades",
+        "preco": 2.69,
+        "preco_por_kg": 59.78
       },
       "enxuto": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Palha De Aço Bombril Brillo Magica N02 Und",
+        "preco": 3.29,
+        "preco_por_kg": 1.65
       },
       "mais_barato": "Atacadão"
     },
     {
       "id": "95",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Fralda Descartável Infantil Huggies Máxima Proteção XG 12 a 15kg Pacote 56 Unidades Leve Mais Pague Menos",
+        "preco": 125.49,
+        "preco_por_kg": 8.37
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Fralda Infantil Pom Pom Derma Protek Xg 20 Unidades",
+        "preco": 30.69,
+        "preco_por_kg": 30.69
       },
       "covabra": {
-        "nome": "Fralda Capricho Bummis Tubos Mega Xg com 38Unidades",
-        "preco": 58.9,
-        "preco_por_kg": 58.9
+        "nome": "Fralda Huggies Rapida Absorção  Mega XG com  32Unidades",
+        "preco": 39.99,
+        "preco_por_kg": 39.99
       },
       "paguemenos": {
         "nome": "N/A",
@@ -3823,13 +3550,13 @@
       },
       "atacadao": {
         "nome": "Fralda Descartável Bulnez XG 24 un",
-        "preco": 18.9,
-        "preco_por_kg": 18.9
+        "preco": 18.5,
+        "preco_por_kg": 18.5
       },
       "tenda": {
-        "nome": "Fralda Descartável Infantil Confort Sec Pampers XG 58 Unidades",
-        "preco": 102.9,
-        "preco_por_kg": 102.9
+        "nome": "Fralda Geriátrica XG 18 Unidades",
+        "preco": 34.99,
+        "preco_por_kg": 34.99
       },
       "enxuto": {
         "nome": "Fralda Descartável Babysec Ultra Mega P 42und",
@@ -3839,21 +3566,21 @@
       "mais_barato": "Enxuto"
     },
     {
-      "id": "98",
+      "id": "96",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Papel Higiênico Folha Dupla 30 Metros Carrefour Neutro com 4 Unidades",
+        "preco": 7.29,
+        "preco_por_kg": 7.29
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Papel Higiênico Folha Dupla Neutro Qualité Campione 30m Pacote 4 Unidades",
+        "preco": 6.49,
+        "preco_por_kg": 6.49
       },
       "covabra": {
-        "nome": "Escova Dental Oral B Complete Macia 40 Leve 2 Pague 1Unidade",
-        "preco": 22.9,
-        "preco_por_kg": 0.57
+        "nome": "Papel Higiênico Stylus Folha Dupla Neutro com 12 Rolos 20m",
+        "preco": 15.98,
+        "preco_por_kg": 15.98
       },
       "paguemenos": {
         "nome": "N/A",
@@ -3861,38 +3588,116 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Escova Dental Dentrat Dual Action un",
-        "preco": 2.38,
-        "preco_por_kg": 2.38
+        "nome": "Papel Higiênico Personal Vip Folha Dupla - 30m 4 rolos",
+        "preco": 5,
+        "preco_por_kg": 5
+      },
+      "tenda": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "enxuto": {
+        "nome": "Papel Hig Paloma Fs Neutro 30mt C/8und",
+        "preco": 9.89,
+        "preco_por_kg": 1.24
+      },
+      "mais_barato": "Enxuto"
+    },
+    {
+      "id": "97",
+      "carrefour": {
+        "nome": "Detergente Sanitário Pastilha Adesivo Floral Pato 3 Unidades",
+        "preco": 10.89,
+        "preco_por_kg": 10.89
+      },
+      "giga": {
+        "nome": "Gel Adesivo Sanitário Refil Marine Pato Com 6 Unidades",
+        "preco": 17.15,
+        "preco_por_kg": 17.15
+      },
+      "covabra": {
+        "nome": "Detergente Sanitário Pato Pastilha Adesivo Edição Limitada Fruturistico 3un",
+        "preco": 12.69,
+        "preco_por_kg": 12.69
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Desodorizador Sanitário Pato Gel Adesivo Marine Refil 6 Discos",
+        "preco": 16,
+        "preco_por_kg": 16
+      },
+      "tenda": {
+        "nome": "Desodorizador Sanitário Pato Pastilha Adesiva Floral 3UN 20% Desconto",
+        "preco": 12.19,
+        "preco_por_kg": 12.19
+      },
+      "enxuto": {
+        "nome": "Gel Adesivo Sanitario Pato Marine 6 Discos Gratis Aplicador",
+        "preco": 23.99,
+        "preco_por_kg": 23.99
+      },
+      "mais_barato": "Carrefour"
+    },
+    {
+      "id": "98",
+      "carrefour": {
+        "nome": "Escova Dental Carrefour Soft Intensive Care 2 unidades",
+        "preco": 12.99,
+        "preco_por_kg": 12.99
+      },
+      "giga": {
+        "nome": "Escova Dental Green Infantil Pocoyo Macia 1Un",
+        "preco": 6.39,
+        "preco_por_kg": 6.39
+      },
+      "covabra": {
+        "nome": "Escova Dental Sorriso Original Macia",
+        "preco": 4.9,
+        "preco_por_kg": 4.9
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Escova Dental Condor Plus D. Ação Ref. 33734 1 un",
+        "preco": 2.48,
+        "preco_por_kg": 2.48
       },
       "tenda": {
         "nome": "Escova Dental Oral B 123 Limpeza Brilhante",
-        "preco": 6.29,
+        "preco": 5.59,
         "preco_por_kg": 0.05
       },
       "enxuto": {
-        "nome": "Escova Dental Oral B Complete 40 Leve 2 E Pague 1",
-        "preco": 22.9,
-        "preco_por_kg": 0.57
+        "nome": "Escova Dental Oral B Classic 123 Und",
+        "preco": 6.89,
+        "preco_por_kg": 0.06
       },
       "mais_barato": "Tenda"
     },
     {
       "id": "99",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Creme Dental Colgate Tripla Ação 180g",
+        "preco": 12.09,
+        "preco_por_kg": 67.17
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Creme Dental Sorriso Tripla Limpeza Completa 70g",
+        "preco": 3.59,
+        "preco_por_kg": 3.59
       },
       "covabra": {
-        "nome": "Creme Dental Close Up Triple Menta 70g",
-        "preco": 2.49,
-        "preco_por_kg": 35.57
+        "nome": "Creme Dental Sorriso Tripla Limpeza Completa 120 g",
+        "preco": 2.99,
+        "preco_por_kg": 24.92
       },
       "paguemenos": {
         "nome": "N/A",
@@ -3900,38 +3705,155 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Creme Dental Oral-B 1-2-3 70g",
-        "preco": 2.69,
-        "preco_por_kg": 38.43
+        "nome": "Creme Dental Even Juá e Hortelã 70g",
+        "preco": 1.35,
+        "preco_por_kg": 19.29
       },
       "tenda": {
-        "nome": "Creme Dental Ice Clean 70g",
-        "preco": 1.59,
-        "preco_por_kg": 22.71
+        "nome": "Creme Dental Red Hot Close Up 130g",
+        "preco": 5.89,
+        "preco_por_kg": 45.31
       },
       "enxuto": {
-        "nome": "Creme Dental Colgate Totalgengiva Reforçada",
-        "preco": 21.59,
-        "preco_por_kg": 21.59
+        "nome": "Creme Dental Sorriso Dentes Brancos 90g",
+        "preco": 5.39,
+        "preco_por_kg": 59.89
       },
-      "mais_barato": "Enxuto"
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "100",
+      "carrefour": {
+        "nome": "Sabonete Líquido para as Mãos Palmolive Naturals Suavidade Delicada 900ml",
+        "preco": 27.18,
+        "preco_por_kg": 30.2
+      },
+      "giga": {
+        "nome": "Sabonete Líquido Flor Maçã E Framboesa Flor De Ype 200Ml",
+        "preco": 5.55,
+        "preco_por_kg": 5.55
+      },
+      "covabra": {
+        "nome": "Sabonete Líquido Flor de Ypê Rosas Brancas e Avelã Refil 200ml",
+        "preco": 6.99,
+        "preco_por_kg": 34.95
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Sabonete Líquido Tacto Erva Doce 5L",
+        "preco": 31.9,
+        "preco_por_kg": 6.38
+      },
+      "tenda": {
+        "nome": "Sabonete Líquido Dex Softfix Neutro - 1,9L",
+        "preco": 15.19,
+        "preco_por_kg": 7.99
+      },
+      "enxuto": {
+        "nome": "Sabonete Líquido Fiorucci Flor Cerejeira Refil 440ml",
+        "preco": 11.99,
+        "preco_por_kg": 27.25
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "101",
+      "carrefour": {
+        "nome": "Sabonete Líquido Dove Nutricao profunda 250ml",
+        "preco": 15.9,
+        "preco_por_kg": 63.6
+      },
+      "giga": {
+        "nome": "Sabonete Barra Jasmim Envolvente Albany Perfumes Da Natureza Envoltório 80g",
+        "preco": 1.59,
+        "preco_por_kg": 1.59
+      },
+      "covabra": {
+        "nome": "Sabonete Francis Clássico Laranja 90g",
+        "preco": 1.99,
+        "preco_por_kg": 22.11
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Sabonete Líquido Tacto Erva Doce 5L",
+        "preco": 31.9,
+        "preco_por_kg": 6.38
+      },
+      "tenda": {
+        "nome": "Sabonete em Barra Rexona Antibacterial Fresh 84g",
+        "preco": 2.49,
+        "preco_por_kg": 29.64
+      },
+      "enxuto": {
+        "nome": "Sabonete Dove Orig Com 6und 90g Leve + Pague -",
+        "preco": 23.94,
+        "preco_por_kg": 3.99
+      },
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "102",
+      "carrefour": {
+        "nome": "Sabonete em Barra para Bebê Pom Pom Loção Hidratante 80g",
+        "preco": 5.19,
+        "preco_por_kg": 64.88
+      },
+      "giga": {
+        "nome": "Sabonete Barra Jasmim Envolvente Albany Perfumes Da Natureza Envoltório 80g",
+        "preco": 1.59,
+        "preco_por_kg": 1.59
+      },
+      "covabra": {
+        "nome": "Sabonete Granado Bebê Camomila 90g",
+        "preco": 7.99,
+        "preco_por_kg": 88.78
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Sabonete Líquido Bebê Natureza Suave 400ml",
+        "preco": 12.9,
+        "preco_por_kg": 32.25
+      },
+      "tenda": {
+        "nome": "Sabonete Líquido Perfuminho para Bebê 1,9L- Dex",
+        "preco": 15.19,
+        "preco_por_kg": 7.99
+      },
+      "enxuto": {
+        "nome": "Sabonete Granado Bebe Lavanda 90g",
+        "preco": 9.49,
+        "preco_por_kg": 105.44
+      },
+      "mais_barato": "Giga"
     },
     {
       "id": "103",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Gel Ny Looks Fix Fator 1 240g",
+        "preco": 13.59,
+        "preco_por_kg": 56.63
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Gel Adesivo Desodorizador Sanitário Lavanda Leve Brisa 12G",
+        "preco": 4.85,
+        "preco_por_kg": 4.85
       },
       "covabra": {
         "nome": "Gel Softfix Fliptop Azul 250g",
-        "preco": 9.39,
-        "preco_por_kg": 37.56
+        "preco": 10.9,
+        "preco_por_kg": 43.6
       },
       "paguemenos": {
         "nome": "N/A",
@@ -3939,38 +3861,77 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Gel Fixador Beira Alta Cristal 240g",
-        "preco": 6.5,
-        "preco_por_kg": 27.08
+        "nome": "Gel Fixador White Bull Azul Extra Forte 240g",
+        "preco": 5.9,
+        "preco_por_kg": 24.58
       },
       "tenda": {
         "nome": "Gel Fixador Incolor Soft Fix 250g",
-        "preco": 6.09,
-        "preco_por_kg": 24.36
+        "preco": 6.49,
+        "preco_por_kg": 25.96
       },
       "enxuto": {
-        "nome": "Gel Fixador Azul Tryfix 1kg",
-        "preco": 22.9,
-        "preco_por_kg": 22.9
+        "nome": "Gel Fixador Bozzano Ação Prolongada 300g",
+        "preco": 22.99,
+        "preco_por_kg": 76.63
       },
-      "mais_barato": "Enxuto"
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "104",
+      "carrefour": {
+        "nome": "Hastes Flexíveis Piquitucho 68 Unidades",
+        "preco": 2.09,
+        "preco_por_kg": 2.09
+      },
+      "giga": {
+        "nome": "Hastes Flexíveis Piquitucho 68 Unidades",
+        "preco": 2.4,
+        "preco_por_kg": 2.4
+      },
+      "covabra": {
+        "nome": "Hastes Flexíveis Dengo com 75un",
+        "preco": 2.89,
+        "preco_por_kg": 2.89
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Hastes Flexíveis Cotonela 75 un",
+        "preco": 1.29,
+        "preco_por_kg": 1.29
+      },
+      "tenda": {
+        "nome": "Haste Flexível Johnsons 150un",
+        "preco": 15.99,
+        "preco_por_kg": 15.99
+      },
+      "enxuto": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "mais_barato": "Atacadão"
     },
     {
       "id": "105",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Lenço Umedecido Carrefour Hora de Dormir 48 Lenços",
+        "preco": 7.69,
+        "preco_por_kg": 0.16
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Lenço Umedecido Huggies One & Done - 48 Unidades",
+        "preco": 13.59,
+        "preco_por_kg": 13.59
       },
       "covabra": {
-        "nome": "Lenços Umedecidos Mimmo com 40un",
-        "preco": 15.29,
-        "preco_por_kg": 15.29
+        "nome": "Lenços Umedecidos Neve On The Go com 16un",
+        "preco": 8.9,
+        "preco_por_kg": 8.9
       },
       "paguemenos": {
         "nome": "N/A",
@@ -3978,14 +3939,14 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Lenço Umedecido Cotondela Baby Refil 450 un",
-        "preco": 10.9,
-        "preco_por_kg": 10.9
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
       },
       "tenda": {
         "nome": "Lenço Umedecido Toque da Seda Neve 48 unidades",
-        "preco": 4.87,
-        "preco_por_kg": 4.87
+        "preco": 3.27,
+        "preco_por_kg": 3.27
       },
       "enxuto": {
         "nome": "Lenco Umedecido Small Baby C/120 Und",
@@ -3995,21 +3956,60 @@
       "mais_barato": "Enxuto"
     },
     {
-      "id": "107",
+      "id": "106",
       "carrefour": {
+        "nome": "Algodão Quadrado Piquitucho 50 Unidades",
+        "preco": 13.09,
+        "preco_por_kg": 13.09
+      },
+      "giga": {
+        "nome": "Coador Para Café De Pano 100% Algodão",
+        "preco": 4.55,
+        "preco_por_kg": 4.55
+      },
+      "covabra": {
+        "nome": "Algodão Dengo Rolo 1un",
+        "preco": 5.09,
+        "preco_por_kg": 5.09
+      },
+      "paguemenos": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
       },
+      "atacadao": {
+        "nome": "Disco de Algodão Facial Cotondela 70un",
+        "preco": 6.8,
+        "preco_por_kg": 6.8
+      },
+      "tenda": {
+        "nome": "Algodão Disco Select 50Un",
+        "preco": 6.49,
+        "preco_por_kg": 6.49
+      },
+      "enxuto": {
+        "nome": "Algodão Johnson Baby Recém-nascido Quadrado 50 Unid",
+        "preco": 29.9,
+        "preco_por_kg": 0.6
+      },
+      "mais_barato": "Enxuto"
+    },
+    {
+      "id": "107",
+      "carrefour": {
+        "nome": "Enxaguante Bucal Hortelã Listerine Cool Mint 1,5l Leve Mais Pague Menos",
+        "preco": 62.49,
+        "preco_por_kg": 41.66
+      },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Enxaguante Bucal Zero Álcool Menta Suave Listerine Kids Frasco 250ml",
+        "preco": 13.95,
+        "preco_por_kg": 13.95
       },
       "covabra": {
         "nome": "Anti-Septico Bucal Listerine Cool Mint Hortelã 1l",
-        "preco": 32.9,
-        "preco_por_kg": 32.9
+        "preco": 28.9,
+        "preco_por_kg": 28.9
       },
       "paguemenos": {
         "nome": "N/A",
@@ -4018,27 +4018,27 @@
       },
       "atacadao": {
         "nome": "Listerine Cool Mint Enxaguante Bucal 1,5L",
-        "preco": 45.9,
-        "preco_por_kg": 30.6
+        "preco": 29.9,
+        "preco_por_kg": 19.93
       },
       "tenda": {
         "nome": "Enxaguante Bucal Hortelã Cool Mint Listerine 1,5L",
-        "preco": 44.9,
-        "preco_por_kg": 29.93
+        "preco": 47.59,
+        "preco_por_kg": 31.73
       },
       "enxuto": {
-        "nome": "Enxaguante Bucal Listerine Melancia E Hortelã 1l",
-        "preco": 29.99,
-        "preco_por_kg": 29.99
+        "nome": "Antisséptico Bucal Listerine Cool Mint Extra Suave Zero 500ml",
+        "preco": 16.98,
+        "preco_por_kg": 33.96
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Giga"
     },
     {
       "id": "108",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Bisnaguinha Kim 300g",
+        "preco": 4.79,
+        "preco_por_kg": 15.97
       },
       "giga": {
         "nome": "N/A",
@@ -4047,8 +4047,8 @@
       },
       "covabra": {
         "nome": "Bisnaguinha Seven Boys Original 300g",
-        "preco": 5.98,
-        "preco_por_kg": 19.93
+        "preco": 6.99,
+        "preco_por_kg": 23.3
       },
       "paguemenos": {
         "nome": "N/A",
@@ -4056,38 +4056,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Bisnaguinha De Panes 300g",
-        "preco": 4.29,
-        "preco_por_kg": 14.3
+        "nome": "Bisnaguinha Kim 300g",
+        "preco": 3.89,
+        "preco_por_kg": 12.97
       },
       "tenda": {
         "nome": "Bisnaguinha Kim 300g",
-        "preco": 4.89,
-        "preco_por_kg": 16.3
+        "preco": 5.79,
+        "preco_por_kg": 19.3
       },
       "enxuto": {
         "nome": "Bisnaguinha Seven Boys Original 300g",
-        "preco": 6.49,
-        "preco_por_kg": 21.63
+        "preco": 5.99,
+        "preco_por_kg": 19.97
       },
       "mais_barato": "Atacadão"
     },
     {
       "id": "110",
       "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Fubá Yoki Mimoso 1Kg",
+        "preco": 11.19,
+        "preco_por_kg": 11.19
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Fubá Mimoso Campo Belo Embalagem 500g",
+        "preco": 2.69,
+        "preco_por_kg": 2.69
       },
       "covabra": {
-        "nome": "Fubá Da Terrinha 1kg",
-        "preco": 7.89,
-        "preco_por_kg": 7.89
+        "nome": "Fubá Faria 500 g",
+        "preco": 3.49,
+        "preco_por_kg": 6.98
       },
       "paguemenos": {
         "nome": "N/A",
@@ -4109,24 +4109,24 @@
         "preco": 8.69,
         "preco_por_kg": 8.69
       },
-      "mais_barato": "Atacadão"
+      "mais_barato": "Giga"
     },
     {
-      "id": "111",
+      "id": "8",
       "carrefour": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Pimentão Verde",
+        "preco": 1.79,
+        "preco_por_kg": 1.79
       },
       "covabra": {
-        "nome": "Alimento para Gatos Kitekat Mix de Carnes 900 g",
-        "preco": 14.99,
-        "preco_por_kg": 16.66
+        "nome": "Pimentão Amarelo 1 Unidade 396g",
+        "preco": 11.84,
+        "preco_por_kg": 29.9
       },
       "paguemenos": {
         "nome": "N/A",
@@ -4134,77 +4134,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Pimentão Amarelo Quilo",
+        "preco": 0.99,
+        "preco_por_kg": 0.99
       },
       "tenda": {
-        "nome": "Alimento para Gatos Adultos Mix de Carnes Kitekat Pacote 900g",
-        "preco": 9.9,
-        "preco_por_kg": 11
+        "nome": "Pimentão Amarelo Bandeja 350g",
+        "preco": 4.17,
+        "preco_por_kg": 11.91
       },
       "enxuto": {
-        "nome": "Alimento Para Gatos Adultos Special Cat Mix 3kg",
-        "preco": 62.9,
-        "preco_por_kg": 20.97
-      },
-      "mais_barato": "Tenda"
-    },
-    {
-      "id": "54",
-      "carrefour": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "covabra": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "paguemenos": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
-      },
-      "atacadao": {
-        "nome": "Farinha de Mandioca Campo Belo Temperada 250g",
-        "preco": 3.29,
-        "preco_por_kg": 13.16
-      },
-      "tenda": {
-        "nome": "Farofa de Mandioca Temperada Pronta Kisabor 400g",
-        "preco": 6.19,
-        "preco_por_kg": 15.47
-      },
-      "enxuto": {
-        "nome": "Farofa De Milho Yoki Temperada 400g",
-        "preco": 9.99,
-        "preco_por_kg": 24.97
+        "nome": "Pimentão Amarelo 300g (1 Unidade)",
+        "preco": 6.87,
+        "preco_por_kg": 22.9
       },
       "mais_barato": "Atacadão"
     },
     {
-      "id": "73",
+      "id": "15",
       "carrefour": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Gengibre",
+        "preco": 2.99,
+        "preco_por_kg": 2.99
       },
       "covabra": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Chá Natural Tea Verde, Laranja e Gengibre 1lt",
+        "preco": 5.39,
+        "preco_por_kg": 5.39
       },
       "paguemenos": {
         "nome": "N/A",
@@ -4212,38 +4173,38 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Milho de Pipoca para Micro-ondas Yoki Manteiga Cinema 100g",
-        "preco": 4.29,
-        "preco_por_kg": 42.9
+        "nome": "Gengibre Quilo",
+        "preco": 0.14,
+        "preco_por_kg": 0.14
       },
       "tenda": {
-        "nome": "Kit de Pipoca para Micro-Ondas Yoki com Guaraná Antarctica 1,5L",
-        "preco": 9.59,
-        "preco_por_kg": 6.39
+        "nome": "Gengibre Unidade",
+        "preco": 1.37,
+        "preco_por_kg": 1.37
       },
       "enxuto": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Gengibre 250g",
+        "preco": 2.99,
+        "preco_por_kg": 11.96
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Atacadão"
     },
     {
-      "id": "79",
+      "id": "22",
       "carrefour": {
         "nome": "N/A",
         "preco": 0,
         "preco_por_kg": 0
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Alho",
+        "preco": 1.76,
+        "preco_por_kg": 1.76
       },
       "covabra": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Alho Roxo Gran Naturallis Descascado 500g",
+        "preco": 24.9,
+        "preco_por_kg": 49.8
       },
       "paguemenos": {
         "nome": "N/A",
@@ -4251,21 +4212,60 @@
         "preco_por_kg": 0
       },
       "atacadao": {
-        "nome": "Desinfetante Álcool Líquido Tupi Zerobac 46°INPM 1L",
-        "preco": 7.9,
-        "preco_por_kg": 7.9
+        "nome": "Alho Descascado 1kg",
+        "preco": 23.9,
+        "preco_por_kg": 23.9
       },
       "tenda": {
-        "nome": "Álcool Líquido Select Lavanda - 1L",
-        "preco": 6.09,
-        "preco_por_kg": 6.09
+        "nome": "Alho Resfriado Descascado Fast Garlic - Pacote 1kg",
+        "preco": 19.9,
+        "preco_por_kg": 19.9
       },
       "enxuto": {
-        "nome": "Álcool Líquido Safra Bactericida 46.2° 1l Neutro",
-        "preco": 9.9,
-        "preco_por_kg": 9.9
+        "nome": "Alho Nacional Granel 250g (aprox. 4 Unidades)",
+        "preco": 9.97,
+        "preco_por_kg": 39.88
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Giga"
+    },
+    {
+      "id": "41",
+      "carrefour": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "giga": {
+        "nome": "Polpa De Fruta Goiaba PolpaNorte Pacote 100g",
+        "preco": 1.73,
+        "preco_por_kg": 1.73
+      },
+      "covabra": {
+        "nome": "Polpa Fruta de Marchi Abacaxi com Hortelã 100g",
+        "preco": 4.9,
+        "preco_por_kg": 49
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Polpa de Fruta Polpanorte Cong Abacaxi com hortelã 100g",
+        "preco": 2.05,
+        "preco_por_kg": 20.5
+      },
+      "tenda": {
+        "nome": "Polpa de Fruta Abacaxi com Hortelã Select 100g",
+        "preco": 2.09,
+        "preco_por_kg": 20.9
+      },
+      "enxuto": {
+        "nome": "Polpa Congelada De Marchi Abacaxi Com Hortela 100g",
+        "preco": 4.99,
+        "preco_por_kg": 49.9
+      },
+      "mais_barato": "Giga"
     },
     {
       "id": "109",
@@ -4275,9 +4275,9 @@
         "preco_por_kg": 0
       },
       "giga": {
-        "nome": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "nome": "Areia Higiênica Gatos Grãos Finos Putz Kelco 4Kg",
+        "preco": 12.5,
+        "preco_por_kg": 12.5
       },
       "covabra": {
         "nome": "N/A",
@@ -4291,13 +4291,13 @@
       },
       "atacadao": {
         "nome": "Areia Higiênica para Gatos Gattino 4kg",
-        "preco": 4.99,
-        "preco_por_kg": 1.25
+        "preco": 5.99,
+        "preco_por_kg": 1.5
       },
       "tenda": {
-        "nome": "Areia para Gatos Classic Pipicat 4kg",
-        "preco": 10.9,
-        "preco_por_kg": 2.73
+        "nome": "Areia para Gatos Putz 4kg",
+        "preco": 11.9,
+        "preco_por_kg": 2.98
       },
       "enxuto": {
         "nome": "N/A",
@@ -4305,6 +4305,45 @@
         "preco_por_kg": 0
       },
       "mais_barato": "Atacadão"
+    },
+    {
+      "id": "111",
+      "carrefour": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "giga": {
+        "nome": "Alimento Para Gatos Adultos Frango Ao Molho Kitekat Sachê 70G",
+        "preco": 2.55,
+        "preco_por_kg": 2.55
+      },
+      "covabra": {
+        "nome": "Alimento para Gatos Whiskas Gatos Castrados Carne 2,7kg",
+        "preco": 55.99,
+        "preco_por_kg": 20.74
+      },
+      "paguemenos": {
+        "nome": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
+      },
+      "atacadao": {
+        "nome": "Alimento para Gatos Bast Cat Carne 1kg",
+        "preco": 9.98,
+        "preco_por_kg": 9.98
+      },
+      "tenda": {
+        "nome": "Alimento para Gatos Castrados Buddy Sabor Frango 900g",
+        "preco": 14.65,
+        "preco_por_kg": 16.28
+      },
+      "enxuto": {
+        "nome": "Alimento Para Gatos Adultos Special Cat Mix 3kg",
+        "preco": 62.9,
+        "preco_por_kg": 20.97
+      },
+      "mais_barato": "Giga"
     }
   ]
 }

@@ -2,8 +2,736 @@
   {
     "id": 1,
     "supermercado": "Carrefour",
-    "produto": "Pack Fórmula Infantil Nanlac Comfor 1,6Kg 2 Unidades Grátis 20% de Desconto na Segunda Lata",
-    "preco": 139.9,
-    "preco_por_kg": 87.44
+    "produto": "Fórmula Infantil NAN Comfor HMO de 0 a 6 meses 800g",
+    "preco": 74.2,
+    "preco_por_kg": 92.75
+  },
+  {
+    "id": 2,
+    "supermercado": "Carrefour",
+    "produto": "Ovo Branco Extra P.C. Iana Com 20 Unidades",
+    "preco": 9.99,
+    "preco_por_kg": 9.99
+  },
+  {
+    "id": 3,
+    "supermercado": "Carrefour",
+    "produto": "Batata Doce Roxa Carrefour Aprox. 600g",
+    "preco": 3.59,
+    "preco_por_kg": 5.98
+  },
+  {
+    "id": 4,
+    "supermercado": "Carrefour",
+    "produto": "Cebola Único Carrefour 1Kg",
+    "preco": 8,
+    "preco_por_kg": 8
+  },
+  {
+    "id": 5,
+    "supermercado": "Carrefour",
+    "produto": "Tomate Italiano Carrefour Aprox. 200g",
+    "preco": 4.39,
+    "preco_por_kg": 21.95
+  },
+  {
+    "id": 6,
+    "supermercado": "Carrefour",
+    "produto": "Pimentão Verde Carrefour Aprox. 250g",
+    "preco": 4.42,
+    "preco_por_kg": 17.68
+  },
+  {
+    "id": 7,
+    "supermercado": "Carrefour",
+    "produto": "Pimentão Verde Carrefour Aprox. 250g",
+    "preco": 4.42,
+    "preco_por_kg": 17.68
+  },
+  {
+    "id": 9,
+    "supermercado": "Carrefour",
+    "produto": "Pimentão Verde Carrefour Aprox. 250g",
+    "preco": 4.42,
+    "preco_por_kg": 17.68
+  },
+  {
+    "id": 10,
+    "supermercado": "Carrefour",
+    "produto": "Limão Tahiti Carrefour Aprox. 170g",
+    "preco": 2.36,
+    "preco_por_kg": 13.88
+  },
+  {
+    "id": 11,
+    "supermercado": "Carrefour",
+    "produto": "Vagem sem Semente Daucy 300g",
+    "preco": 11.59,
+    "preco_por_kg": 38.63
+  },
+  {
+    "id": 12,
+    "supermercado": "Carrefour",
+    "produto": "Abobrinha Italiana Carrefour Aprox. 400g",
+    "preco": 3.31,
+    "preco_por_kg": 8.28
+  },
+  {
+    "id": 13,
+    "supermercado": "Carrefour",
+    "produto": "Beterraba Carrefour Aprox. 300g",
+    "preco": 2.18,
+    "preco_por_kg": 7.27
+  },
+  {
+    "id": 14,
+    "supermercado": "Carrefour",
+    "produto": "Mandioquinha Carrefour Aprox. 300g",
+    "preco": 5,
+    "preco_por_kg": 16.67
+  },
+  {
+    "id": 16,
+    "supermercado": "Carrefour",
+    "produto": "Cenoura Carrefour Aprox. 250g",
+    "preco": 1.49,
+    "preco_por_kg": 5.96
+  },
+  {
+    "id": 17,
+    "supermercado": "Carrefour",
+    "produto": "Chuchu Carrefour Aprox. 400g",
+    "preco": 2.39,
+    "preco_por_kg": 5.97
+  },
+  {
+    "id": 18,
+    "supermercado": "Carrefour",
+    "produto": "Mandioquinha Carrefour Aprox. 300g",
+    "preco": 5,
+    "preco_por_kg": 16.67
+  },
+  {
+    "id": 19,
+    "supermercado": "Carrefour",
+    "produto": "Cheiro Verde Maço Carrefour",
+    "preco": 4.99,
+    "preco_por_kg": 4.99
+  },
+  {
+    "id": 20,
+    "supermercado": "Carrefour",
+    "produto": "Alface Crespa Carrefour Mercado Em Unidade",
+    "preco": 4.99,
+    "preco_por_kg": 4.99
+  },
+  {
+    "id": 21,
+    "supermercado": "Carrefour",
+    "produto": "Repolho Carrefour Aprox. 1kg",
+    "preco": 6.29,
+    "preco_por_kg": 6.29
+  },
+  {
+    "id": 23,
+    "supermercado": "Carrefour",
+    "produto": "Mamão Papaya Garantia de Origem Aprox. 500g",
+    "preco": 6.44,
+    "preco_por_kg": 12.88
+  },
+  {
+    "id": 24,
+    "supermercado": "Carrefour",
+    "produto": "Banana Nanica Carrefour Aprox. 600g",
+    "preco": 4.49,
+    "preco_por_kg": 7.48
+  },
+  {
+    "id": 25,
+    "supermercado": "Carrefour",
+    "produto": "Mini Tomate Mônica Uva Trebeschi",
+    "preco": 10.88,
+    "preco_por_kg": 10.88
+  },
+  {
+    "id": 26,
+    "supermercado": "Carrefour",
+    "produto": "Maçã Gala Carrefour Aprox. 200g",
+    "preco": 1.79,
+    "preco_por_kg": 8.95
+  },
+  {
+    "id": 27,
+    "supermercado": "Carrefour",
+    "produto": "Mexerica Murgote Aprox. 500g",
+    "preco": 3.49,
+    "preco_por_kg": 6.98
+  },
+  {
+    "id": 28,
+    "supermercado": "Carrefour",
+    "produto": "Margarina Cremosa com Sal Qualy 500g",
+    "preco": 5.98,
+    "preco_por_kg": 11.96
+  },
+  {
+    "id": 29,
+    "supermercado": "Carrefour",
+    "produto": "Leite Zero Lactose Semidesnatado Parmalat ZYMIL 1L",
+    "preco": 6.79,
+    "preco_por_kg": 6.79
+  },
+  {
+    "id": 30,
+    "supermercado": "Carrefour",
+    "produto": "Requeijão Light Zero Lactose Itambé Nolac Pote 400g",
+    "preco": 21.19,
+    "preco_por_kg": 52.98
+  },
+  {
+    "id": 31,
+    "supermercado": "Carrefour",
+    "produto": "Queijo Mussarela Carrefour Peça Aproximadamente 3,5 kg",
+    "preco": 157.11,
+    "preco_por_kg": 44.89
+  },
+  {
+    "id": 32,
+    "supermercado": "Carrefour",
+    "produto": "Presunto Cozido sem Capa Fatiado Aurora Aproximadamente 200 g",
+    "preco": 8.79,
+    "preco_por_kg": 43.95
+  },
+  {
+    "id": 33,
+    "supermercado": "Carrefour",
+    "produto": "Mortadela Tubular Sadilar Familiar Sadia 1 kg",
+    "preco": 16.69,
+    "preco_por_kg": 16.69
+  },
+  {
+    "id": 34,
+    "supermercado": "Carrefour",
+    "produto": "Batata Pré-Frita Palito Tradicional Congelada Bulnez Pacote 2kg",
+    "preco": 26.29,
+    "preco_por_kg": 13.14
+  },
+  {
+    "id": 35,
+    "supermercado": "Carrefour",
+    "produto": "Mandioca Swift 600g",
+    "preco": 15.89,
+    "preco_por_kg": 26.48
+  },
+  {
+    "id": 36,
+    "supermercado": "Carrefour",
+    "produto": "Mix 4 Legumes Congelado Viver 300 g",
+    "preco": 9.69,
+    "preco_por_kg": 2.42
+  },
+  {
+    "id": 37,
+    "supermercado": "Carrefour",
+    "produto": "Água de Coco Coco Quadrado Com 1L",
+    "preco": 5.98,
+    "preco_por_kg": 5.98
+  },
+  {
+    "id": 38,
+    "supermercado": "Carrefour",
+    "produto": "Leite Fermentado Yakult 40 light 80g 6 Unidades",
+    "preco": 16.29,
+    "preco_por_kg": 0.41
+  },
+  {
+    "id": 39,
+    "supermercado": "Carrefour",
+    "produto": "Iogurte Semidesnatado Fazenda Bela Vista Morango com Polpa 500g",
+    "preco": 7.98,
+    "preco_por_kg": 15.96
+  },
+  {
+    "id": 40,
+    "supermercado": "Carrefour",
+    "produto": "Polpa de Acerola Congelada De Marchi 100 g",
+    "preco": 1.99,
+    "preco_por_kg": 19.9
+  },
+  {
+    "id": 42,
+    "supermercado": "Carrefour",
+    "produto": "Arroz Tipo 1 Seletto Tradicional 5kg",
+    "preco": 16.99,
+    "preco_por_kg": 3.4
+  },
+  {
+    "id": 43,
+    "supermercado": "Carrefour",
+    "produto": "Feijao Preto Carrefour 1 Kg",
+    "preco": 5.98,
+    "preco_por_kg": 5.98
+  },
+  {
+    "id": 44,
+    "supermercado": "Carrefour",
+    "produto": "Macarrão Espaguete de Arroz Urbano 500g",
+    "preco": 4.99,
+    "preco_por_kg": 9.98
+  },
+  {
+    "id": 45,
+    "supermercado": "Carrefour",
+    "produto": "Macarrão Penne Urbano Arroz Integral 500g",
+    "preco": 7.09,
+    "preco_por_kg": 14.18
+  },
+  {
+    "id": 46,
+    "supermercado": "Carrefour",
+    "produto": "Macarrão Parafuso Zero Glúten Massa de Arroz e Feijão Urbano 500 g",
+    "preco": 8.09,
+    "preco_por_kg": 16.18
+  },
+  {
+    "id": 47,
+    "supermercado": "Carrefour",
+    "produto": "Queijo Parmesão Ralado Quatá Pacote 50g",
+    "preco": 4.99,
+    "preco_por_kg": 99.8
+  },
+  {
+    "id": 48,
+    "supermercado": "Carrefour",
+    "produto": "Tomate Pelado Carrefour Original 400g",
+    "preco": 8.99,
+    "preco_por_kg": 22.47
+  },
+  {
+    "id": 49,
+    "supermercado": "Carrefour",
+    "produto": "Molho de Tomate Pomodoro Tradicional Cica Sachê 300g",
+    "preco": 1.58,
+    "preco_por_kg": 5.27
+  },
+  {
+    "id": 50,
+    "supermercado": "Carrefour",
+    "produto": "Azeite Terras de Camões Extra Virgem Frutado 500ml",
+    "preco": 22.8,
+    "preco_por_kg": 45.6
+  },
+  {
+    "id": 51,
+    "supermercado": "Carrefour",
+    "produto": "Azeitonas Verdes sem Caroço Carrefour 120g",
+    "preco": 7.09,
+    "preco_por_kg": 59.08
+  },
+  {
+    "id": 52,
+    "supermercado": "Carrefour",
+    "produto": "Molho Shoyu Cepêra 1,01Kg",
+    "preco": 15.99,
+    "preco_por_kg": 15.83
+  },
+  {
+    "id": 53,
+    "supermercado": "Carrefour",
+    "produto": "Tempero Tradicional Ajinomoto 500g",
+    "preco": 43.38,
+    "preco_por_kg": 86.76
+  },
+  {
+    "id": 54,
+    "supermercado": "Carrefour",
+    "produto": "Farofa de Mandioca Temperada Kodilar 500g",
+    "preco": 8.39,
+    "preco_por_kg": 16.78
+  },
+  {
+    "id": 55,
+    "supermercado": "Carrefour",
+    "produto": "Amido de Milho Confiare 200g",
+    "preco": 4.89,
+    "preco_por_kg": 24.45
+  },
+  {
+    "id": 56,
+    "supermercado": "Carrefour",
+    "produto": "Óleo de Soja Confiare 900ml",
+    "preco": 7.09,
+    "preco_por_kg": 7.88
+  },
+  {
+    "id": 57,
+    "supermercado": "Carrefour",
+    "produto": "Vinagre de Álcool Toscano 750ml",
+    "preco": 2.48,
+    "preco_por_kg": 3.31
+  },
+  {
+    "id": 58,
+    "supermercado": "Carrefour",
+    "produto": "Milho Verde Ferrara 800g",
+    "preco": 9.89,
+    "preco_por_kg": 12.36
+  },
+  {
+    "id": 59,
+    "supermercado": "Carrefour",
+    "produto": "Seleta de Legumes Bulnez Lata 170g",
+    "preco": 3.69,
+    "preco_por_kg": 21.71
+  },
+  {
+    "id": 60,
+    "supermercado": "Carrefour",
+    "produto": "Sardinha Óleo Coqueiro 125g",
+    "preco": 7.59,
+    "preco_por_kg": 60.72
+  },
+  {
+    "id": 61,
+    "supermercado": "Carrefour",
+    "produto": "Açúcar Demerara Orgânico La Terre 1Kg",
+    "preco": 8.09,
+    "preco_por_kg": 8.09
+  },
+  {
+    "id": 62,
+    "supermercado": "Carrefour",
+    "produto": "Açúcar Mascavo DaColônia 500g",
+    "preco": 5.29,
+    "preco_por_kg": 10.58
+  },
+  {
+    "id": 63,
+    "supermercado": "Carrefour",
+    "produto": "Sal Refinado Globo 1 kg",
+    "preco": 2.19,
+    "preco_por_kg": 2.19
+  },
+  {
+    "id": 64,
+    "supermercado": "Carrefour",
+    "produto": "Suco Concentrado de Caju Da Fruta 1 Litro",
+    "preco": 9.79,
+    "preco_por_kg": 9.79
+  },
+  {
+    "id": 65,
+    "supermercado": "Carrefour",
+    "produto": "Ketchup Tradicional Cepêra 1,01 kg",
+    "preco": 7.98,
+    "preco_por_kg": 7.9
+  },
+  {
+    "id": 66,
+    "supermercado": "Carrefour",
+    "produto": "Maionese Arisco Tradicional 500g",
+    "preco": 7.19,
+    "preco_por_kg": 14.38
+  },
+  {
+    "id": 67,
+    "supermercado": "Carrefour",
+    "produto": "Mostarda Amarela Cepêra Garrafa 1,01 kg",
+    "preco": 9.99,
+    "preco_por_kg": 9.89
+  },
+  {
+    "id": 68,
+    "supermercado": "Carrefour",
+    "produto": "Leite Condensado Semi Desnatado Campos Jordão Caixa 395g",
+    "preco": 5.98,
+    "preco_por_kg": 15.14
+  },
+  {
+    "id": 69,
+    "supermercado": "Carrefour",
+    "produto": "Creme de Leite Carrefour 200g",
+    "preco": 2.99,
+    "preco_por_kg": 14.95
+  },
+  {
+    "id": 70,
+    "supermercado": "Carrefour",
+    "produto": "Café em Cápsula Nescafé Dolce Gusto Mochaccino Avelã 10 Cápsulas",
+    "preco": 27.99,
+    "preco_por_kg": 27.99
+  },
+  {
+    "id": 71,
+    "supermercado": "Carrefour",
+    "produto": "Café Torrado e Moído Caboclo Tradicional Almofada 500 g",
+    "preco": 18.99,
+    "preco_por_kg": 37.98
+  },
+  {
+    "id": 72,
+    "supermercado": "Carrefour",
+    "produto": "Chá de Camomila Leão Fuze - 15 Sachês",
+    "preco": 7.19,
+    "preco_por_kg": 7.19
+  },
+  {
+    "id": 73,
+    "supermercado": "Carrefour",
+    "produto": "Pipoca para Micro-Ondas Manteiga de Cinema Yoki Pacote 100g",
+    "preco": 4.59,
+    "preco_por_kg": 45.9
+  },
+  {
+    "id": 74,
+    "supermercado": "Carrefour",
+    "produto": "Macarrão Instantâneo a Base de Arroz Bifum Sabor Legumes 67g",
+    "preco": 5.98,
+    "preco_por_kg": 89.25
+  },
+  {
+    "id": 75,
+    "supermercado": "Carrefour",
+    "produto": "Flocão de Milho Urbano Com 500g",
+    "preco": 3.29,
+    "preco_por_kg": 6.58
+  },
+  {
+    "id": 76,
+    "supermercado": "Carrefour",
+    "produto": "Pão de Forma Integral Wickbold 500g",
+    "preco": 6.89,
+    "preco_por_kg": 13.78
+  },
+  {
+    "id": 77,
+    "supermercado": "Carrefour",
+    "produto": "Tapioca Carrefour 500g",
+    "preco": 3.98,
+    "preco_por_kg": 7.96
+  },
+  {
+    "id": 78,
+    "supermercado": "Carrefour",
+    "produto": "Desinfetante Líquido Lysoform Original 2L",
+    "preco": 19.99,
+    "preco_por_kg": 9.99
+  },
+  {
+    "id": 79,
+    "supermercado": "Carrefour",
+    "produto": "Álcool Liquido Com Bicarbonato Zulu 1l",
+    "preco": 9.89,
+    "preco_por_kg": 9.89
+  },
+  {
+    "id": 80,
+    "supermercado": "Carrefour",
+    "produto": "Limpador Multiuso Ypê Desengordurante 500ml",
+    "preco": 3.12,
+    "preco_por_kg": 6.24
+  },
+  {
+    "id": 81,
+    "supermercado": "Carrefour",
+    "produto": "Removedor de Esmalte Seduction Zulu 500ml",
+    "preco": 15.99,
+    "preco_por_kg": 31.98
+  },
+  {
+    "id": 82,
+    "supermercado": "Carrefour",
+    "produto": "Aromatizador Bom Ar Click Spray Refil Leve 3 Pague 2 Campos de Lavanda",
+    "preco": 39.09,
+    "preco_por_kg": 39.09
+  },
+  {
+    "id": 83,
+    "supermercado": "Carrefour",
+    "produto": "Lâmpada LED Bulbo 4,8 W Branca Bivolt E27 Galaxy LED A60",
+    "preco": 8.99,
+    "preco_por_kg": 332.96
+  },
+  {
+    "id": 84,
+    "supermercado": "Carrefour",
+    "produto": "Saco de Lixo Bulnez Super Econômico Preto 100L 10 Unidades",
+    "preco": 7.99,
+    "preco_por_kg": 0.08
+  },
+  {
+    "id": 85,
+    "supermercado": "Carrefour",
+    "produto": "Saco de Lixo Bulnez Super Econômico Preto 50L 20 Unidades",
+    "preco": 5.99,
+    "preco_por_kg": 0.12
+  },
+  {
+    "id": 86,
+    "supermercado": "Carrefour",
+    "produto": "Água Sanitária Carrefour 2 Litros",
+    "preco": 3.69,
+    "preco_por_kg": 1.84
+  },
+  {
+    "id": 87,
+    "supermercado": "Carrefour",
+    "produto": "Lava-Roupas Líquido Lavanda Omo 3L",
+    "preco": 47.03,
+    "preco_por_kg": 15.68
+  },
+  {
+    "id": 88,
+    "supermercado": "Carrefour",
+    "produto": "Amaciante Carrefour Essential Classic 2 litros",
+    "preco": 9.49,
+    "preco_por_kg": 4.75
+  },
+  {
+    "id": 89,
+    "supermercado": "Carrefour",
+    "produto": "Detergente Liquido Clear Ype 5 L",
+    "preco": 17.75,
+    "preco_por_kg": 3.55
+  },
+  {
+    "id": 90,
+    "supermercado": "Carrefour",
+    "produto": "Limpador Multiuso Ypê Desengordurante 500ml",
+    "preco": 3.12,
+    "preco_por_kg": 6.24
+  },
+  {
+    "id": 91,
+    "supermercado": "Carrefour",
+    "produto": "Limpa Piso com Cloro Carrefour Limpeza Pesada Original 1 Litro",
+    "preco": 9.19,
+    "preco_por_kg": 9.19
+  },
+  {
+    "id": 92,
+    "supermercado": "Carrefour",
+    "produto": "Desinfetante Búfalo Lavanda 2 Litros",
+    "preco": 7.29,
+    "preco_por_kg": 3.65
+  },
+  {
+    "id": 93,
+    "supermercado": "Carrefour",
+    "produto": "Esponja Multiuso Bombril 1 Unidade",
+    "preco": 2.19,
+    "preco_por_kg": 2.19
+  },
+  {
+    "id": 94,
+    "supermercado": "Carrefour",
+    "produto": "Esponja Multiuso Bombril 1 Unidade",
+    "preco": 2.19,
+    "preco_por_kg": 2.19
+  },
+  {
+    "id": 95,
+    "supermercado": "Carrefour",
+    "produto": "Fralda Descartável Infantil Huggies Máxima Proteção XG 12 a 15kg Pacote 56 Unidades Leve Mais Pague Menos",
+    "preco": 125.49,
+    "preco_por_kg": 8.37
+  },
+  {
+    "id": 96,
+    "supermercado": "Carrefour",
+    "produto": "Papel Higiênico Folha Dupla 30 Metros Carrefour Neutro com 4 Unidades",
+    "preco": 7.29,
+    "preco_por_kg": 7.29
+  },
+  {
+    "id": 97,
+    "supermercado": "Carrefour",
+    "produto": "Detergente Sanitário Pastilha Adesivo Floral Pato 3 Unidades",
+    "preco": 10.89,
+    "preco_por_kg": 10.89
+  },
+  {
+    "id": 98,
+    "supermercado": "Carrefour",
+    "produto": "Escova Dental Carrefour Soft Intensive Care 2 unidades",
+    "preco": 12.99,
+    "preco_por_kg": 12.99
+  },
+  {
+    "id": 99,
+    "supermercado": "Carrefour",
+    "produto": "Creme Dental Colgate Tripla Ação 180g",
+    "preco": 12.09,
+    "preco_por_kg": 67.17
+  },
+  {
+    "id": 100,
+    "supermercado": "Carrefour",
+    "produto": "Sabonete Líquido para as Mãos Palmolive Naturals Suavidade Delicada 900ml",
+    "preco": 27.18,
+    "preco_por_kg": 30.2
+  },
+  {
+    "id": 101,
+    "supermercado": "Carrefour",
+    "produto": "Sabonete Líquido Dove Nutricao profunda 250ml",
+    "preco": 15.9,
+    "preco_por_kg": 63.6
+  },
+  {
+    "id": 102,
+    "supermercado": "Carrefour",
+    "produto": "Sabonete em Barra para Bebê Pom Pom Loção Hidratante 80g",
+    "preco": 5.19,
+    "preco_por_kg": 64.88
+  },
+  {
+    "id": 103,
+    "supermercado": "Carrefour",
+    "produto": "Gel Ny Looks Fix Fator 1 240g",
+    "preco": 13.59,
+    "preco_por_kg": 56.63
+  },
+  {
+    "id": 104,
+    "supermercado": "Carrefour",
+    "produto": "Hastes Flexíveis Piquitucho 68 Unidades",
+    "preco": 2.09,
+    "preco_por_kg": 2.09
+  },
+  {
+    "id": 105,
+    "supermercado": "Carrefour",
+    "produto": "Lenço Umedecido Carrefour Hora de Dormir 48 Lenços",
+    "preco": 7.69,
+    "preco_por_kg": 0.16
+  },
+  {
+    "id": 106,
+    "supermercado": "Carrefour",
+    "produto": "Algodão Quadrado Piquitucho 50 Unidades",
+    "preco": 13.09,
+    "preco_por_kg": 13.09
+  },
+  {
+    "id": 107,
+    "supermercado": "Carrefour",
+    "produto": "Enxaguante Bucal Hortelã Listerine Cool Mint 1,5l Leve Mais Pague Menos",
+    "preco": 62.49,
+    "preco_por_kg": 41.66
+  },
+  {
+    "id": 108,
+    "supermercado": "Carrefour",
+    "produto": "Bisnaguinha Kim 300g",
+    "preco": 4.79,
+    "preco_por_kg": 15.97
+  },
+  {
+    "id": 110,
+    "supermercado": "Carrefour",
+    "produto": "Fubá Yoki Mimoso 1Kg",
+    "preco": 11.19,
+    "preco_por_kg": 11.19
   }
 ]
