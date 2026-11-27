@@ -1,4 +1,4 @@
-name: Scraper Preços TESTE
+name: Scraper Preços TESTE HORTOLÂNDIA 
 
 on:
   schedule:
@@ -24,17 +24,17 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      # --- BLOCO 1: HORTOLÂNDIA (APENAS GOODBOM ATIVO PARA TESTE) ---
+      # --- BLOCO 1: HORTOLÂNDIA (ATIVO) ---
       - name: 🏠 Executar Scrapers Hortolândia
         run: |
-          echo "Iniciando captura de Hortolândia (Teste Goodbom)..."
-          # node scrapers/hortolandia/scraper_tenda.js
+          echo "Iniciando captura de Hortolândia..."
+          node scrapers/hortolandia/scraper_tenda.js
           node scrapers/hortolandia/scraper_goodbom.js
-          # node scrapers/hortolandia/scraper_arena.js
-          # node scrapers/hortolandia/scraper_savegnago.js
+          node scrapers/hortolandia/scraper_arena.js
+          node scrapers/hortolandia/scraper_savegnago.js
           node scrapers/hortolandia/hortolandia_compare.js
 
-      # --- BLOCO 2: CAMPINAS (COMENTADO PARA TESTE) ---
+      # --- BLOCO 2: CAMPINAS (DESATIVADO) ---
       # - name: 🏢 Executar Scrapers Campinas
       #   run: |
       #     echo "Iniciando captura de Campinas..."
@@ -55,7 +55,7 @@ jobs:
           git add docs/prices/*.json
           
           # Tenta o commit; se não houver mudanças, segue adiante
-          git commit -m "Preços atualizados: Teste Goodbom [skip ci]" || true
+          git commit -m "Preços atualizados: Hortolândia [skip ci]" || true
           
           # ✅ Resolve o erro de 'rejected' baixando mudanças remotas antes do push
           git pull --rebase origin main
@@ -63,3 +63,4 @@ jobs:
           git push https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} HEAD:main
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          
