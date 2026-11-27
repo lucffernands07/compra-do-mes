@@ -1,19 +1,15 @@
 const puppeteer = require("puppeteer");
 const fs = require("fs");
 const path = require("path");
+const { avaliarCandidato, normalizarTexto } = require("../filtro_produtos");
 
 // ✅ CORREÇÃO: Sobe dois níveis para achar a raiz a partir de scrapers/hortolandia/
 const produtosTxtPath = path.resolve(__dirname, "..", "..", "products.txt");
 const outDir = path.resolve(__dirname, "..", "..", "docs", "prices");
 
-function normalizar(txt) {
-  if (!txt) return "";
-  return txt.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
-}
-
 function extrairPeso(nome) {
   const n = nome.toLowerCase();
-  const match = n.match(/(\d+[.,]?\d*)\s*(g|kg|ml|l)/);
+  const match = n.match(/(\d+[.,]?\d*)\s*(g|kg|ml|l)\b/);
   if (!match) return 1;
   let qtd = parseFloat(match[1].replace(",", "."));
   const unidade = match[2];
@@ -23,19 +19,26 @@ function extrairPeso(nome) {
 
 function parsePreco(txt) {
   if (!txt) return 0;
-  const n = parseFloat(txt.replace("R$", "").replace(/\s/g, "").replace(",", ".").replace(/[^\d.]/g, ""));
-  return isNaN(n) ? 0 : n;
+  const limpo = txt
+    .replace(/\u00a0/g, " ")
+    .replace(/R\$/gi, "")
+    .replace(/\s+/g, "")
+    .replace(/\.(?=\d{3}(?:,|$))/g, "")
+    .replace(",", ".")
+    .replace(/[^\d.]/g, "");
+  const n = parseFloat(limpo);
+  return Number.isFinite(n) ? n : 0;
 }
 
 async function main() {
-  const browser = await puppeteer.launch({ 
-    headless: "new", 
-    args: ["--no-sandbox", "--disable-setuid-sandbox"] 
+  const browser = await puppeteer.launch({
+    headless: "new",
+    args: ["--no-sandbox", "--disable-setuid-sandbox"]
   });
   const page = await browser.newPage();
-  
+
   // User Agent para evitar bloqueios
-  await page.setUserAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36');
+  await page.setUserAgent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36");
 
   if (!fs.existsSync(produtosTxtPath)) {
     console.error(`❌ products.txt não encontrado em: ${produtosTxtPath}`);
@@ -46,7 +49,7 @@ async function main() {
   const linhasProdutos = fs.readFileSync(produtosTxtPath, "utf-8")
     .split("\n")
     .map(l => l.trim())
-    .filter(l => l && !l.startsWith("#")); 
+    .filter(l => l && !l.startsWith("#"));
 
   const resultado = [];
   let totalEncontrados = 0;
@@ -60,8 +63,8 @@ async function main() {
       for (const termoOriginal of termosParaTentar) {
         if (achouAlgumNestaLinha) break;
 
-        let termoParaBusca = termoOriginal.replace(/\bkg\b/gi, "").replace(/\bg\b/gi, "").trim();
-        const termoNorm = normalizar(termoParaBusca);
+        const termoParaBusca = termoOriginal.replace(/\b(kg|g|ml|l)\b/gi, "").replace(/\s+/g, " ").trim();
+        const termoNorm = normalizarTexto(termoParaBusca);
 
         console.log(`🔍 [Arena] Buscando: ${termoParaBusca}`);
 
@@ -75,37 +78,42 @@ async function main() {
           await page.mouse.wheel({ deltaY: 400 });
           await new Promise(r => setTimeout(r, 1000));
         } catch (e) {
-          continue; 
+          continue;
         }
 
         const items = await page.evaluate(() => {
           const cards = Array.from(document.querySelectorAll(".productCard"));
           return cards.slice(0, 15).map(card => {
             const nome = card.querySelector("span.productCard__title")?.innerText.trim() || "";
-            let precoTxt = card.querySelector("span.productPrice__price")?.innerText || 
+            let precoTxt = card.querySelector("span.productPrice__price")?.innerText ||
                            card.querySelector(".price")?.innerText || "0";
             return { nome, precoTxt };
           });
         });
 
-        const filtrados = items.map(item => ({
-          nome: item.nome,
-          preco: parsePreco(item.precoTxt),
-          peso_kg: extrairPeso(item.nome)
-        })).filter(item => {
-          const nomeNorm = normalizar(item.nome);
-          if (!termoNorm.includes('suina') && nomeNorm.includes('suina')) return false;
-          if (!termoNorm.includes('oleo') && nomeNorm.includes('oleo')) return false;
-
-          const palavrasBusca = termoNorm.split(" ").filter(w => w.length >= 3);
-          return item.preco > 0 && palavrasBusca.every(pal => nomeNorm.includes(pal.substring(0, 3)));
-        });
+        const filtrados = items
+          .map(item => {
+            const preco = parsePreco(item.precoTxt);
+            const pesoKg = extrairPeso(item.nome);
+            const avaliacao = avaliarCandidato(termoParaBusca, item.nome);
+            return {
+              nome: item.nome,
+              preco,
+              peso_kg: pesoKg,
+              preco_por_kg: +(preco / pesoKg).toFixed(2),
+              valido: avaliacao.valido,
+              score: avaliacao.score
+            };
+          })
+          .filter(item => {
+            if (item.preco <= 0 || !item.valido) return false;
+            const nomeNorm = normalizarTexto(item.nome);
+            if (!termoNorm.includes("oleo") && nomeNorm.includes("oleo")) return false;
+            return true;
+          });
 
         if (filtrados.length > 0) {
-          const maisBarato = filtrados.map(item => ({
-            ...item,
-            preco_por_kg: parseFloat((item.preco / item.peso_kg).toFixed(2))
-          })).sort((a, b) => a.preco_por_kg - b.preco_por_kg)[0];
+          const maisBarato = filtrados.sort((a, b) => (b.score - a.score) || (a.preco_por_kg - b.preco_por_kg))[0];
 
           totalEncontrados++;
           resultado.push({
@@ -116,14 +124,14 @@ async function main() {
             preco_por_kg: maisBarato.preco_por_kg
           });
 
-          console.log(`✅ ${maisBarato.nome} - R$ ${maisBarato.preco.toFixed(2)}`);
+          console.log(`✅ ${maisBarato.nome} - R$ ${maisBarato.preco.toFixed(2)} (score: ${maisBarato.score})`);
           achouAlgumNestaLinha = true;
         }
       }
     }
 
     if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
-    
+
     // ✅ Caminho de salvamento organizado
     fs.writeFileSync(
       path.join(outDir, "prices_arena.json"),
@@ -140,4 +148,3 @@ async function main() {
 }
 
 main();
-            
