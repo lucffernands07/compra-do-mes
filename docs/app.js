@@ -2,10 +2,10 @@ async function carregarDados() {
   const resultadoDiv = document.getElementById("resultado");
   const selectCidade = document.getElementById("selectCidade");
   const subtitulo = document.getElementById("subtitulo-cidade");
-  
+
   const cidade = selectCidade.value;
   resultadoDiv.innerHTML = '<div style="text-align:center; padding:50px;">Carregando preços...</div>';
-  
+
   subtitulo.innerText = cidade === "campinas" ? "Campinas - SP" : "Hortolândia - SP";
 
   const jsonFile = cidade === "campinas" ? "compare_campinas.json" : "compare_hortolandia.json";
@@ -29,26 +29,44 @@ async function carregarDados() {
       return Number.isFinite(n) ? n : 0;
     };
 
-    // Identifica as chaves das lojas (ex: giga, tenda, carrefour)
-    const lojasChaves = Object.keys(produtosBase[0] || {}).filter(k => 
-      !['id', 'mais_barato', 'produto', 'preco', 'preco_por_kg'].includes(k)
-                                                                  && k !== 'giga' //Para ativar Giga, apague essa linnha
-    );
+    // Identifica as chaves das lojas e ignora lojas sem dados válidos
+    const lojasChaves = Object.keys(produtosBase[0] || {}).filter(k => {
+      if (['id', 'mais_barato', 'produto', 'preco', 'preco_por_kg'].includes(k)) return false;
+      if (k === 'giga') return false; // Para ativar Giga, apague essa linha
 
-    // ✅ FILTRAGEM: Apenas produtos presentes em TODAS as lojas
+      const labelBusca = ("encontrados" + k).toLowerCase();
+      const chaveRealNoJson = Object.keys(data).find(prop => prop.toLowerCase() === labelBusca);
+      const encontradosQtd = chaveRealNoJson ? toNumber(data[chaveRealNoJson]) : 0;
+      const temItemValido = produtosBase.some(p => toNumber(p[k]?.preco_por_kg) > 0);
+
+      return encontradosQtd > 0 || temItemValido;
+    });
+
+    if (lojasChaves.length < 2) {
+      resultadoDiv.innerHTML = '<div class="card-destaque">⚠️ Mercados insuficientes com dados válidos para comparação.</div>';
+      return;
+    }
+
+    // ✅ FILTRAGEM: Produtos presentes em PELO MENOS 2 lojas ativas com preço por Kg/L > 0
     const produtosComuns = produtosBase.filter(p => {
-      return lojasChaves.every(loja => toNumber(p[loja]?.preco_por_kg) > 0);
+      const lojasComProduto = lojasChaves.filter(loja => toNumber(p[loja]?.preco_por_kg) > 0);
+      return lojasComProduto.length >= 2;
     });
 
     if (produtosComuns.length === 0) {
-      resultadoDiv.innerHTML = '<div class="card-destaque">⚠️ Nenhum produto em comum entre todos os mercados para comparação.</div>';
+      resultadoDiv.innerHTML = '<div class="card-destaque">⚠️ Nenhum produto em comum entre os mercados para comparação.</div>';
       return;
     }
 
     // --- CÁLCULO DO RANKING POR KG/L ---
     const ranking = lojasChaves.map(chave => {
-      // 1. Soma da cesta usando PRECO_POR_KG para comparação justa
-      const somaCestaComum = produtosComuns.reduce((acc, p) => acc + toNumber(p[chave]?.preco_por_kg), 0);
+      // 1. Soma da cesta usando PRECO_POR_KG nos itens disponíveis na loja
+      const somaCestaComum = produtosComuns.reduce((acc, p) => {
+        const valorKg = toNumber(p[chave]?.preco_por_kg);
+        return acc + (valorKg > 0 ? valorKg : 0);
+      }, 0);
+
+      const itensNaLoja = produtosComuns.filter(p => toNumber(p[chave]?.preco_por_kg) > 0).length;
 
       // 2. Localização inteligente da contagem (Resolve Pague Menos e nomes compostos)
       const labelBusca = ("encontrados" + chave).toLowerCase();
@@ -62,7 +80,7 @@ async function carregarDados() {
         id: chave,
         nomeExibicao: nomeExibicao,
         total: somaCestaComum,
-        comprados: produtosComuns.length,
+        comprados: itensNaLoja,
         encontrados: totalIndividual
       };
     });
@@ -77,7 +95,7 @@ async function carregarDados() {
     // ✅ 1. TABELA DE RANKING (Total por Kg/L)
     const tabelaTotais = `
       <div class="titulo-sessao">
-        <h2>Ranking: Itens em Comum</h2>
+        <h2>Ranking: Itens em Comum (2+ mercados)</h2>
       </div>
       <table>
         <thead>
@@ -93,7 +111,7 @@ async function carregarDados() {
             <tr class="${index === 0 ? 'mais-barato' : ''}">
               <td>${index + 1}º</td>
               <td style="text-align:left;"><strong>${loja.nomeExibicao}</strong></td>
-              <td>R$ ${loja.total.toLocaleString('pt-BR', {minimumFractionDigits: 2})}</td>
+              <td>R$ ${loja.total.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</td>
               <td style="font-size: 0.9em; color: #666;">${loja.comprados} / ${loja.encontrados}</td>
             </tr>
           `).join('')}
@@ -105,7 +123,7 @@ async function carregarDados() {
     const cardDestaque = `
       <div class="card-destaque">
         <span class="vencedor-nome">🏆 Líder em Economia: ${maisBaratoName}</span>
-        <span class="total-produtos">Cesta comparada: <strong>${produtosComuns.length} produtos em todos</strong></span>
+        <span class="total-produtos">Cesta comparada: <strong>${produtosComuns.length} produtos em 2+ mercados</strong></span>
       </div>
       <div class="titulo-sessao">
         <h2>Melhores ofertas da cesta: ${maisBaratoName}</h2>
@@ -115,14 +133,16 @@ async function carregarDados() {
 
     const listaProdutos = `
       <ul>
-        ${produtosComuns.map(p => {
+        ${produtosComuns
+          .filter(p => toNumber(p[maisBaratoKey]?.preco_por_kg) > 0)
+          .map(p => {
             const item = p[maisBaratoKey];
             return `
               <li class="item">
                 <strong>${item.nome}</strong>
                 <div class="preco-container">
-                  <span class="preco">R$ ${toNumber(item.preco).toLocaleString('pt-BR', {minimumFractionDigits: 2})}</span>
-                  <span class="valor-emb" style="color: #2e7d32; font-weight: bold;">Kg/L: R$ ${toNumber(item.preco_por_kg).toLocaleString('pt-BR', {minimumFractionDigits: 2})}</span>
+                  <span class="preco">R$ ${toNumber(item.preco).toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</span>
+                  <span class="valor-emb" style="color: #2e7d32; font-weight: bold;">Kg/L: R$ ${toNumber(item.preco_por_kg).toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</span>
                 </div>
               </li>`;
           }).join("")}
