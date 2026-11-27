@@ -155,9 +155,10 @@ async function carregarDados() {
           .filter(p => toNumber(p[maisBaratoKey]?.preco_por_kg) > 0)
           .map(p => {
             const item = p[maisBaratoKey];
+            const nomeProduto = item.nome || item.produto || item.titulo || "Produto sem nome";
             return `
               <li class="item">
-                <strong>${item.nome}</strong>
+                <strong>${nomeProduto}</strong>
                 <div class="preco-container">
                   <span class="preco">R$ ${toNumber(item.preco).toLocaleString("pt-BR", { minimumFractionDigits: 2 })}</span>
                   <span class="valor-emb" style="color: #2e7d32; font-weight: bold;">Kg/L: R$ ${toNumber(item.preco_por_kg).toLocaleString("pt-BR", { minimumFractionDigits: 2 })}</span>
@@ -187,4 +188,3 @@ if ("serviceWorker" in navigator) {
 }
 
 carregarDados();
-                 
