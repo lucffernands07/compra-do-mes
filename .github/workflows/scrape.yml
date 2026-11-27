@@ -24,7 +24,7 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      # --- BLOCO 1: HORTOLÂNDIA (COMENTADO) ---
+      # --- BLOCO 1: HORTOLÂNDIA ---
       - name: 🏠 Executar Scrapers Hortolândia
         run: |
           echo "Iniciando captura de Hortolândia..."
@@ -34,10 +34,10 @@ jobs:
           node scrapers/hortolandia/scraper_savegnago.js
           node scrapers/hortolandia/hortolandia_compare.js
 
-      # --- BLOCO 2: CAMPINAS (APENAS ENXUTO E COMPARE ATIVOS) ---
+      # --- BLOCO 2: CAMPINAS ---
       - name: 🏢 Executar Scrapers Campinas
         run: |
-          echo "Iniciando captura de Campinas (Teste Enxuto)..."
+          echo "Iniciando captura de Campinas..."
           node scrapers/campinas/scraper_carrefour.js
           node scrapers/campinas/scraper_giga.js
           node scrapers/campinas/scraper_covabra.js
@@ -55,7 +55,7 @@ jobs:
           git add docs/prices/*.json
           
           # Tenta o commit; se não houver mudanças, segue adiante
-          git commit -m "Preços atualizados: Teste Enxuto [skip ci]" || true
+          git commit -m "Preços atualizados: Hortolândia e Campinas [skip ci]" || true
           
           # ✅ Resolve o erro de 'rejected' baixando mudanças remotas antes do push
           git pull --rebase origin main
