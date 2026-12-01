@@ -87,22 +87,22 @@
     "id": 13,
     "supermercado": "Arena",
     "produto": "Ovos Iana Grande Branco Graciana Queens Eggs Com 10 Unidades",
-    "preco": 8.99,
-    "preco_por_kg": 8.99
+    "preco": 6.99,
+    "preco_por_kg": 6.99
   },
   {
     "id": 14,
     "supermercado": "Arena",
     "produto": "Batata-Doce Rosada Kg",
-    "preco": 5.79,
-    "preco_por_kg": 5.79
+    "preco": 4.99,
+    "preco_por_kg": 4.99
   },
   {
     "id": 15,
     "supermercado": "Arena",
-    "produto": "Cebola Saco 10kg",
-    "preco": 49.9,
-    "preco_por_kg": 4.99
+    "produto": "Cebola Kg",
+    "preco": 9.9,
+    "preco_por_kg": 9.9
   },
   {
     "id": 16,
@@ -128,9 +128,9 @@
   {
     "id": 20,
     "supermercado": "Arena",
-    "produto": "Beterraba Kg",
-    "preco": 4.99,
-    "preco_por_kg": 4.99
+    "produto": "Beterraba E Cenoura Natural Salads Higienizado 300g",
+    "preco": 5.98,
+    "preco_por_kg": 19.93
   },
   {
     "id": 21,
@@ -159,6 +159,13 @@
     "produto": "Cheiro Verde Jw Unid.",
     "preco": 3.99,
     "preco_por_kg": 3.99
+  },
+  {
+    "id": 25,
+    "supermercado": "Arena",
+    "produto": "Alface Americana Jw 170g",
+    "preco": 5.89,
+    "preco_por_kg": 34.65
   },
   {
     "id": 26,
@@ -192,8 +199,8 @@
     "id": 30,
     "supermercado": "Arena",
     "produto": "Banana Nanica Kg",
-    "preco": 6.79,
-    "preco_por_kg": 6.79
+    "preco": 4.98,
+    "preco_por_kg": 4.98
   },
   {
     "id": 32,
@@ -247,9 +254,9 @@
   {
     "id": 40,
     "supermercado": "Arena",
-    "produto": "Batata Congeladal Uai 2kg",
-    "preco": 21.39,
-    "preco_por_kg": 10.7
+    "produto": "Batata Congelada Tajá Foods Tradiconal 1,5kg",
+    "preco": 16.9,
+    "preco_por_kg": 11.27
   },
   {
     "id": 42,
@@ -268,9 +275,9 @@
   {
     "id": 44,
     "supermercado": "Arena",
-    "produto": "Leite Fermentado Desnatado Frutap 1,15kg",
-    "preco": 16.49,
-    "preco_por_kg": 14.34
+    "produto": "Leite Fermentado Desnatado Chamyto C/6 Unid. 450g",
+    "preco": 6.99,
+    "preco_por_kg": 15.53
   },
   {
     "id": 45,
@@ -285,13 +292,6 @@
     "produto": "Feijão Carioca Du Divino 1kg",
     "preco": 6.95,
     "preco_por_kg": 6.95
-  },
-  {
-    "id": 48,
-    "supermercado": "Arena",
-    "produto": "Macarrão Urbano Arroz Pena Sem Glúten - 500g",
-    "preco": 4.69,
-    "preco_por_kg": 9.38
   },
   {
     "id": 50,
@@ -434,13 +434,6 @@
     "preco_por_kg": 12.17
   },
   {
-    "id": 70,
-    "supermercado": "Arena",
-    "produto": "Creme De Leite Italac Zero Lactose Tp 200g",
-    "preco": 4.29,
-    "preco_por_kg": 21.45
-  },
-  {
     "id": 71,
     "supermercado": "Arena",
     "produto": "Cápsulas De Alumínio Pilão Espresso 12 C/20 Unid. 104g",
@@ -464,7 +457,7 @@
   {
     "id": 74,
     "supermercado": "Arena",
-    "produto": "Pipoca Microondas Yoki Natural - 100g",
+    "produto": "Pipoca Microondas Yoki Bacon - 100g",
     "preco": 4.25,
     "preco_por_kg": 42.5
   },
@@ -514,8 +507,8 @@
     "id": 83,
     "supermercado": "Arena",
     "produto": "Saco De Lixo Embalixo Mg 100l C/ 40 + 10 Unid.",
-    "preco": 25.99,
-    "preco_por_kg": 0.26
+    "preco": 26.99,
+    "preco_por_kg": 0.27
   },
   {
     "id": 84,
