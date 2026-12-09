@@ -3,8 +3,8 @@
     "id": 1,
     "supermercado": "Savegnago",
     "produto": "Carne Bovina Moída Tubete Friboi 500g Congelada",
-    "preco": 19.9,
-    "preco_por_kg": 39.8
+    "preco": 15.9,
+    "preco_por_kg": 31.8
   },
   {
     "id": 2,
@@ -65,16 +65,9 @@
   {
     "id": 13,
     "supermercado": "Savegnago",
-    "produto": "Ovo Branco Grande Coag Com 12",
-    "preco": 7.9,
-    "preco_por_kg": 7.9
-  },
-  {
-    "id": 14,
-    "supermercado": "Savegnago",
-    "produto": "Batata Palha Dourada 500g",
-    "preco": 26.95,
-    "preco_por_kg": 53.9
+    "produto": "Ovo branco Mantiqueira jumbo com 10 unidades",
+    "preco": 8.69,
+    "preco_por_kg": 8.69
   },
   {
     "id": 15,
@@ -86,9 +79,16 @@
   {
     "id": 16,
     "supermercado": "Savegnago",
-    "produto": "Tomate Italiano Redinha 1kg",
-    "preco": 13.9,
-    "preco_por_kg": 13.9
+    "produto": "Tomate Italiano Gourmet Mallmann Pacote1kg",
+    "preco": 18.9,
+    "preco_por_kg": 18.9
+  },
+  {
+    "id": 17,
+    "supermercado": "Savegnago",
+    "produto": "Milho Verde Irmãos Pimenta Bandeja 600g",
+    "preco": 4.99,
+    "preco_por_kg": 8.32
   },
   {
     "id": 18,
@@ -212,9 +212,9 @@
   {
     "id": 36,
     "supermercado": "Savegnago",
-    "produto": "Requeijão Vigor Zero 200g",
-    "preco": 8.99,
-    "preco_por_kg": 44.95
+    "produto": "Requeijão Tirolez Zero Lactose 370g",
+    "preco": 20.8,
+    "preco_por_kg": 56.22
   },
   {
     "id": 37,
@@ -226,9 +226,9 @@
   {
     "id": 38,
     "supermercado": "Savegnago",
-    "produto": "Presunto cozido Aurora fatiado 180g",
-    "preco": 6.96,
-    "preco_por_kg": 38.67
+    "produto": "Presunto Cozido Frimesa 200g Fatiado Sem Capa De Gordura",
+    "preco": 8.99,
+    "preco_por_kg": 44.95
   },
   {
     "id": 39,
@@ -248,15 +248,15 @@
     "id": 43,
     "supermercado": "Savegnago",
     "produto": "Água De Coco Puro Coco 1L",
-    "preco": 7.99,
-    "preco_por_kg": 7.99
+    "preco": 8.99,
+    "preco_por_kg": 8.99
   },
   {
     "id": 44,
     "supermercado": "Savegnago",
-    "produto": "Leite Fermentado Itambé 1,150kg",
-    "preco": 15.75,
-    "preco_por_kg": 13.7
+    "produto": "Leite Fermentado Vigor 800g",
+    "preco": 11.35,
+    "preco_por_kg": 14.19
   },
   {
     "id": 45,
@@ -304,8 +304,8 @@
     "id": 51,
     "supermercado": "Savegnago",
     "produto": "Tomate pelado Mangiare lata 400g",
-    "preco": 6.95,
-    "preco_por_kg": 17.38
+    "preco": 7.59,
+    "preco_por_kg": 18.97
   },
   {
     "id": 52,
@@ -339,8 +339,8 @@
     "id": 57,
     "supermercado": "Savegnago",
     "produto": "Óleo de Soja Soya Pet 900ml",
-    "preco": 6.85,
-    "preco_por_kg": 7.61
+    "preco": 7.69,
+    "preco_por_kg": 8.54
   },
   {
     "id": 58,
@@ -408,9 +408,9 @@
   {
     "id": 67,
     "supermercado": "Savegnago",
-    "produto": "Maionese Tradicional Liza 450g",
-    "preco": 5.49,
-    "preco_por_kg": 12.2
+    "produto": "Maionese Arisco Tradicional 500g",
+    "preco": 6.11,
+    "preco_por_kg": 12.22
   },
   {
     "id": 68,
@@ -423,8 +423,8 @@
     "id": 69,
     "supermercado": "Savegnago",
     "produto": "Leite Condensado Triângulo 395g TP Semidesnatado",
-    "preco": 5.59,
-    "preco_por_kg": 14.15
+    "preco": 5.79,
+    "preco_por_kg": 14.66
   },
   {
     "id": 70,
@@ -555,30 +555,23 @@
   {
     "id": 89,
     "supermercado": "Savegnago",
-    "produto": "Limpador Limpeza Pesada Veja Power Fusion Cloro 950ml",
-    "preco": 22.95,
-    "preco_por_kg": 24.16
+    "produto": "Limpador Limpeza Pesada Veja 1L 20% Desconto Cloro Ativo",
+    "preco": 19.85,
+    "preco_por_kg": 19.85
   },
   {
     "id": 90,
     "supermercado": "Savegnago",
     "produto": "Desinfetante Triex 5L Flores da Primavera",
-    "preco": 16.95,
-    "preco_por_kg": 3.39
-  },
-  {
-    "id": 91,
-    "supermercado": "Savegnago",
-    "produto": "Fralda G (9 - 13Kg) Pants Ajuste Total 72 Unidades Pampers",
-    "preco": 163.9,
-    "preco_por_kg": 12.61
+    "preco": 14.9,
+    "preco_por_kg": 2.98
   },
   {
     "id": 92,
     "supermercado": "Savegnago",
     "produto": "Papel Higiênico Folha Dupla Camaretta Neutro 30m Com 12 L+P-",
-    "preco": 17.9,
-    "preco_por_kg": 1.49
+    "preco": 20.9,
+    "preco_por_kg": 1.74
   },
   {
     "id": 93,
@@ -618,9 +611,9 @@
   {
     "id": 99,
     "supermercado": "Savegnago",
-    "produto": "Lenço umedecido Neve Dermacare com 48 unidades",
-    "preco": 11.7,
-    "preco_por_kg": 11.7
+    "produto": "Lenco Umedecido Huggies Baby Disney c/88 Tripla Proteçao",
+    "preco": 10.9,
+    "preco_por_kg": 10.9
   },
   {
     "id": 100,
