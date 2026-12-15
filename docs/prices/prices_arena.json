@@ -1,12 +1,5 @@
 [
   {
-    "id": 1,
-    "supermercado": "Arena",
-    "produto": "Carne Moída Bovina Friboi Congelada Pacote 500g",
-    "preco": 16.9,
-    "preco_por_kg": 33.8
-  },
-  {
     "id": 2,
     "supermercado": "Arena",
     "produto": "Linguiça Calabresa Frimesa Pacote 2,5kg",
@@ -87,15 +80,15 @@
     "id": 13,
     "supermercado": "Arena",
     "produto": "Ovos Iana Grande Branco Graciana Queens Eggs Com 10 Unidades",
-    "preco": 8.99,
-    "preco_por_kg": 8.99
+    "preco": 6.99,
+    "preco_por_kg": 6.99
   },
   {
     "id": 14,
     "supermercado": "Arena",
     "produto": "Batata-Doce Rosada Kg",
-    "preco": 5.79,
-    "preco_por_kg": 5.79
+    "preco": 4.98,
+    "preco_por_kg": 4.98
   },
   {
     "id": 15,
@@ -143,22 +136,36 @@
     "id": 22,
     "supermercado": "Arena",
     "produto": "Chuchu Kg",
-    "preco": 3.99,
-    "preco_por_kg": 3.99
+    "preco": 5.85,
+    "preco_por_kg": 5.85
   },
   {
     "id": 23,
     "supermercado": "Arena",
-    "produto": "Mandioquinha Kg",
-    "preco": 14.85,
-    "preco_por_kg": 14.85
+    "produto": "Sopa Vono C/ Mandioquinha, Cebola E Salsa 17g",
+    "preco": 3.09,
+    "preco_por_kg": 181.76
   },
   {
     "id": 24,
     "supermercado": "Arena",
-    "produto": "Cheiro Verde Kisabor Folha 8g",
-    "preco": 2.99,
-    "preco_por_kg": 373.75
+    "produto": "Cheiro Verde Jw Unid.",
+    "preco": 3.99,
+    "preco_por_kg": 3.99
+  },
+  {
+    "id": 25,
+    "supermercado": "Arena",
+    "produto": "Alface Americana Natural Salads 200g",
+    "preco": 6.99,
+    "preco_por_kg": 34.95
+  },
+  {
+    "id": 26,
+    "supermercado": "Arena",
+    "produto": "Alface Crespa Hidropônica Jw Unid.",
+    "preco": 4.9,
+    "preco_por_kg": 4.9
   },
   {
     "id": 27,
@@ -185,22 +192,22 @@
     "id": 30,
     "supermercado": "Arena",
     "produto": "Banana Nanica Kg",
-    "preco": 6.79,
-    "preco_por_kg": 6.79
+    "preco": 4.98,
+    "preco_por_kg": 4.98
   },
   {
     "id": 32,
     "supermercado": "Arena",
-    "produto": "Bebida De Soja Ades Pêssego 1l",
-    "preco": 9.59,
-    "preco_por_kg": 9.59
+    "produto": "Energético Bally Morango E Pessêgo Zero Áçucar Lt",
+    "preco": 6.99,
+    "preco_por_kg": 6.99
   },
   {
     "id": 33,
     "supermercado": "Arena",
-    "produto": "Geléia De Goiaba Purifruti 400g",
-    "preco": 19.9,
-    "preco_por_kg": 49.75
+    "produto": "Goiaba Vermelha Kg",
+    "preco": 14.9,
+    "preco_por_kg": 14.9
   },
   {
     "id": 35,
@@ -296,9 +303,9 @@
   {
     "id": 51,
     "supermercado": "Arena",
-    "produto": "Tomate Pelado Olé Inteiro Lata 240g",
-    "preco": 5.69,
-    "preco_por_kg": 23.71
+    "produto": "Tomate Pelado Sacciali Inteiro Lata 240g",
+    "preco": 6.49,
+    "preco_por_kg": 27.04
   },
   {
     "id": 52,
@@ -310,9 +317,9 @@
   {
     "id": 53,
     "supermercado": "Arena",
-    "produto": "Extrato De Tomate Predilecta Sachê 140g",
-    "preco": 1.89,
-    "preco_por_kg": 13.5
+    "produto": "Extrato De Tomate Val Sachê 1,7kg",
+    "preco": 13.99,
+    "preco_por_kg": 8.23
   },
   {
     "id": 54,
@@ -562,7 +569,7 @@
   {
     "id": 91,
     "supermercado": "Arena",
-    "produto": "Fralda Descartável Pampers Confortsec Bag P C/ 72 Unid.",
+    "produto": "Fralda Descartável Pampers Confortsec M Com 70 Unidades",
     "preco": 99.9,
     "preco_por_kg": 99.9
   },
