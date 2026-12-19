@@ -1,10 +1,10 @@
 {
-  "ultimaAtualizacao": "18/12/2026, 02:23:58",
-  "totalGoodbom": "4389.36",
-  "totalTenda": "2536.27",
-  "totalArena": "2968.67",
-  "totalSavegnago": "2771.79",
-  "encontradosGoodbom": 94,
+  "ultimaAtualizacao": "19/12/2026, 02:17:29",
+  "totalGoodbom": "4347.63",
+  "totalTenda": "2502.12",
+  "totalArena": "3105.74",
+  "totalSavegnago": "2720.32",
+  "encontradosGoodbom": 93,
   "encontradosTenda": 100,
   "encontradosArena": 92,
   "encontradosSavegnago": 95,
@@ -84,9 +84,9 @@
     {
       "id": 4,
       "goodbom": {
-        "produto": "LINGUIÇA TOSCANA AURORA KG",
-        "preco": 15.99,
-        "preco_por_kg": 15.99
+        "produto": "LINGUIÇA TOSCANA SEARA KG",
+        "preco": 16.99,
+        "preco_por_kg": 16.99
       },
       "tenda": {
         "produto": "Linguiça Toscana Na Brasa Perdigão 5Kg",
@@ -113,9 +113,9 @@
         "preco_por_kg": 6.99
       },
       "tenda": {
-        "produto": "Salsicha Hot Dog Seara 5Kg",
-        "preco": 51.25,
-        "preco_por_kg": 10.25
+        "produto": "Salsicha Hot Dog Nobre 3kg",
+        "preco": 23.97,
+        "preco_por_kg": 7.99
       },
       "arena": {
         "produto": "Salsicha Hot Dog Nobre Pacote 3kg",
@@ -180,9 +180,9 @@
     {
       "id": 8,
       "goodbom": {
-        "produto": "BISTECA SUÍNA KG",
-        "preco": 16.99,
-        "preco_por_kg": 16.99
+        "produto": "BISTECA SUÍNA ESPECIAL KG",
+        "preco": 21.99,
+        "preco_por_kg": 21.99
       },
       "tenda": {
         "produto": "Bisteca Suína Resfriado 500g",
@@ -234,8 +234,8 @@
       },
       "tenda": {
         "produto": "Contra Filé Marfrig Bovino em Bifes Resfriado Bandeja 400g",
-        "preco": 23.2,
-        "preco_por_kg": 58
+        "preco": 21.6,
+        "preco_por_kg": 54
       },
       "arena": {
         "produto": "Contra Filé Bovino Porcionado Embalado À Vácuo Kg",
@@ -253,8 +253,8 @@
       "id": 11,
       "goodbom": {
         "produto": "MÚSCULO TRASEIRO BOVINO KG",
-        "preco": 39.9,
-        "preco_por_kg": 39.9
+        "preco": 38.9,
+        "preco_por_kg": 38.9
       },
       "tenda": {
         "produto": "Músculo Bovino Resfriado Peça 4kg",
@@ -271,7 +271,7 @@
         "preco": 0,
         "preco_por_kg": 0
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Goodbom"
     },
     {
       "id": 12,
@@ -311,8 +311,8 @@
       },
       "arena": {
         "produto": "Ovos Iana Grande Branco Graciana Queens Eggs Com 10 Unidades",
-        "preco": 6.99,
-        "preco_por_kg": 6.99
+        "preco": 8.99,
+        "preco_por_kg": 8.99
       },
       "savegnago": {
         "produto": "Ovo Branco Mantiqueira Extra Com 10 Unidades",
@@ -340,8 +340,8 @@
       },
       "savegnago": {
         "produto": "Batata Palha Dourada 500g",
-        "preco": 26.95,
-        "preco_por_kg": 53.9
+        "preco": 21.95,
+        "preco_por_kg": 43.9
       },
       "mais_barato": "Goodbom"
     },
@@ -358,16 +358,16 @@
         "preco_por_kg": 9.29
       },
       "arena": {
-        "produto": "Cebola Kg",
-        "preco": 9.9,
-        "preco_por_kg": 9.9
+        "produto": "Cebola Saco 10kg",
+        "preco": 49.9,
+        "preco_por_kg": 4.99
       },
       "savegnago": {
         "produto": "Cebola Selecionada Fugita 1Kg Pacote",
         "preco": 11.9,
         "preco_por_kg": 11.9
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Arena"
     },
     {
       "id": 16,
@@ -411,11 +411,11 @@
         "preco_por_kg": 13.89
       },
       "savegnago": {
-        "produto": "Milho Verde Irmãos Pimenta Bandeja 600g",
-        "preco": 4.99,
-        "preco_por_kg": 8.32
+        "produto": "Pimentão Verde I Pimenta 400g Bandeja",
+        "preco": 10.95,
+        "preco_por_kg": 27.37
       },
-      "mais_barato": "Savegnago"
+      "mais_barato": "Tenda"
     },
     {
       "id": 18,
@@ -435,9 +435,9 @@
         "preco_por_kg": 23.89
       },
       "savegnago": {
-        "produto": "Edaname sem vagem congelado Daucy 300g",
-        "preco": 12.95,
-        "preco_por_kg": 43.17
+        "produto": "Vagem Irmãos Pimenta Bandeja 300g",
+        "preco": 8.99,
+        "preco_por_kg": 29.97
       },
       "mais_barato": "Tenda"
     },
@@ -445,8 +445,8 @@
       "id": 19,
       "goodbom": {
         "produto": "ABOBRINHA CAIPIRA KG",
-        "preco": 5.99,
-        "preco_por_kg": 5.99
+        "preco": 2.99,
+        "preco_por_kg": 2.99
       },
       "tenda": {
         "produto": "Abobrinha Italiana Unidade",
@@ -478,16 +478,16 @@
         "preco_por_kg": 6.99
       },
       "arena": {
-        "produto": "N/A",
-        "preco": 0,
-        "preco_por_kg": 0
+        "produto": "Beterraba Kg",
+        "preco": 4.99,
+        "preco_por_kg": 4.99
       },
       "savegnago": {
         "produto": "Beterraba Irmãos Pimenta Bandeja 600g",
         "preco": 5.39,
         "preco_por_kg": 8.98
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Arena"
     },
     {
       "id": 21,
@@ -550,14 +550,14 @@
         "preco_por_kg": 1.44
       },
       "arena": {
-        "produto": "Mandioquinha Kg",
-        "preco": 14.85,
-        "preco_por_kg": 14.85
+        "produto": "Sopa Vono C/ Mandioquinha, Cebola E Salsa 17g",
+        "preco": 3.09,
+        "preco_por_kg": 181.76
       },
       "savegnago": {
-        "produto": "Mandioquinha Vapza 500g",
-        "preco": 30.8,
-        "preco_por_kg": 61.6
+        "produto": "Massa Resfriada Nhoque de Mandioquinha Mezzani 250g Recheado com Carne Seca",
+        "preco": 13.95,
+        "preco_por_kg": 55.8
       },
       "mais_barato": "Tenda"
     },
@@ -637,8 +637,8 @@
       "id": 27,
       "goodbom": {
         "produto": "REPOLHO LISO KG",
-        "preco": 3.99,
-        "preco_por_kg": 3.99
+        "preco": 6.99,
+        "preco_por_kg": 6.99
       },
       "tenda": {
         "produto": "Repolho Verde Unidade",
@@ -646,16 +646,16 @@
         "preco_por_kg": 6.79
       },
       "arena": {
-        "produto": "Repolho Verde Kg",
-        "preco": 4.99,
-        "preco_por_kg": 4.99
+        "produto": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
       },
       "savegnago": {
         "produto": "Repolho Verde Fatiado La Vita Pacote 250g",
         "preco": 6.75,
         "preco_por_kg": 27
       },
-      "mais_barato": "Goodbom"
+      "mais_barato": "Tenda"
     },
     {
       "id": 28,
@@ -685,8 +685,8 @@
       "id": 29,
       "goodbom": {
         "produto": "MAMÃO FORMOSA KG",
-        "preco": 6.99,
-        "preco_por_kg": 6.99
+        "preco": 9.99,
+        "preco_por_kg": 9.99
       },
       "tenda": {
         "produto": "Mamão Papaya Unidade",
@@ -694,9 +694,9 @@
         "preco_por_kg": 6.37
       },
       "arena": {
-        "produto": "Cereal Neston Vitamina Maca, Banana, Mamao Lata 400g",
-        "preco": 14.69,
-        "preco_por_kg": 36.72
+        "produto": "Mamão Formosa Kg",
+        "preco": 12.9,
+        "preco_por_kg": 12.9
       },
       "savegnago": {
         "produto": "NESTON Vitamina - Pó para preparo instantâneo Maçã, Banana e Mamão 210g",
@@ -709,8 +709,8 @@
       "id": 30,
       "goodbom": {
         "produto": "BANANA NANICA KG",
-        "preco": 3.99,
-        "preco_por_kg": 3.99
+        "preco": 7.99,
+        "preco_por_kg": 7.99
       },
       "tenda": {
         "produto": "Banana Nanica Unidade",
@@ -719,13 +719,13 @@
       },
       "arena": {
         "produto": "Banana Nanica Kg",
-        "preco": 4.98,
-        "preco_por_kg": 4.98
+        "preco": 6.79,
+        "preco_por_kg": 6.79
       },
       "savegnago": {
-        "produto": "Banana Palito Falex 160g",
-        "preco": 10.25,
-        "preco_por_kg": 64.06
+        "produto": "Banana Prata Org Solo Vivo 800g",
+        "preco": 10.95,
+        "preco_por_kg": 13.69
       },
       "mais_barato": "Tenda"
     },
@@ -737,9 +737,9 @@
         "preco_por_kg": 0
       },
       "tenda": {
-        "produto": "Mexerica Murcote 1kg",
-        "preco": 4.97,
-        "preco_por_kg": 4.97
+        "produto": "Mexerica Murcote 130g",
+        "preco": 1.3,
+        "preco_por_kg": 10
       },
       "arena": {
         "produto": "N/A",
@@ -780,9 +780,9 @@
     {
       "id": 33,
       "goodbom": {
-        "produto": "GOIABA FATIADA KG",
-        "preco": 14.99,
-        "preco_por_kg": 14.99
+        "produto": "GOIABA EXTRA KG",
+        "preco": 9.99,
+        "preco_por_kg": 9.99
       },
       "tenda": {
         "produto": "Refresco Maguary Sabor Goiaba 1L",
@@ -833,14 +833,14 @@
         "preco_por_kg": 24.9
       },
       "tenda": {
-        "produto": "Creme de Leite Zero Lactose Italac 200g",
-        "preco": 4.89,
-        "preco_por_kg": 24.45
+        "produto": "Leite Zero Lactose Semidesnatado Italac 1L",
+        "preco": 5.79,
+        "preco_por_kg": 5.79
       },
       "arena": {
         "produto": "Leite Longa Vida Italac Semidesnatado Zero Lactose 1l",
-        "preco": 6.55,
-        "preco_por_kg": 6.55
+        "preco": 6.49,
+        "preco_por_kg": 6.49
       },
       "savegnago": {
         "produto": "Leite Batavo Pense Zero Desnatado Zero Lactose 1L",
@@ -852,9 +852,9 @@
     {
       "id": 36,
       "goodbom": {
-        "produto": "REQUEIJÃO CREMOSO TIROLEZ ZERO LACTOSE 200G",
-        "preco": 8.49,
-        "preco_por_kg": 42.45
+        "produto": "N/A",
+        "preco": 0,
+        "preco_por_kg": 0
       },
       "tenda": {
         "produto": "Requeijão Cremoso Vigor Zero Lactose 400g",
@@ -1059,23 +1059,23 @@
         "preco_por_kg": 15.53
       },
       "savegnago": {
-        "produto": "Leite Fermentado Vigor 800g",
-        "preco": 11.35,
-        "preco_por_kg": 14.19
+        "produto": "Leite Fermentado Nestlé Chamyto® 720G com 6 unidades",
+        "preco": 9.99,
+        "preco_por_kg": 13.88
       },
       "mais_barato": "Tenda"
     },
     {
       "id": 45,
       "goodbom": {
-        "produto": "ARROZ TIPO 1 OLIRON 5KG",
+        "produto": "ARROZ TIPO 1 GRÃO DE CAMPO 5KG",
         "preco": 18.99,
         "preco_por_kg": 3.8
       },
       "tenda": {
-        "produto": "Arroz Tipo 1 Solito 1Kg",
-        "preco": 4.09,
-        "preco_por_kg": 4.09
+        "produto": "Arroz Namorado Branco Tipo 1 5kg",
+        "preco": 19.59,
+        "preco_por_kg": 3.92
       },
       "arena": {
         "produto": "Arroz Tipo 1 Dona Milú Agulhinha Pacote 5kg",
@@ -1093,8 +1093,8 @@
       "id": 46,
       "goodbom": {
         "produto": "FEIJÃO CARIOCA OLIRON 1KG",
-        "preco": 7.99,
-        "preco_por_kg": 7.99
+        "preco": 7.89,
+        "preco_por_kg": 7.89
       },
       "tenda": {
         "produto": "Feijão Carioca Tipo 1 Oficial 1kg",
@@ -1164,9 +1164,9 @@
     {
       "id": 49,
       "goodbom": {
-        "produto": "MACARRÃO ARROZ URBANO PARAFUSO 500G",
-        "preco": 4.99,
-        "preco_por_kg": 9.98
+        "produto": "MACARRÃO DE SÊMOLA DONA BENTA PARAFUSO 500GR",
+        "preco": 3.79,
+        "preco_por_kg": 3.79
       },
       "tenda": {
         "produto": "Macarrão de Arroz Parafuso Urbano 500g",
@@ -1183,7 +1183,7 @@
         "preco": 4.65,
         "preco_por_kg": 9.3
       },
-      "mais_barato": "Tenda"
+      "mais_barato": "Goodbom"
     },
     {
       "id": 50,
@@ -1222,9 +1222,9 @@
         "preco_por_kg": 16.22
       },
       "arena": {
-        "produto": "Tomate Pelado Sacciali Inteiro Lata 240g",
-        "preco": 6.49,
-        "preco_por_kg": 27.04
+        "produto": "Tomate Pelado Olé Inteiro Lata 240g",
+        "preco": 5.69,
+        "preco_por_kg": 23.71
       },
       "savegnago": {
         "produto": "Tomate pelado Mangiare lata 400g",
@@ -1284,14 +1284,14 @@
     {
       "id": 54,
       "goodbom": {
-        "produto": "AZEITE EXTRA VIRGEM BORGES VD.500ML",
-        "preco": 24.99,
-        "preco_por_kg": 49.98
+        "produto": "AZEITE PORTUGUÊS EXTRA VIRGEM ANDORINHA VD. 500ML",
+        "preco": 25.99,
+        "preco_por_kg": 51.98
       },
       "tenda": {
-        "produto": "Pão de Forma Alecrim e Azeite Artesanale Panco 350g",
-        "preco": 9.99,
-        "preco_por_kg": 28.54
+        "produto": "Chester Azeite e Ervas Perdigão 3.5 kg (Aprox.)",
+        "preco": 94.43,
+        "preco_por_kg": 26.98
       },
       "arena": {
         "produto": "Azeite Andorinha Puro Português Pet 500ml",
@@ -1372,10 +1372,10 @@
       },
       "savegnago": {
         "produto": "Óleo de Soja Soya Pet 900ml",
-        "preco": 7.69,
-        "preco_por_kg": 8.54
+        "preco": 6.95,
+        "preco_por_kg": 7.72
       },
-      "mais_barato": "Goodbom"
+      "mais_barato": "Savegnago"
     },
     {
       "id": 58,
@@ -1452,9 +1452,9 @@
     {
       "id": 61,
       "goodbom": {
-        "produto": "SARDINHA GOMES DA COSTA COM ÓLEO 250G",
-        "preco": 13.99,
-        "preco_por_kg": 55.96
+        "produto": "SARDINHA COQUEIRO COM ÓLEO 250G",
+        "preco": 14.99,
+        "preco_por_kg": 59.96
       },
       "tenda": {
         "produto": "Sardinha em Óleo Coqueiro 125g",
@@ -1482,8 +1482,8 @@
       },
       "tenda": {
         "produto": "Açúcar Demerara Select 1kg",
-        "preco": 4.59,
-        "preco_por_kg": 4.59
+        "preco": 4.79,
+        "preco_por_kg": 4.79
       },
       "arena": {
         "produto": "Açúcar Demerara Caravelas 1kg",
@@ -1491,9 +1491,9 @@
         "preco_por_kg": 5.69
       },
       "savegnago": {
-        "produto": "Açúcar Orgânico Native 1kg Demerara",
-        "preco": 8.99,
-        "preco_por_kg": 8.99
+        "produto": "Açúcar Guarani 1Kg Demerara",
+        "preco": 5.25,
+        "preco_por_kg": 5.25
       },
       "mais_barato": "Tenda"
     },
@@ -1515,9 +1515,9 @@
         "preco_por_kg": 20.9
       },
       "savegnago": {
-        "produto": "Açúcar Mascavo Native Orgânico 250g",
-        "preco": 8.99,
-        "preco_por_kg": 35.96
+        "produto": "Açúcar Mascavo União 1kg",
+        "preco": 22.95,
+        "preco_por_kg": 22.95
       },
       "mais_barato": "Tenda"
     },
@@ -1553,9 +1553,9 @@
         "preco_por_kg": 9.49
       },
       "tenda": {
-        "produto": "Suco Concentrado de Cajú Imbiara 980ml",
-        "preco": 12.59,
-        "preco_por_kg": 12.85
+        "produto": "Suco Concentrado de Goiaba Maguary 500ml",
+        "preco": 5.99,
+        "preco_por_kg": 11.98
       },
       "arena": {
         "produto": "Suco Maguary Concentrado Cajú Pet 1l",
@@ -1721,7 +1721,7 @@
         "preco_por_kg": 1997.78
       },
       "tenda": {
-        "produto": "Capsula de Café Espresso Vibrante 3 Corações 10 unid",
+        "produto": "Capsula de Café Espresso Pleno 3 Corações 10 unid",
         "preco": 17.99,
         "preco_por_kg": 17.99
       },
@@ -1745,14 +1745,14 @@
         "preco_por_kg": 35.9
       },
       "tenda": {
-        "produto": "Café Tradicional Canecão 500g",
-        "preco": 23.99,
-        "preco_por_kg": 47.98
+        "produto": "Café Tradicional a Vácuo Caboclo 500g",
+        "preco": 18.89,
+        "preco_por_kg": 37.78
       },
       "arena": {
         "produto": "Café Moraes Tradicional Almofada 500g",
-        "preco": 18.8,
-        "preco_por_kg": 37.6
+        "preco": 17.99,
+        "preco_por_kg": 35.98
       },
       "savegnago": {
         "produto": "Café Brasileiro 500g Vácuo Tradicional",
@@ -1836,14 +1836,14 @@
     {
       "id": 77,
       "goodbom": {
-        "produto": "PÃO DE FORMA KIM TRADICIONAL 400G",
-        "preco": 7.59,
-        "preco_por_kg": 18.97
+        "produto": "PÃO DE FORMA PANCO 500G",
+        "preco": 7.99,
+        "preco_por_kg": 15.98
       },
       "tenda": {
-        "produto": "Pão de Forma Tradicional Kim 400g",
+        "produto": "Pão de Forma Tradicional Seven Boys 450g",
         "preco": 5.99,
-        "preco_por_kg": 14.97
+        "preco_por_kg": 13.31
       },
       "arena": {
         "produto": "Pão De Forma Tradicional De Panes - 400g",
@@ -1851,7 +1851,7 @@
         "preco_por_kg": 10.72
       },
       "savegnago": {
-        "produto": "Pão De Forma Gold Boys 400g",
+        "produto": "Pão de Forma Tradicional Visconti 400g",
         "preco": 4.99,
         "preco_por_kg": 12.47
       },
@@ -2067,16 +2067,16 @@
         "preco_por_kg": 4.78
       },
       "savegnago": {
-        "produto": "Detergente Líquido Triex 500ml Clear",
-        "preco": 1.65,
-        "preco_por_kg": 3.3
+        "produto": "Detergente Líquido Triex 5L Neutro",
+        "preco": 19.5,
+        "preco_por_kg": 3.9
       },
-      "mais_barato": "Savegnago"
+      "mais_barato": "Tenda"
     },
     {
       "id": 88,
       "goodbom": {
-        "produto": "LIMPADOR MULTIUSO UAU FLORES FOLHAS 500ML",
+        "produto": "LIMPADOR MULTIUSO UAU LAVANDA 500ML",
         "preco": 3.99,
         "preco_por_kg": 7.98
       },
@@ -2140,17 +2140,17 @@
       },
       "savegnago": {
         "produto": "Desinfetante Triex 5L Flores da Primavera",
-        "preco": 16.95,
-        "preco_por_kg": 3.39
+        "preco": 13.95,
+        "preco_por_kg": 2.79
       },
       "mais_barato": "Tenda"
     },
     {
       "id": 91,
       "goodbom": {
-        "produto": "FRALDA PERSONAL BABY XG.C/18",
-        "preco": 29.99,
-        "preco_por_kg": 29.99
+        "produto": "FRALDA FOFURA BABY MEGA P C/36",
+        "preco": 26.99,
+        "preco_por_kg": 26.99
       },
       "tenda": {
         "produto": "Fralda Pampers Pants Ajuste Total P 26 unidades",
@@ -2158,16 +2158,16 @@
         "preco_por_kg": 37.49
       },
       "arena": {
-        "produto": "Fralda Descartável Pampers Confortsec Bag P C/ 72 Unid.",
-        "preco": 99.9,
-        "preco_por_kg": 99.9
+        "produto": "Fralda Descartável Pampers Supersequinha Xg Leve Mais Por Menos Com 70 Unidades",
+        "preco": 99.99,
+        "preco_por_kg": 99.99
       },
       "savegnago": {
-        "produto": "Fralda G (9 - 13Kg) Pants Ajuste Total 72 Unidades Pampers",
-        "preco": 163.9,
-        "preco_por_kg": 12.61
+        "produto": "Fralda Babysec Ultra Mega XG Com 30 Unidades",
+        "preco": 36.9,
+        "preco_por_kg": 36.9
       },
-      "mais_barato": "Savegnago"
+      "mais_barato": "Goodbom"
     },
     {
       "id": 92,
@@ -2355,9 +2355,9 @@
         "preco_por_kg": 11.89
       },
       "savegnago": {
-        "produto": "Óleo de Algodão Liza Pet 900ml",
-        "preco": 15.8,
-        "preco_por_kg": 17.56
+        "produto": "Amaciante Roupa Vida Macia Glicerina E Algodão 1L",
+        "preco": 16.4,
+        "preco_por_kg": 16.4
       },
       "mais_barato": "Tenda"
     },
@@ -2380,8 +2380,8 @@
       },
       "savegnago": {
         "produto": "Antisséptico Bucal Listerine Cool Mint 500ml Leve Mais Pague Menos",
-        "preco": 25.15,
-        "preco_por_kg": 50.3
+        "preco": 26.95,
+        "preco_por_kg": 53.9
       },
       "mais_barato": "Tenda"
     },
